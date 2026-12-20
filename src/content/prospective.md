@@ -5,6 +5,15 @@ for Prospective Research Students<br>
 </center>
 </h1>
 
+<div class="updatebox">
+
+I believe this was useful advice from when I posted it in <a href="https://web.archive.org/web/20040202204738/https://www.cs.virginia.edu/~evans/advice/prospective.html">February 2004</a> until the 2026 admissions cycle, and I've heard from many students who had success following this advice over that time period (including a few who happily joined my group!), but it has gotten exceedingly difficult to distinguished human-generated messages that involved significant effort and show genuine interest from AI-generated mass mailings. Unfortunately, the prevalence of AI-generated emails makes it harder for a legitimate human-written email to get noticed. This makes the effort required to send an email that deserves a response higher, and the likelihood of success lower.
+
+I think most of the advice here is still good, but would encourage you to start your email with a direct statement that says something like, "I wrote this message myself after spending a few hours reading your research papers. I didn't use any AI tools to write this email, and have a genuine interest in your research." (of course, such a message can be generated automatically also, so if you can do something in it to make it obvious that you did look at the prospective adivsor's website and papers that will help). 
+
+Please don't send AI-generated emails to me or any other professors. Yes, it is easy to do this, but it defeats the purpose of sending the email and disrespects both your recipient and yourself. 
+</div>
+
 Like most professors, I get several hundred emails a year from
 prospective students interested in coming to our university for graduate
 school and joining my research group.  I try to reply to all messages

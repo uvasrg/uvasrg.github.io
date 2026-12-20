@@ -261,6 +261,16 @@ main {
     overflow-wrap: anywhere;
 }
 
+.updatebox {
+    background-color: #f6d8de;
+    border: 2px solid #8b1e2d;
+    border-radius: 0.35rem;
+    color: #000000;
+    margin: 1.5rem auto;
+    padding: 1.25rem 1.5rem;
+    width: 90%;
+}
+
 .aies-photo-row .column {
     aspect-ratio: 4 / 3;
     overflow: hidden;
