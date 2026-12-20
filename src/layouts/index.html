@@ -20,14 +20,18 @@
 
     <div class="mainsection">Recent Posts</div>
 
-    {{ range first $posts_count (where site.RegularPages "Type" "in" site.Params.mainSections).ByDate.Reverse }}
-    {{ partial "post-full-summary" . }}
+    <div id="recent-posts">
+    {{ range $index, $post := (where site.RegularPages "Type" "in" site.Params.mainSections).ByDate.Reverse }}
+    <div class="home-post{{ if ge $index $posts_count }} home-post-more{{ end }}"{{ if ge $index $posts_count }} hidden{{ end }}>
+      {{ partial "post-full-summary" $post }}
+    </div>
     {{ end }}
+    </div>
 
 
     <footer>
       <nav>
-	<a href="/post/" class="button hollow primary">All {{ $posts_title }}</a>
+	<button type="button" class="button hollow primary" id="more-posts" aria-controls="recent-posts">More {{ $posts_title }}</button>
       </nav>
     </footer>
    </div>

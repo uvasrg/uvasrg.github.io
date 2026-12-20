@@ -6,6 +6,8 @@ This page collects awards won by SRG students and alumni.
 
 The <a href="//www.cra.org/awards/undergrad/">CRA Outstanding Undergraduate Researchers Award</a> is the premier national research award that recognized undergraduate research in Computer Science, given to students at North American universities by the Computing Research Association.
 
+<div class="hanging"><a href="//proxyaudit.github.io/"><b>Nia Mucher</b></a> (BSCS 2027, 2026&nbsp;Honorable Mention</div>
+
 <div class="hanging"><a href="//jburket.com/"><b>Jonathan Burket</b></a> (BACS 2013, CMU PhD program), 2013&nbsp;Honorable Mention</div>
 <div class="hanging"><A href="//www.cs.virginia.edu/~pmc8p/"><b>Peter Chapman</b></a> (BACS 2012, CMU PhD program), 2012&nbsp;Runner-Up</div>
 <div class="hanging"><b>Jiamin Chen</b> (BACS 2012, now at UCLA), 2012 Honorable Mention</div>

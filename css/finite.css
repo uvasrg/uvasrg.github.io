@@ -278,6 +278,30 @@ main {
     border: none;
 }
 
+.home-post-more[hidden] {
+    display: none !important;
+}
+
+#recent-posts > .home-post + .home-post {
+    border-top: 3px solid #03396c;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+}
+
+#more-posts {
+    margin-top: 1.5rem;
+}
+
+#more-posts::before {
+    content: "";
+}
+
+#recent-posts + footer {
+    border-top: 3px solid #03396c;
+    margin-top: 2rem;
+    padding-top: 1rem;
+}
+
 .aies-photo-bottom {
     text-align: center;
 }
