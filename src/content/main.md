@@ -59,25 +59,31 @@ Security and Privacy Research at&nbsp;the&nbsp;University&nbsp;of&nbsp;Virginia
 
 </div>
 
+<p></p>
+
 <div class="row">
 <div class="column small-12 medium-6">
-<div class="mainsection">Active Projects</div>
-
+<div class="mainsection">Active/Recent Projects</div>
 
 <a href="/privacy/"><b>Inference Privacy</b></a> <br>
-<a href="//www.evademl.org/"><b>Security ML</b></a><br>
+&nbsp;&nbsp;&nbsp;<a href="https://iamgroot42.github.io/mimir.github.io/">MIMIR</a> &middot; <a href="https://rachelxuan11.github.io/Inextractability/">Inextractability</a></br>
+<a href="//www.evademl.org/"><b>Adversarial Machine Learning</b></a><br>
 <b>Auditing ML Systems</b><br>
-</div>
+&nbsp;&nbsp;&nbsp; 
+<a href="https://hannahxchen.github.io/blog/2025/censorship-steering/">Censorship Steering</a> &middot;
+<a href="//proxyaudit.github.io">ProxyAudit</a><br>
+ </div>
 <div class="column small-12 medium-6">
 
 <div class="mainsection"><a href="//www.cs.virginia.edu/evans/research.html"><span style="color:white">Past Projects</span></a></div>
 
+<b>Secure Multiparty Computation</b><br>
 <em>
-<a href="//securecomputation.org">Secure Multi-Party Computation</a></em><br>
-&nbsp;&nbsp;&nbsp;<a href="//www.oblivc.org/">Obliv-C</a> &middot; <a href="//www.mightbeevil.org/">MightBeEvil</a><br>
-
-<a href="//www.cs.virginia.edu/nvariant/">N-Variant Systems</a> &middot;
-<a href="//www.splint.org/">Splint</a> &middot; <a href="//www.cs.virginia.edu/evans/research.html">More...</a>
+&nbsp;&nbsp;&nbsp;<a href="//securecomputation.org">MPC Book</a></em> &middot;<a href="//www.oblivc.org/">Obliv-C</a> &middot; <a href="//www.mightbeevil.org/">MightBeEvil</a><br>
+<b>System Security</b><br>
+&nbsp;&nbsp;&nbsp;<a href="//www.cs.virginia.edu/nvariant/">N-Variant Systems</a> &middot;
+<a href="//www.splint.org/">Splint</a><br>
+<a href="//www.cs.virginia.edu/evans/research.html"><b>More...</b></a>
 </p>
 </div>
 </div>
