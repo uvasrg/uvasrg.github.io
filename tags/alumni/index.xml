@@ -1,34 +1,40 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Alumni on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/alumni/</link>
-    <description>Recent content in Alumni on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Wed, 05 Jun 2019 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/alumni/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Graduation 2019</title>
-      <link>//uvasrg.github.io/graduation-2019/</link>
-      <pubDate>Wed, 05 Jun 2019 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/graduation-2019/</guid>
-      <description>&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG_0171.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0171-2.jpg&#34; height=120&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;table align=&#34;center&#34; width=&#34;60%&#34;&gt;&#xA;&lt;tr&gt;&#xA;&lt;td&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG_0116.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0116-2.jpg&#34; height=&#34;100&#34;&gt;&lt;/a&gt;&#xA;&lt;/td&gt;&#xA;&lt;td&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG-0175.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0175-2.jpg&#34; height=&#34;100&#34;&gt;&lt;/a&gt;&#xA;&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;/table&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG_0193.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0193-2.jpg&#34; height=120&gt;&lt;/a&gt;&#xA;&lt;/center&gt;</description>
-    </item>
-    <item>
-      <title>Congratulations Dr. Xu!</title>
-      <link>//uvasrg.github.io/congratulations-dr.-xu/</link>
-      <pubDate>Mon, 15 Apr 2019 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/congratulations-dr.-xu/</guid>
-      <description>&lt;p&gt;Congratulations to Weilin Xu for successfully defending his PhD Thesis!&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/weilin-defense-IMG_4702.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/weilin-defense-IMG_4702-2.jpg&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;div class=&#34;caption&#34;&gt;&lt;center&gt;&#xA;Weilin&#39;s Committee: &lt;A href=&#34;http://faculty.virginia.edu/alemzadeh/&#34;&gt;Homa Alemzadeh&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/yanjun/&#34;&gt;Yanjun Qi&lt;/a&gt;, &lt;a href=&#34;http://patrickmcdaniel.org/&#34;&gt;Patrick McDaniel&lt;/a&gt; (on screen)&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;, &lt;a href=&#34;http://vicenteordonez.com/&#34;&gt;Vicente Ordóñez Román&lt;/a&gt;&lt;/center&gt;&#xA;&lt;/div&gt;&#xA;&lt;/center&gt;&#xA;&lt;center&gt;&#xA;&lt;em&gt;Improving Robustness of Machine Learning Models using Domain Knowledge&lt;/em&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Although machine learning techniques have achieved great success in&#xA;many areas, such as computer vision, natural language processing, and&#xA;computer security, recent studies have shown that they are not robust&#xA;under attack. A motivated adversary is often able to craft input&#xA;samples that force a machine learning model to produce incorrect&#xA;predictions, even if the target model achieves high accuracy on normal&#xA;test inputs. This raises great concern when machine learning models&#xA;are deployed for security-sensitive tasks.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Violations of Children’s Privacy Laws</title>
-      <link>//uvasrg.github.io/violations-of-childrens-privacy-laws/</link>
-      <pubDate>Sun, 16 Sep 2018 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/violations-of-childrens-privacy-laws/</guid>
-      <description>&lt;p&gt;The New York Times has an article, &lt;a href=&#34;https://www.nytimes.com/interactive/2018/09/12/technology/kids-apps-data-privacy-google-twitter.html&#34;&gt;&lt;em&gt;How Game Apps That Captivate Kids Have Been Collecting Their Data&lt;/em&gt;&lt;/a&gt; about a lawsuit the state of New Mexico is bringing against app markets (including Google) that allow apps presented as being for children in the Play store to violate COPPA rules and mislead users into tracking children. The lawsuit stems from a study led by Serge Egleman’s group at UC Berkeley that analyzed COPPA violations in children’s apps. Serge was an undergraduate student here (back in the early 2000s) – one of the things he did as a undergraduate was successfully sue a spammer.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Alumni on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/alumni/</link>
+		<description>Recent content in Alumni on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Wed, 05 Jun 2019 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/alumni/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Graduation 2019</title>
+				<link>//uvasrg.github.io/graduation-2019/</link>
+				<pubDate>Wed, 05 Jun 2019 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/graduation-2019/</guid>
+				<description>&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG_0171.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0171-2.jpg&#34; height=120&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;table align=&#34;center&#34; width=&#34;60%&#34;&gt;&#xA;&lt;tr&gt;&#xA;&lt;td&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG_0116.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0116-2.jpg&#34; height=&#34;100&#34;&gt;&lt;/a&gt;&#xA;&lt;/td&gt;&#xA;&lt;td&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG-0175.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0175-2.jpg&#34; height=&#34;100&#34;&gt;&lt;/a&gt;&#xA;&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;/table&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/graduation2019/IMG_0193.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/graduation2019/IMG_0193-2.jpg&#34; height=120&gt;&lt;/a&gt;&#xA;&lt;/center&gt;</description>
+			</item>
+			<item>
+				<title>Congratulations Dr. Xu!</title>
+				<link>//uvasrg.github.io/congratulations-dr.-xu/</link>
+				<pubDate>Mon, 15 Apr 2019 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/congratulations-dr.-xu/</guid>
+				<description>&lt;p&gt;Congratulations to Weilin Xu for successfully defending his PhD Thesis!&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/weilin-defense-IMG_4702.jpg&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/weilin-defense-IMG_4702-2.jpg&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;div class=&#34;caption&#34;&gt;&lt;center&gt;&#xA;Weilin&#39;s Committee: &lt;A href=&#34;http://faculty.virginia.edu/alemzadeh/&#34;&gt;Homa Alemzadeh&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/yanjun/&#34;&gt;Yanjun Qi&lt;/a&gt;, &lt;a href=&#34;http://patrickmcdaniel.org/&#34;&gt;Patrick McDaniel&lt;/a&gt; (on screen)&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;, &lt;a href=&#34;http://vicenteordonez.com/&#34;&gt;Vicente Ordóñez Román&lt;/a&gt;&lt;/center&gt;&#xA;&lt;/div&gt;&#xA;&lt;/center&gt;&#xA;&lt;center&gt;&#xA;&lt;em&gt;Improving Robustness of Machine Learning Models using Domain Knowledge&lt;/em&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Although machine learning techniques have achieved great success in&#xA;many areas, such as computer vision, natural language processing, and&#xA;computer security, recent studies have shown that they are not robust&#xA;under attack. A motivated adversary is often able to craft input&#xA;samples that force a machine learning model to produce incorrect&#xA;predictions, even if the target model achieves high accuracy on normal&#xA;test inputs. This raises great concern when machine learning models&#xA;are deployed for security-sensitive tasks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Violations of Children’s Privacy Laws</title>
+				<link>//uvasrg.github.io/violations-of-childrens-privacy-laws/</link>
+				<pubDate>Sun, 16 Sep 2018 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/violations-of-childrens-privacy-laws/</guid>
+				<description>&lt;p&gt;The New York Times has an article, &lt;a href=&#34;https://www.nytimes.com/interactive/2018/09/12/technology/kids-apps-data-privacy-google-twitter.html&#34;&gt;&lt;em&gt;How Game Apps That Captivate Kids Have Been Collecting Their Data&lt;/em&gt;&lt;/a&gt; about a lawsuit the state of New Mexico is bringing against app markets (including Google) that allow apps presented as being for children in the Play store to violate COPPA rules and mislead users into tracking children. The lawsuit stems from a study led by Serge Egleman’s group at UC Berkeley that analyzed COPPA violations in children’s apps. Serge was an undergraduate student here (back in the early 2000s) – one of the things he did as a undergraduate was successfully sue a spammer.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

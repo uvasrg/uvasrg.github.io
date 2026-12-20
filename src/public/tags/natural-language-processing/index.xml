@@ -1,27 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Natural Language Processing on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/natural-language-processing/</link>
-    <description>Recent content in Natural Language Processing on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Thu, 10 Jul 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/natural-language-processing/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Congratulations, Dr. Cyberey!</title>
-      <link>//uvasrg.github.io/congratulations-dr.-cyberey/</link>
-      <pubDate>Thu, 10 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/congratulations-dr.-cyberey/</guid>
-      <description>&lt;p&gt;Congratulations to &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; for successfully defending her &lt;a href=&#34;https://libraetd.lib.virginia.edu/public_view/qz20sv328&#34;&gt;PhD thesis&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;center&gt;&#xA;&lt;em&gt;&#xA;Sensitivity Auditing for Trustworthy Language Models&#xA;&lt;/em&gt;&#xA;&lt;/center&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Large language models (LLMs) have demonstrated impressive capabilities across a wide range of tasks. Yet, they remain unreliable and pose serious social and ethical risks, including reinforcing social stereotypes, spreading misinformation, and facilitating malicious uses. Despite their growing presence in high-stakes settings, current evaluation practices often fail to address these risks.&lt;/p&gt;&#xA;&lt;p&gt;This dissertation aims to advance the reliability of LLMs by developing rigorous, context-aware evaluation methodologies. We argue that model reliability should be assessed with respect to its intended uses (i.e., how it should operate and under what context) through fine-grained measurements beyond binary judgments. We propose to (1) improve evaluation reliability, (2) design mitigation strategies to control model behavior, and (3) develop auditing techniques for accountability.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pointwise Paraphrase Appraisal is Potentially Problematic</title>
-      <link>//uvasrg.github.io/pointwise-paraphrase-appraisal-is-potentially-problematic/</link>
-      <pubDate>Tue, 07 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/pointwise-paraphrase-appraisal-is-potentially-problematic/</guid>
-      <description>&lt;p&gt;Hannah Chen presented her paper on &lt;em&gt;Pointwise Paraphrase Appraisal is&#xA;Potentially Problematic&lt;/em&gt; at the &lt;a href=&#34;https://sites.google.com/view/acl20studentresearchworkshop/&#34;&gt;ACL 2020 Student Research&#xA;Workshop&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;The prevailing approach for training and evaluating paraphrase&#xA;identification models is constructed as a binary classification&#xA;problem: the model is given a pair of sentences, and is judged by how&#xA;accurately it classifies pairs as either paraphrases or&#xA;non-paraphrases. This pointwise-based evaluation method does not match&#xA;well the objective of most real world applications, so the goal of our&#xA;work is to understand how models which perform well under pointwise&#xA;evaluation may fail in practice and find better methods for evaluating&#xA;paraphrase identification models. As a first step towards that goal,&#xA;we show that although the standard way of fine-tuning BERT for&#xA;paraphrase identification by pairing two sentences as one sequence&#xA;results in a model with state-of-the-art performance, that model may&#xA;perform poorly on simple tasks like identifying pairs with two&#xA;identical sentences. Moreover, we show that these models may even&#xA;predict a pair of randomly-selected sentences with higher paraphrase&#xA;score than a pair of identical ones.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Natural Language Processing on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/natural-language-processing/</link>
+		<description>Recent content in Natural Language Processing on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Thu, 10 Jul 2025 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/natural-language-processing/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Congratulations, Dr. Cyberey!</title>
+				<link>//uvasrg.github.io/congratulations-dr.-cyberey/</link>
+				<pubDate>Thu, 10 Jul 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/congratulations-dr.-cyberey/</guid>
+				<description>&lt;p&gt;Congratulations to &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; for successfully defending her &lt;a href=&#34;https://libraetd.lib.virginia.edu/public_view/qz20sv328&#34;&gt;PhD thesis&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;center&gt;&#xA;&lt;em&gt;&#xA;Sensitivity Auditing for Trustworthy Language Models&#xA;&lt;/em&gt;&#xA;&lt;/center&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Large language models (LLMs) have demonstrated impressive capabilities across a wide range of tasks. Yet, they remain unreliable and pose serious social and ethical risks, including reinforcing social stereotypes, spreading misinformation, and facilitating malicious uses. Despite their growing presence in high-stakes settings, current evaluation practices often fail to address these risks.&lt;/p&gt;&#xA;&lt;p&gt;This dissertation aims to advance the reliability of LLMs by developing rigorous, context-aware evaluation methodologies. We argue that model reliability should be assessed with respect to its intended uses (i.e., how it should operate and under what context) through fine-grained measurements beyond binary judgments. We propose to (1) improve evaluation reliability, (2) design mitigation strategies to control model behavior, and (3) develop auditing techniques for accountability.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Pointwise Paraphrase Appraisal is Potentially Problematic</title>
+				<link>//uvasrg.github.io/pointwise-paraphrase-appraisal-is-potentially-problematic/</link>
+				<pubDate>Tue, 07 Jul 2020 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/pointwise-paraphrase-appraisal-is-potentially-problematic/</guid>
+				<description>&lt;p&gt;Hannah Chen presented her paper on &lt;em&gt;Pointwise Paraphrase Appraisal is&#xA;Potentially Problematic&lt;/em&gt; at the &lt;a href=&#34;https://sites.google.com/view/acl20studentresearchworkshop/&#34;&gt;ACL 2020 Student Research&#xA;Workshop&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;The prevailing approach for training and evaluating paraphrase&#xA;identification models is constructed as a binary classification&#xA;problem: the model is given a pair of sentences, and is judged by how&#xA;accurately it classifies pairs as either paraphrases or&#xA;non-paraphrases. This pointwise-based evaluation method does not match&#xA;well the objective of most real world applications, so the goal of our&#xA;work is to understand how models which perform well under pointwise&#xA;evaluation may fail in practice and find better methods for evaluating&#xA;paraphrase identification models. As a first step towards that goal,&#xA;we show that although the standard way of fine-tuning BERT for&#xA;paraphrase identification by pairing two sentences as one sequence&#xA;results in a model with state-of-the-art performance, that model may&#xA;perform poorly on simple tasks like identifying pairs with two&#xA;identical sentences. Moreover, we show that these models may even&#xA;predict a pair of randomly-selected sentences with higher paraphrase&#xA;score than a pair of identical ones.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+	</channel>
 </rss>

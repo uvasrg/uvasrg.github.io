@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,13 +55,187 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 
 <div class="container">
 <div class="content">
 <div class="row">
     
+    
+    <h2><a href="/crysp-talk-when-models-learn-too-much/">CrySP Talk: When Models Learn Too Much</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2021-04-05 00:00:00 &#43;0000 UTC" itemprop="datePublished">5 April 2021</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/privacy-preserving-machine-learning">privacy-preserving machine learning</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/differential-privacy">differential privacy</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/videos">videos</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>I gave a talk on <a href="https://crysp.uwaterloo.ca/speakers/20210329-Evans"><em>When Models Learn Too Much</em></a> at the University of Waterloo (virtually) in the CrySP
+Speaker Series on Privacy (29 March 2021):</p>
+<center>
+<iframe width="900" height="315" src="https://www.youtube-nocookie.com/embed/LM_-N76_KIw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+<center>
+<b>Abstract</b>
+</center>
+<p>Statistical machine learning uses training data to produce models that
+capture patterns in that data. When models are trained on private
+data, such as medical records or personal emails, there is a risk that
+those models not only learn the hoped-for patterns, but will also
+learn and expose sensitive information about their training
+data. Several different types of inference attacks on machine learning
+models have been found, and methods have been proposed to mitigate the
+risks of exposing sensitive aspects of training data. Differential
+privacy provides formal guarantees bounding certain types of inference
+risk, but, at least with state-of-the-art methods, providing
+substantive differential privacy guarantees requires adding so much
+noise to the training process for complex models that the resulting
+models are useless. Experimental evidence, however, suggests that
+inference attacks have limited power, and in many cases a very small
+amount of privacy noise seems to be enough to defuse inference
+attacks. In this talk, I will give an overview of a variety of
+different inference risks for machine learning models, talk about
+strategies for evaluating model inference risks, and report on some
+experiments by our research group to better understand the power of
+inference attacks in more realistic settings, and explore some broader
+the connections between privacy, fairness, and adversarial robustness.</p>
+
+	
+
+    
+    <h2><a href="/improved-estimation-of-concentration-iclr-2021/">Improved Estimation of Concentration (ICLR 2021)</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2021-04-02 00:00:00 &#43;0000 UTC" itemprop="datePublished">2 April 2021</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/jack-prescott">Jack Prescott</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/xiao-zhang">Xiao Zhang</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/intrinsic-robustness">intrinsic robustness</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/iclr">ICLR</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>Our paper on <a href="https://openreview.net/forum?id=BUlyHkzjgmA"><em>Improved Estimation of Concentration Under ℓ<sub>p</sub>-Norm Distance Metrics Using Half Spaces</em></a> (Jack Prescott, <a href="https://people.virginia.edu/~xz7bc/">Xiao Zhang</a>, and David Evans) will be presented at ICLR 2021.</p>
+<p><b>Abstract:</b> Concentration of measure has been argued to be the
+fundamental cause of adversarial vulnerability. Mahloujifar et
+al. (2019) presented an empirical way to measure the concentration of
+a data distribution using samples, and employed it to find lower
+bounds on intrinsic robustness for several benchmark
+datasets. However, it remains unclear whether these lower bounds are
+tight enough to provide a useful approximation for the intrinsic
+robustness of a dataset. To gain a deeper understanding of the
+concentration of measure phenomenon, we first extend the Gaussian
+Isoperimetric Inequality to non-spherical Gaussian measures and
+arbitrary ℓ<sub>p</sub>-norms (<em>p</em> ≥ 2). We leverage these
+theoretical insights to design a method that uses half-spaces to
+estimate the concentration of any empirical dataset under
+ℓ<sub>p</sub>-norm distance metrics. Our proposed algorithm is more
+efficient than Mahloujifar et al. (2019)&rsquo;s, and experiments on
+synthetic datasets and image benchmarks demonstrate that it is able to
+find much tighter intrinsic robustness bounds. These tighter estimates
+provide further evidence that rules out intrinsic dataset
+concentration as a possible explanation for the adversarial
+vulnerability of state-of-the-art classifiers.</p>
+<p class="text-right"><a href="/improved-estimation-of-concentration-iclr-2021/">Read More…</a></p>
+	
+
+    
+    <h2><a href="/virginia-consumer-data-protection-act/">Virginia Consumer Data Protection Act</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2021-02-19 00:00:00 &#43;0000 UTC" itemprop="datePublished">19 February 2021</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/privacy">privacy</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/law">law</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p><a href="https://www.josephinelamp.com/">Josephine Lamp</a> presented on the new data privacy law that is pending in Virginia (it still needs a few steps including expected signing by governor, but likely to go into effect Jan 1, 2023): <a href="https://www.dropbox.com/s/1epulyhc30wd239/cdpa.pdf?dl=0">Slides (PDF)</a></p>
+<p>This article provides a summary of the law: <a href="https://www.natlawreview.com/article/virginia-passes-consumer-privacy-law-other-states-may-follow"><em>Virginia Passes Consumer Privacy Law; Other States May Follow</em></a>, National Law Review, 17 February 2021.</p>
+<p>The law itself is here: <a href="https://lis.virginia.gov/cgi-bin/legp604.exe?211+ful+SB1392">SB 1392: Consumer Data Protection Act</a></p>
+
+	
+
+    
+    <h2><a href="/algorithmic-accountability-and-the-law/">Algorithmic Accountability and the Law</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2020-12-14 00:00:00 &#43;0000 UTC" itemprop="datePublished">14 December 2020</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/fairness">fairness</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>Brink News (a publication of <em>The Atlantic</em>) published an essay I
+co-authored with Tom Nachbar (UVA Law School) on how the law views
+algorithmic accountability and the limits of what measures are
+permitted under the law to adjust algorithms to counter inequity:</p>
+<center>
+<a
+href="https://www.brinknews.com/algorithms-are-running-foul-of-anti-discrimination-law/"><em><b>Algorithms
+Are Running Foul of Anti-Discrimination Law</em></b></a><br>
+Tom Nachbar and David Evans<br>
+Brink, 7 December 2020
+</center>
+<p><br></br></p>
+<p>Computing systems that are found to discriminate on prohibited bases, such as race or sex, are no longer surprising. We’ve seen hiring systems that discriminate <a href="https://www.brinknews.com/ethics-codes-are-not-enough-to-curb-the-danger-of-bias-in-ai/">against women</a> image systems that are prone to <a href="https://www.theatlantic.com/family/archive/2020/10/algorithmic-bias-especially-dangerous-teens/616793/">cropping out dark-colored faces</a> and <a href="https://www.theatlantic.com/technology/archive/2016/12/how-algorithms-can-bring-down-minorities-credit-scores/509333/">credit scoring systems that discriminate against minorities</a>.</p>
+<p class="text-right"><a href="/algorithmic-accountability-and-the-law/">Read More…</a></p>
+	
+
     
     <h2><a href="/microsoft-security-data-science-colloquium-inference-privacy-in-theory-and-practice/">Microsoft Security Data Science Colloquium: Inference Privacy in Theory and Practice</a></h2>
 <div class="post-metadata">
@@ -292,153 +467,13 @@ achieved by current state-of-the-art robust models.</p>
 	
 
     
-    <h2><a href="/hybrid-batch-attacks-at-usenix-security-2020/">Hybrid Batch Attacks at USENIX Security 2020</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2020-08-13 00:00:00 &#43;0000 UTC" itemprop="datePublished">13 August 2020</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/fnu-suya">Fnu Suya</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/yuan-tian">Yuan Tian</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/jianfeng-chi">Jianfeng Chi</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/usenix-security">USENIX Security</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p>Here&rsquo;s the video for Suya&rsquo;s presentation on <a href="/usenix-security-2020-hybrid-batch-attacks">Hybrid Batch Attacks</a> at USENIX Security 2020:</p>
-<center>
-  <video width="90%" id="usenix-media-video-1" data-setup="{}" poster="" class="video-js vjs-default-skin vjs-big-play-centered" preload="auto" controls>
-    <source src='https://2459d6dc103cb5933875-c0245c5c937c5dedcca3f1764ecc9b2f.ssl.cf2.rackcdn.com/sec20/videos/0813/s5_machine_learning_1/3_sec20summer-paper412-presentation-video.mp4' type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
-  </video><br> 
-<a href="https://2459d6dc103cb5933875-c0245c5c937c5dedcca3f1764ecc9b2f.ssl.cf2.rackcdn.com/sec20/videos/0813/s5_machine_learning_1/3_sec20summer-paper412-presentation-video.mp4">Download Video [mp4]</a></p>
-</center>
-<p><a href="/usenix-security-2020-hybrid-batch-attacks">Blog Post</a><br>
-Paper: [<a href="/docs/hybrid_attack.pdf">PDF</a>] [<a href="https://arxiv.org/abs/1908.07000">arXiv</a>]</p>
-
-	
-
-    
-    <h2><a href="/pointwise-paraphrase-appraisal-is-potentially-problematic/">Pointwise Paraphrase Appraisal is Potentially Problematic</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2020-07-07 00:00:00 &#43;0000 UTC" itemprop="datePublished">7 July 2020</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/natural-language-processing">natural language processing</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/hannah-chen">Hannah Chen</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/yangfeng-ji">Yangfeng Ji</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/acl">ACL</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p>Hannah Chen presented her paper on <em>Pointwise Paraphrase Appraisal is
-Potentially Problematic</em> at the <a href="https://sites.google.com/view/acl20studentresearchworkshop/">ACL 2020 Student Research
-Workshop</a>:</p>
-<blockquote>
-<p>The prevailing approach for training and evaluating paraphrase
-identification models is constructed as a binary classification
-problem: the model is given a pair of sentences, and is judged by how
-accurately it classifies pairs as either paraphrases or
-non-paraphrases. This pointwise-based evaluation method does not match
-well the objective of most real world applications, so the goal of our
-work is to understand how models which perform well under pointwise
-evaluation may fail in practice and find better methods for evaluating
-paraphrase identification models. As a first step towards that goal,
-we show that although the standard way of fine-tuning BERT for
-paraphrase identification by pairing two sentences as one sequence
-results in a model with state-of-the-art performance, that model may
-perform poorly on simple tasks like identifying pairs with two
-identical sentences. Moreover, we show that these models may even
-predict a pair of randomly-selected sentences with higher paraphrase
-score than a pair of identical ones.</p>
-<p class="text-right"><a href="/pointwise-paraphrase-appraisal-is-potentially-problematic/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/de-naming-the-blog/">De-Naming the Blog</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2020-06-21 00:00:00 &#43;0000 UTC" itemprop="datePublished">21 June 2020</time>
-  </span>
-  
-</div>
-
-
-<p>This blog was started in <a href="/2008/facebook-privacy.html">January 2008</a>, a bit over
-eight years after I started as a professor at UVA and initiated the
-research group. It was named after Thomas Jefferson&rsquo;s cipher wheel,
-which <a href="http://www.cs.virginia.edu/~evans/cs588-fall2001/challenges/wheel-solved.html">has long
-been</a>
-(and <a href="https://github.com/evansuva/cipherschool">remains</a>) one of my
-<a href="https://www.cs.virginia.edu/~evans/crypto/day1-jefferson.html">favorite ways to introduce
-cryptography</a>.</p>
-<p>
-<center><img src="/images/jwlogo-small.jpg" width="60%"></center>
-</p>
-<p>Figuring out how to honor our history, including Jefferson&rsquo;s <a href="https://youtu.be/cJbIXG50RCE?t=388">founding
-of the University</a>, and appreciate his
-<a href="https://www.monticello.org/site/research-and-collections/virginia-statute-religious-freedom">ideals</a>
-and <a href="https://www.cs.virginia.edu/~evans/cs655/readings/declaration.html">enormous
-contributions</a>,
-while confronting the reality of Jefferson as a slave owner and
-abuser, will be a challenge and responsibility for people above my
-administrative rank. But, I&rsquo;ve come to see that it is harmful to have
-a blogged named after Jefferson so have removed the Jefferson&rsquo;s Wheel
-name from this research group blog.</p>
-<p class="text-right"><a href="/de-naming-the-blog/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/oakland-test-of-time-awards/">Oakland Test-of-Time Awards</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2020-05-23 00:00:00 &#43;0000 UTC" itemprop="datePublished">23 May 2020</time>
-  </span>
-  
-</div>
-
-
-<p>I chaired the committee to select Test-of-Time Awards for the IEEE Symposium on Security and Privacy symposia from 1995-2006, which were presented at the Opening Section of the <a href="https://www.ieee-security.org/TC/SP2020/awards.html">41<sup>st</sup> <em>IEEE Symposium on Security and Privacy</em></a>.</p>
-<center>
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/EwT1tnyin1M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</center>
-
-	
-
-    
     <div class="row">
   <div class="column small-12">
     <ul class="pagination" role="navigation" aria-label="Pagination">
       
       <li class="arrow" aria-disabled="true"><a href="/post/page/8/">&laquo; <em>Older<span class="show-for-sr"> blog entries</span></em></a></li>
       
-      <li><span>Page 7 of 11</span></li>      
+      <li><span>Page 7 of 12</span></li>      
       
       <li class="arrow" aria-disabled="true"><a href="/post/page/6/"><em>Newer<span class="show-for-sr"> blog entries</span></em>:&nbsp;&raquo;</a></li>
       
@@ -458,13 +493,12 @@ name from this research group blog.</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -481,7 +515,6 @@ name from this research group blog.</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,7 +55,7 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
@@ -164,6 +165,8 @@ CodeBreaker uses code transformations to create vulnerable code that continues t
 ...
 Developers can take more care as well, viewing code suggestions — whether from an AI or from the Internet — with a critical eye. In addition, developers need to know how to construct prompts to produce more secure code.  
 <p>Yet, developers need their own tools to detect potentially malicious code, says the University of Virginia&rsquo;s Evans.</p>
+<p>&ldquo;At most mature software development companies — before code makes it into a production system there is a code review — involving both humans and analysis tools,&rdquo; he says. &ldquo;This is the best hope for catching vulnerabilities, whether they are introduced by humans making mistakes, deliberately inserted by malicious humans, or the result of code suggestions from poisoned AI assistants.&rdquo;</p>
+</blockquote>
 <p class="text-right"><a href="/poisoning-llms/">Read More…</a></p>
 	
 
@@ -236,6 +239,11 @@ Friday 2 August 2024</p>
 Antitrust authorities in the US are targeting the new frontier of artificial intelligence (AI) for potential enforcement action.
 <p>&hellip;</p>
 <p>Jonathan Kanter, Assistant Attorney General for the Antitrust Division of the DoJ, warns that the government sees ‘structures and trends in AI that should give us pause’. He says that AI relies on massive amounts of data and computing power, which can give already dominant companies a substantial advantage. ‘Powerful network and feedback effects’ may enable dominant companies to control these new markets, Kanter adds.</p>
+<p>&hellip;</p>
+<p>Part of the struggle for policymakers is that even defining AI is something of an unfathomable moving target, according to computer scientists. ‘What&rsquo;s different with AI is, this is making computers do things that no human understands how to do’, says David Evans, a professor of computer science at the University of Virginia who conducts research into machine learning. ‘Instead of humans working either individually or as a group to write a program, AI works by training an algorithm’, he explains.</p>
+<p>New foundational AI systems such as ChatGPT&rsquo;s large language model are based on hundreds of billions of parameters and trained with everything on the internet and terabytes of material from other sources. Newer models are being trained in ways that are ten or 100 times more efficient. ‘Once you scale it up to the size of models that you&rsquo;re training, and the amount of data that you&rsquo;re using to train them, it is very hard to predict, or understand, or have any constraints on what they might do’, Evans says.</p>
+<p>If anything, that opacity is encouraging the DoJ’s Antitrust Division to take a close look at the AI ecosystem. ‘Over and over again, we see that antitrust enforcement in moments of industrial evolution has the opportunity to spur innovation in its wake, opening the door to new competitors, allowing for the development of different business models and new economies’, Kanter says.</p>
+</blockquote>
 <p class="text-right"><a href="/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/">Read More…</a></p>
 	
 
@@ -431,13 +439,12 @@ polling locations, “glitches” in the voting machines which changed&hellip;&r
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -454,7 +461,6 @@ polling locations, “glitches” in the voting machines which changed&hellip;&r
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -55,7 +56,7 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
     <article class="article" itemscope itemtype="http://schema.org/Article">
@@ -128,13 +129,12 @@ Here are a few pictures from NeurIPS 2019 (by Sicheng Zhu and Mohammad Mahmoody)
 <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -151,7 +151,6 @@ Here are a few pictures from NeurIPS 2019 (by Sicheng Zhu and Mohammad Mahmoody)
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

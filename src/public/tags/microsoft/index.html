@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,7 +55,7 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
@@ -110,6 +111,12 @@ attacks is described in more details here:</p>
 <li>
 <p>Bargav Jayaraman, Lingxiao Wang, Katherine Knipmeyer, Quanquan Gu, David Evans. <a href="https://arxiv.org/abs/2005.10881"><em>Revisiting Membership Inference Under Realistic Assumptions</em></a> (PETS 2021).<br>
 [<a href="/merlin-morgan-and-the-importance-of-thresholds-and-priors/">Blog</a>] [Code: <a href="https://github.com/bargavj/EvaluatingDPML"><em>https://github.com/bargavj/EvaluatingDPML</em></a>]</p>
+</li>
+<li>
+<p>Bargav Jayaraman, David Evans. <a href="https://arxiv.org/abs/1902.08874"><em>Evaluating Differentially Private Machine Learning in Practice</em></a> (USENIX Security 2019).<br>
+[<a href="/evaluating-differentially-private-machine-learning-in-practice/">Blog</a>] [<a href="https://uvasrg.github.io/usenix-security-symposium-2019/">Talk Video</a>] [<a href="https://github.com/bargavj/EvaluatingDPML">Code</a>]</p>
+</li>
+</ul>
 <p class="text-right"><a href="/microsoft-research-summit-surprising-and-unsurprising-inference-risks-in-machine-learning/">Read More…</a></p>
 	
 
@@ -181,13 +188,12 @@ attacks is described in more details here:</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -204,7 +210,6 @@ attacks is described in more details here:</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

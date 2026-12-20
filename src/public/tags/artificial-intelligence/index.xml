@@ -1,27 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Artificial Intelligence on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/artificial-intelligence/</link>
-    <description>Recent content in Artificial Intelligence on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Sun, 04 Aug 2024 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Technology: US authorities survey AI ecosystem through antitrust lens</title>
-      <link>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</link>
-      <pubDate>Sun, 04 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;m quoted in this article for the International Bar Association:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.ibanet.org/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens&#34;&gt;&lt;em&gt;Technology: US authorities survey AI ecosystem through antitrust lens&lt;/em&gt;&lt;/a&gt;&lt;br&gt;&#xA;William Roberts, IBA US Correspondent&lt;br&gt;&#xA;Friday 2 August 2024&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;blockquote&gt;&#xA;Antitrust authorities in the US are targeting the new frontier of artificial intelligence (AI) for potential enforcement action.&#xA;&lt;p&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Jonathan Kanter, Assistant Attorney General for the Antitrust Division of the DoJ, warns that the government sees ‘structures and trends in AI that should give us pause’. He says that AI relies on massive amounts of data and computing power, which can give already dominant companies a substantial advantage. ‘Powerful network and feedback effects’ may enable dominant companies to control these new markets, Kanter adds.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jobs for Humans, 2029-2059</title>
-      <link>//uvasrg.github.io/jobs-for-humans-2029-2059/</link>
-      <pubDate>Wed, 30 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/jobs-for-humans-2029-2059/</guid>
-      <description>&lt;p&gt;I was honored to particilate in a panel at an event on&#xA;&lt;a href=&#34;https://aohdc.org/adulteducationandai/&#34;&gt;&lt;em&gt;Adult Education in the Age of Artificial Intelligence&lt;/em&gt;&lt;/a&gt; that was run by &lt;a href=&#34;https://www.thegreatcoursesplus.com/&#34;&gt;The Great Courses&lt;/a&gt; as a fundraiser for the &lt;a href=&#34;https://aohdc.org/&#34;&gt;Academy of Hope&lt;/a&gt;, an adult public charter school in Washington, D.C.&lt;/p&gt;&#xA;&lt;p&gt;I spoke first, following a few introductory talks, and was followed by&#xA;Nicole Smith and Ellen Scully-Russ, and a keynote from Dexter Manley,&#xA;Super Bowl winner with the Washington Redskins. After a short break,&#xA;Kavitha Cardoza moderated a very interesting panel discussion. A&#xA;recording of the talk and rest of the event is supposed to be&#xA;available to Great Courses Plus subscribers.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Artificial Intelligence on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/artificial-intelligence/</link>
+		<description>Recent content in Artificial Intelligence on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Sun, 04 Aug 2024 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Technology: US authorities survey AI ecosystem through antitrust lens</title>
+				<link>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</link>
+				<pubDate>Sun, 04 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m quoted in this article for the International Bar Association:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.ibanet.org/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens&#34;&gt;&lt;em&gt;Technology: US authorities survey AI ecosystem through antitrust lens&lt;/em&gt;&lt;/a&gt;&lt;br&gt;&#xA;William Roberts, IBA US Correspondent&lt;br&gt;&#xA;Friday 2 August 2024&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;blockquote&gt;&#xA;Antitrust authorities in the US are targeting the new frontier of artificial intelligence (AI) for potential enforcement action.&#xA;&lt;p&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Jonathan Kanter, Assistant Attorney General for the Antitrust Division of the DoJ, warns that the government sees ‘structures and trends in AI that should give us pause’. He says that AI relies on massive amounts of data and computing power, which can give already dominant companies a substantial advantage. ‘Powerful network and feedback effects’ may enable dominant companies to control these new markets, Kanter adds.&lt;/p&gt;&#xA;&lt;p&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Part of the struggle for policymakers is that even defining AI is something of an unfathomable moving target, according to computer scientists. ‘What&amp;rsquo;s different with AI is, this is making computers do things that no human understands how to do’, says David Evans, a professor of computer science at the University of Virginia who conducts research into machine learning. ‘Instead of humans working either individually or as a group to write a program, AI works by training an algorithm’, he explains.&lt;/p&gt;&#xA;&lt;p&gt;New foundational AI systems such as ChatGPT&amp;rsquo;s large language model are based on hundreds of billions of parameters and trained with everything on the internet and terabytes of material from other sources. Newer models are being trained in ways that are ten or 100 times more efficient. ‘Once you scale it up to the size of models that you&amp;rsquo;re training, and the amount of data that you&amp;rsquo;re using to train them, it is very hard to predict, or understand, or have any constraints on what they might do’, Evans says.&lt;/p&gt;&#xA;&lt;p&gt;If anything, that opacity is encouraging the DoJ’s Antitrust Division to take a close look at the AI ecosystem. ‘Over and over again, we see that antitrust enforcement in moments of industrial evolution has the opportunity to spur innovation in its wake, opening the door to new competitors, allowing for the development of different business models and new economies’, Kanter says.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Jobs for Humans, 2029-2059</title>
+				<link>//uvasrg.github.io/jobs-for-humans-2029-2059/</link>
+				<pubDate>Wed, 30 Oct 2019 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/jobs-for-humans-2029-2059/</guid>
+				<description>&lt;p&gt;I was honored to particilate in a panel at an event on&#xA;&lt;a href=&#34;https://aohdc.org/adulteducationandai/&#34;&gt;&lt;em&gt;Adult Education in the Age of Artificial Intelligence&lt;/em&gt;&lt;/a&gt; that was run by &lt;a href=&#34;https://www.thegreatcoursesplus.com/&#34;&gt;The Great Courses&lt;/a&gt; as a fundraiser for the &lt;a href=&#34;https://aohdc.org/&#34;&gt;Academy of Hope&lt;/a&gt;, an adult public charter school in Washington, D.C.&lt;/p&gt;&#xA;&lt;p&gt;I spoke first, following a few introductory talks, and was followed by&#xA;Nicole Smith and Ellen Scully-Russ, and a keynote from Dexter Manley,&#xA;Super Bowl winner with the Washington Redskins. After a short break,&#xA;Kavitha Cardoza moderated a very interesting panel discussion. A&#xA;recording of the talk and rest of the event is supposed to be&#xA;available to Great Courses Plus subscribers.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

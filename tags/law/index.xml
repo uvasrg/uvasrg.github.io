@@ -1,41 +1,47 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Law on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/law/</link>
-    <description>Recent content in Law on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Sat, 26 Apr 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/law/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>US v. Google</title>
-      <link>//uvasrg.github.io/us-v.-google/</link>
-      <pubDate>Sat, 26 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/us-v.-google/</guid>
-      <description>&lt;p&gt;Now that I&amp;rsquo;ve testified as an Expert Witness on Privacy for the US (and 52 state partners), I can share some links about US v. Google. (I&amp;rsquo;ll wait until the judgement before sharing any of my own thoughts other than to say it was a great experience and a priviledge to be able to be part of this.)&lt;/p&gt;&#xA;&lt;p&gt;The &lt;a href=&#34;https://www.justice.gov/atr/us-and-plaintiff-states-v-google-llc-2020-remedies-hearing-exhibits&#34;&gt;Department of Justice Website&lt;/a&gt; has public posts of many trial materials, including &lt;a href=&#34;https://www.justice.gov/atr/media/1397911/dl?inline&#34;&gt;&lt;strong&gt;my demonstrative slides&lt;/strong&gt;&lt;/a&gt; (with only one redaction).&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New Classes Explore Promise and Predicaments of Artificial Intelligence</title>
-      <link>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</link>
-      <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</guid>
-      <description>&lt;p&gt;&lt;em&gt;The Docket&lt;/em&gt; (UVA Law News) has an article about the AI Law class I&amp;rsquo;m helping Tom Nachbar teach:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.law.virginia.edu/news/202503/new-classes-explore-promise-and-predicaments-artificial-intelligence&#34;&gt;New Classes Explore Promise and Predicaments of Artificial Intelligence&lt;/a&gt;&lt;br&gt;&#xA;&lt;em&gt;Attorneys-in-Training Learn About Prompts, Policies and Governance&lt;/em&gt;&lt;br&gt;&#xA;The Docket, 17 March 2025&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Nachbar teamed up with David Evans, a professor of computer science at UVA, to teach the course, which, he said, is “a big part of what makes this class work.”&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;“This course takes a much more technical approach than typical law school courses do. We have the students actually going in, creating their own chatbots — they’re looking at the technology underlying generative AI,” Nachbar said. Better understanding how AI actually works, Nachbar said, is key in training lawyers to handle AI-related litigation in the future.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Can we explain AI model outputs?</title>
-      <link>//uvasrg.github.io/can-we-explain-ai-model-outputs/</link>
-      <pubDate>Fri, 21 Feb 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/can-we-explain-ai-model-outputs/</guid>
-      <description>&lt;p&gt;I gave a short talk on explanability at the &lt;em&gt;Virginia Journal of Social Policy and the Law Symposium on Artificial Intelligence&lt;/em&gt; at UVA Law School, 21 February 2025.&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/pnkhi9a8iqx797tp468ic/ailaw-symposium.pdf?rlkey=ahzw9ka13335b7odvpaap0jkp&amp;amp;dl=0&#34;&gt;&lt;em&gt;Can we explain AI model outputs?&lt;/em&gt; (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;There&amp;rsquo;s an article about the event in the Virginia Law Weekly:&#xA;&lt;a href=&#34;https://www.lawweekly.org/front-page/2025/2/26/hdt21vnfc7ygs4xf58rrg7slmmjcm8&#34;&gt;&lt;em&gt;Law School Hosts LawTech Events&lt;/em&gt;&lt;/a&gt;, 26 February 2025.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Virginia Consumer Data Protection Act</title>
-      <link>//uvasrg.github.io/virginia-consumer-data-protection-act/</link>
-      <pubDate>Fri, 19 Feb 2021 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/virginia-consumer-data-protection-act/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.josephinelamp.com/&#34;&gt;Josephine Lamp&lt;/a&gt; presented on the new data privacy law that is pending in Virginia (it still needs a few steps including expected signing by governor, but likely to go into effect Jan 1, 2023): &lt;a href=&#34;https://www.dropbox.com/s/1epulyhc30wd239/cdpa.pdf?dl=0&#34;&gt;Slides (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;This article provides a summary of the law: &lt;a href=&#34;https://www.natlawreview.com/article/virginia-passes-consumer-privacy-law-other-states-may-follow&#34;&gt;&lt;em&gt;Virginia Passes Consumer Privacy Law; Other States May Follow&lt;/em&gt;&lt;/a&gt;, National Law Review, 17 February 2021.&lt;/p&gt;&#xA;&lt;p&gt;The law itself is here: &lt;a href=&#34;https://lis.virginia.gov/cgi-bin/legp604.exe?211+ful+SB1392&#34;&gt;SB 1392: Consumer Data Protection Act&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Law on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/law/</link>
+		<description>Recent content in Law on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Sat, 26 Apr 2025 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/law/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>US v. Google</title>
+				<link>//uvasrg.github.io/us-v.-google/</link>
+				<pubDate>Sat, 26 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/us-v.-google/</guid>
+				<description>&lt;p&gt;Now that I&amp;rsquo;ve testified as an Expert Witness on Privacy for the US (and 52 state partners), I can share some links about US v. Google. (I&amp;rsquo;ll wait until the judgement before sharing any of my own thoughts other than to say it was a great experience and a priviledge to be able to be part of this.)&lt;/p&gt;&#xA;&lt;p&gt;The &lt;a href=&#34;https://www.justice.gov/atr/us-and-plaintiff-states-v-google-llc-2020-remedies-hearing-exhibits&#34;&gt;Department of Justice Website&lt;/a&gt; has public posts of many trial materials, including &lt;a href=&#34;https://www.justice.gov/atr/media/1397911/dl?inline&#34;&gt;&lt;strong&gt;my demonstrative slides&lt;/strong&gt;&lt;/a&gt; (with only one redaction).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>New Classes Explore Promise and Predicaments of Artificial Intelligence</title>
+				<link>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</link>
+				<pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</guid>
+				<description>&lt;p&gt;&lt;em&gt;The Docket&lt;/em&gt; (UVA Law News) has an article about the AI Law class I&amp;rsquo;m helping Tom Nachbar teach:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.law.virginia.edu/news/202503/new-classes-explore-promise-and-predicaments-artificial-intelligence&#34;&gt;New Classes Explore Promise and Predicaments of Artificial Intelligence&lt;/a&gt;&lt;br&gt;&#xA;&lt;em&gt;Attorneys-in-Training Learn About Prompts, Policies and Governance&lt;/em&gt;&lt;br&gt;&#xA;The Docket, 17 March 2025&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Nachbar teamed up with David Evans, a professor of computer science at UVA, to teach the course, which, he said, is “a big part of what makes this class work.”&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;“This course takes a much more technical approach than typical law school courses do. We have the students actually going in, creating their own chatbots — they’re looking at the technology underlying generative AI,” Nachbar said. Better understanding how AI actually works, Nachbar said, is key in training lawyers to handle AI-related litigation in the future.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Can we explain AI model outputs?</title>
+				<link>//uvasrg.github.io/can-we-explain-ai-model-outputs/</link>
+				<pubDate>Fri, 21 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/can-we-explain-ai-model-outputs/</guid>
+				<description>&lt;p&gt;I gave a short talk on explanability at the &lt;em&gt;Virginia Journal of Social Policy and the Law Symposium on Artificial Intelligence&lt;/em&gt; at UVA Law School, 21 February 2025.&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/pnkhi9a8iqx797tp468ic/ailaw-symposium.pdf?rlkey=ahzw9ka13335b7odvpaap0jkp&amp;amp;dl=0&#34;&gt;&lt;em&gt;Can we explain AI model outputs?&lt;/em&gt; (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;There&amp;rsquo;s an article about the event in the Virginia Law Weekly:&#xA;&lt;a href=&#34;https://www.lawweekly.org/front-page/2025/2/26/hdt21vnfc7ygs4xf58rrg7slmmjcm8&#34;&gt;&lt;em&gt;Law School Hosts LawTech Events&lt;/em&gt;&lt;/a&gt;, 26 February 2025.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Virginia Consumer Data Protection Act</title>
+				<link>//uvasrg.github.io/virginia-consumer-data-protection-act/</link>
+				<pubDate>Fri, 19 Feb 2021 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/virginia-consumer-data-protection-act/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://www.josephinelamp.com/&#34;&gt;Josephine Lamp&lt;/a&gt; presented on the new data privacy law that is pending in Virginia (it still needs a few steps including expected signing by governor, but likely to go into effect Jan 1, 2023): &lt;a href=&#34;https://www.dropbox.com/s/1epulyhc30wd239/cdpa.pdf?dl=0&#34;&gt;Slides (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;This article provides a summary of the law: &lt;a href=&#34;https://www.natlawreview.com/article/virginia-passes-consumer-privacy-law-other-states-may-follow&#34;&gt;&lt;em&gt;Virginia Passes Consumer Privacy Law; Other States May Follow&lt;/em&gt;&lt;/a&gt;, National Law Review, 17 February 2021.&lt;/p&gt;&#xA;&lt;p&gt;The law itself is here: &lt;a href=&#34;https://lis.virginia.gov/cgi-bin/legp604.exe?211+ful+SB1392&#34;&gt;SB 1392: Consumer Data Protection Act&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

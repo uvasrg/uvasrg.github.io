@@ -11,84 +11,84 @@ Font
     src: url('../fonts/NebulaSans-Light.otf') format('opentype');
     font-weight: 300;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-LightItalic.otf') format('opentype');
     font-weight: 300;
     font-style: italic;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-Book.otf') format('opentype');
     font-weight: 400;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-BookItalic.otf') format('opentype');
     font-weight: 400;
     font-style: italic;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-Medium.otf') format('opentype');
     font-weight: 500;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-MediumItalic.otf') format('opentype');
     font-weight: 500;
     font-style: italic;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-Semibold.otf') format('opentype');
     font-weight: 600;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-SemiboldItalic.otf') format('opentype');
     font-weight: 600;
     font-style: italic;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-Bold.otf') format('opentype');
     font-weight: 700;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-BoldItalic.otf') format('opentype');
     font-weight: 700;
     font-style: italic;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-Black.otf') format('opentype');
     font-weight: 900;
     font-style: normal;
-    font-display: block;
+    font-display: swap;
   }
   @font-face {
     font-family: 'Nebula Sans';
     src: url('../fonts/NebulaSans-BlackItalic.otf') format('opentype');
     font-weight: 900;
     font-style: italic;
-    font-display: block;
+    font-display: swap;
   }
   
   
@@ -155,11 +155,43 @@ Font
 
 
 /* Basic colors and fonts.  */
+html,
 body {
-    background-color: #faf8f8;
+    background-color: #ffffff;
+}
+
+body {
     color: #101730;
     font-family: 'Nebula Sans', 'Segoe UI', 'Tahoma', sans-serif;
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 1.1vw, 1.125rem);
+    line-height: 1.55;
+}
+
+/* Skip navigation for keyboard and screen-reader users. */
+.skip-link {
+    position: absolute;
+    left: -10000px;
+    top: 0.75rem;
+    z-index: 1000;
+    background: #ffffff;
+    color: #101730;
+    padding: 0.75rem 1rem;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 1px;
+}
+
+.skip-link:focus {
+    clip: auto;
+    clip-path: none;
+    height: auto;
+    left: 0.75rem;
+    overflow: visible;
+    white-space: normal;
+    width: auto;
 }
 
 /* Title and top bar navigation.  */
@@ -213,9 +245,60 @@ body {
 main {
     margin-top: 2ex;
     max-width: 1600px;
+    width: 100%;
+    padding-inline: clamp(1rem, 3vw, 2.5rem);
+    background-color: #ffffff;
     margin: 0 auto !important;
     float: none !important;
 }
+
+.article {
+    max-width: 75ch;
+    margin-inline: auto;
+}
+
+.article, .content, .whatisthis, .pagination {
+    overflow-wrap: anywhere;
+}
+
+.aies-photo-row .column {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    padding: 0.5rem;
+}
+
+.aies-photo-row img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.aies-photo-row a,
+.aies-photo-bottom a {
+    border: none;
+}
+
+.aies-photo-bottom {
+    text-align: center;
+}
+
+.aies-photo-bottom a,
+.aies-photo-bottom img {
+    display: block;
+}
+
+.aies-photo-bottom img {
+    width: 85%;
+    max-width: 100%;
+    height: auto;
+    margin: 0.5rem auto 0;
+}
+
+.camlis-bottom-row img {
+    width: 100%;
+    height: auto;
+}
+
 
 a
 {
@@ -312,6 +395,14 @@ pre {
     border-color: #101730;
     height: 2px;
     max-width: 100%;
+}
+
+.footer-subscribe {
+    font-size: 0.875rem;
+}
+
+.footer-subscribe input[type="search"] {
+    min-height: 44px;
 }
 
 /* Taxonomy terms page.  */
@@ -792,6 +883,19 @@ table {
 
     /* Hide subtitle text in mobile title bar to prevent overflow */
     .title-bar .groupstyle { display: none; }
+    .title-bar-title {
+        max-width: calc(100vw - 5rem);
+        overflow-wrap: anywhere;
+    }
+    .footer-subscribe {
+        margin-top: 1rem;
+    }
+    .button {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
 
     /* Reduce excessive side margins on excerpts, captions */
     .excerpt, .abstract {

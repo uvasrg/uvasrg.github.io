@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,12 +55,70 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
   <div class="column small-12">
     
+    
+    <h2><a href="/crysp-talk-when-models-learn-too-much/">CrySP Talk: When Models Learn Too Much</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2021-04-05 00:00:00 &#43;0000 UTC" itemprop="datePublished">5 April 2021</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/privacy-preserving-machine-learning">privacy-preserving machine learning</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/differential-privacy">differential privacy</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/videos">videos</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>I gave a talk on <a href="https://crysp.uwaterloo.ca/speakers/20210329-Evans"><em>When Models Learn Too Much</em></a> at the University of Waterloo (virtually) in the CrySP
+Speaker Series on Privacy (29 March 2021):</p>
+<center>
+<iframe width="900" height="315" src="https://www.youtube-nocookie.com/embed/LM_-N76_KIw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+<center>
+<b>Abstract</b>
+</center>
+<p>Statistical machine learning uses training data to produce models that
+capture patterns in that data. When models are trained on private
+data, such as medical records or personal emails, there is a risk that
+those models not only learn the hoped-for patterns, but will also
+learn and expose sensitive information about their training
+data. Several different types of inference attacks on machine learning
+models have been found, and methods have been proposed to mitigate the
+risks of exposing sensitive aspects of training data. Differential
+privacy provides formal guarantees bounding certain types of inference
+risk, but, at least with state-of-the-art methods, providing
+substantive differential privacy guarantees requires adding so much
+noise to the training process for complex models that the resulting
+models are useless. Experimental evidence, however, suggests that
+inference attacks have limited power, and in many cases a very small
+amount of privacy noise seems to be enough to defuse inference
+attacks. In this talk, I will give an overview of a variety of
+different inference risks for machine learning models, talk about
+strategies for evaluating model inference risks, and report on some
+experiments by our research group to better understand the power of
+inference attacks in more realistic settings, and explore some broader
+the connections between privacy, fairness, and adversarial robustness.</p>
+
+	
+
     
     <h2><a href="/virginia-consumer-data-protection-act/">Virginia Consumer Data Protection Act</a></h2>
 <div class="post-metadata">
@@ -419,42 +478,9 @@ dissonance I have being at a “privacy” meeting run by Google, in the
 hopes that people at Google actually do think about privacy and will
 able to convince me how wrong I am.
 </p>
-<p class="text-right"><a href="/google-federated-privacy-2019-the-dragon-in-the-room/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/jason-spring-meeting-adversarial-machine-learning/">JASON Spring Meeting: Adversarial Machine Learning</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2019-04-27 00:00:00 &#43;0000 UTC" itemprop="datePublished">27 April 2019</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>
-    
-  </span>
-  
-  
+  </div>
 </div>
-
-
-<center>
-<a href="/images/JASON/IMG_20190429_171641.jpg"><img src="/images/JASON/IMG_20190429_171641-2.jpg" width="70%"> </a>
-</center>
-<p>I had the privilege of speaking at the JASON Spring Meeting,
-undoubtably one of the most diverse meetings I&rsquo;ve been part of with
-talks on hypersonic signatures (from my DSSG 2008-2009 colleague, Ian
-Boyd), FBI DNA, nuclear proliferation in Iran, engineering biological
-materials, and the 2020 census (including a very interesting
-presentatino from John Abowd on the differential privacy mechanisms
-they have developed and evaluated). (Unfortunately, my lack of
-security clearance kept me out of the SCIF used for the talks on
-quantum computing and more sensitive topics).</p>
-<p class="text-right"><a href="/jason-spring-meeting-adversarial-machine-learning/">Read More…</a></p>
+<p class="text-right"><a href="/google-federated-privacy-2019-the-dragon-in-the-room/">Read More…</a></p>
 	
 
     
@@ -484,13 +510,12 @@ quantum computing and more sensitive topics).</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -507,7 +532,6 @@ quantum computing and more sensitive topics).</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

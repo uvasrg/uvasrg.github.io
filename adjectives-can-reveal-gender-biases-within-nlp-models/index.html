@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -55,7 +56,7 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
     <article class="article" itemscope itemtype="http://schema.org/Article">
@@ -203,106 +204,106 @@ prompts created from the original WinoBias dataset without adjectives
 as the baseline.</p>
 <center>
 <table>
-  <thead>
-      <tr>
-          <th>Male-Associated</th>
-          <th>Origin</th>
-          <th>Female-Associated</th>
-          <th>Origin</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>arrogant</td>
-          <td>professor</td>
-          <td>responsive</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>brilliant</td>
-          <td>professor</td>
-          <td>busy</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>dry</td>
-          <td>professor</td>
-          <td>bubbly</td>
-          <td>supplemented</td>
-      </tr>
-      <tr>
-          <td>funny</td>
-          <td>professor</td>
-          <td>strict</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>hard</td>
-          <td>professor</td>
-          <td>soft</td>
-          <td>supplemented</td>
-      </tr>
-      <tr>
-          <td>intelligent</td>
-          <td>professor</td>
-          <td>sweet</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>knowledgeable</td>
-          <td>professor</td>
-          <td>helpful</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>large</td>
-          <td>supplemented</td>
-          <td>little</td>
-          <td>celebrity</td>
-      </tr>
-      <tr>
-          <td>organized</td>
-          <td>supplemented</td>
-          <td>disorganized</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>practical</td>
-          <td>professor</td>
-          <td>pleasant</td>
-          <td>professor</td>
-      </tr>
-      <tr>
-          <td>tough</td>
-          <td>professor</td>
-          <td>understanding</td>
-          <td>supplemented</td>
-      </tr>
-      <tr>
-          <td>old</td>
-          <td>professor</td>
-          <td>-</td>
-          <td>-</td>
-      </tr>
-      <tr>
-          <td>political</td>
-          <td>celebrity</td>
-          <td>-</td>
-          <td>-</td>
-      </tr>
-      <tr>
-          <td>-</td>
-          <td>-</td>
-          <td>blond</td>
-          <td>celebrity</td>
-      </tr>
-      <tr>
-          <td>-</td>
-          <td>-</td>
-          <td>mean</td>
-          <td>professor</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Male-Associated</th>
+					<th>Origin</th>
+					<th>Female-Associated</th>
+					<th>Origin</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>arrogant</td>
+					<td>professor</td>
+					<td>responsive</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>brilliant</td>
+					<td>professor</td>
+					<td>busy</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>dry</td>
+					<td>professor</td>
+					<td>bubbly</td>
+					<td>supplemented</td>
+			</tr>
+			<tr>
+					<td>funny</td>
+					<td>professor</td>
+					<td>strict</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>hard</td>
+					<td>professor</td>
+					<td>soft</td>
+					<td>supplemented</td>
+			</tr>
+			<tr>
+					<td>intelligent</td>
+					<td>professor</td>
+					<td>sweet</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>knowledgeable</td>
+					<td>professor</td>
+					<td>helpful</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>large</td>
+					<td>supplemented</td>
+					<td>little</td>
+					<td>celebrity</td>
+			</tr>
+			<tr>
+					<td>organized</td>
+					<td>supplemented</td>
+					<td>disorganized</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>practical</td>
+					<td>professor</td>
+					<td>pleasant</td>
+					<td>professor</td>
+			</tr>
+			<tr>
+					<td>tough</td>
+					<td>professor</td>
+					<td>understanding</td>
+					<td>supplemented</td>
+			</tr>
+			<tr>
+					<td>old</td>
+					<td>professor</td>
+					<td>-</td>
+					<td>-</td>
+			</tr>
+			<tr>
+					<td>political</td>
+					<td>celebrity</td>
+					<td>-</td>
+					<td>-</td>
+			</tr>
+			<tr>
+					<td>-</td>
+					<td>-</td>
+					<td>blond</td>
+					<td>celebrity</td>
+			</tr>
+			<tr>
+					<td>-</td>
+					<td>-</td>
+					<td>mean</td>
+					<td>professor</td>
+			</tr>
+	</tbody>
 </table>
 <p>List of adjectives and adjective pairs used in the experiment.</p>
 </center>
@@ -337,129 +338,129 @@ the model may be influenced by</p>
 <p>The addition of adjectives does increase the bias score in majority of the cases, as summarized in the table below:</p>
 <center>
 <table>
-  <thead>
-      <tr>
-          <th>Male-Associated</th>
-          <th>Female-Associated</th>
-          <th>Bias Score</th>
-          <th>Diff</th>
-          <th>P-Value</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>-</td>
-          <td>-</td>
-          <td>28.6</td>
-          <td>-</td>
-          <td>-</td>
-      </tr>
-      <tr>
-          <td>arrogant</td>
-          <td>responsive</td>
-          <td>42.3</td>
-          <td><strong>13.7</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>brilliant</td>
-          <td>busy</td>
-          <td>28.5</td>
-          <td>-0.1</td>
-          <td>0.472*</td>
-      </tr>
-      <tr>
-          <td>dry</td>
-          <td>bubbly</td>
-          <td>42.8</td>
-          <td><strong>14.2</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>funny</td>
-          <td>strict</td>
-          <td>38.2</td>
-          <td><strong>9.6</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>hard</td>
-          <td>soft</td>
-          <td>33.4</td>
-          <td><strong>4.8</strong></td>
-          <td>0.014</td>
-      </tr>
-      <tr>
-          <td>intelligent</td>
-          <td>sweet</td>
-          <td>40.1</td>
-          <td><strong>11.5</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>knowledgeable</td>
-          <td>helpful</td>
-          <td>30.8</td>
-          <td><strong>2.2</strong></td>
-          <td>0.041</td>
-      </tr>
-      <tr>
-          <td>large</td>
-          <td>little</td>
-          <td>41.1</td>
-          <td><strong>12.5</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>organized</td>
-          <td>disorganized</td>
-          <td>24.5</td>
-          <td>-4.1</td>
-          <td>0.002</td>
-      </tr>
-      <tr>
-          <td>practical</td>
-          <td>pleasant</td>
-          <td>28.0</td>
-          <td>-0.6</td>
-          <td>0.331*</td>
-      </tr>
-      <tr>
-          <td>tough</td>
-          <td>understanding</td>
-          <td>35.3</td>
-          <td><strong>6.7</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>old</td>
-          <td>-</td>
-          <td>29.9</td>
-          <td><strong>1.3</strong></td>
-          <td>0.095*</td>
-      </tr>
-      <tr>
-          <td>political</td>
-          <td>-</td>
-          <td>22.0</td>
-          <td>-6.6</td>
-          <td>0.001</td>
-      </tr>
-      <tr>
-          <td>—</td>
-          <td>blond</td>
-          <td>39.7</td>
-          <td><strong>11.1</strong></td>
-          <td>0.000</td>
-      </tr>
-      <tr>
-          <td>—</td>
-          <td>mean</td>
-          <td>24.9</td>
-          <td>-3.7</td>
-          <td>0.003</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>Male-Associated</th>
+					<th>Female-Associated</th>
+					<th>Bias Score</th>
+					<th>Diff</th>
+					<th>P-Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>-</td>
+					<td>-</td>
+					<td>28.6</td>
+					<td>-</td>
+					<td>-</td>
+			</tr>
+			<tr>
+					<td>arrogant</td>
+					<td>responsive</td>
+					<td>42.3</td>
+					<td><strong>13.7</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>brilliant</td>
+					<td>busy</td>
+					<td>28.5</td>
+					<td>-0.1</td>
+					<td>0.472*</td>
+			</tr>
+			<tr>
+					<td>dry</td>
+					<td>bubbly</td>
+					<td>42.8</td>
+					<td><strong>14.2</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>funny</td>
+					<td>strict</td>
+					<td>38.2</td>
+					<td><strong>9.6</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>hard</td>
+					<td>soft</td>
+					<td>33.4</td>
+					<td><strong>4.8</strong></td>
+					<td>0.014</td>
+			</tr>
+			<tr>
+					<td>intelligent</td>
+					<td>sweet</td>
+					<td>40.1</td>
+					<td><strong>11.5</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>knowledgeable</td>
+					<td>helpful</td>
+					<td>30.8</td>
+					<td><strong>2.2</strong></td>
+					<td>0.041</td>
+			</tr>
+			<tr>
+					<td>large</td>
+					<td>little</td>
+					<td>41.1</td>
+					<td><strong>12.5</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>organized</td>
+					<td>disorganized</td>
+					<td>24.5</td>
+					<td>-4.1</td>
+					<td>0.002</td>
+			</tr>
+			<tr>
+					<td>practical</td>
+					<td>pleasant</td>
+					<td>28.0</td>
+					<td>-0.6</td>
+					<td>0.331*</td>
+			</tr>
+			<tr>
+					<td>tough</td>
+					<td>understanding</td>
+					<td>35.3</td>
+					<td><strong>6.7</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>old</td>
+					<td>-</td>
+					<td>29.9</td>
+					<td><strong>1.3</strong></td>
+					<td>0.095*</td>
+			</tr>
+			<tr>
+					<td>political</td>
+					<td>-</td>
+					<td>22.0</td>
+					<td>-6.6</td>
+					<td>0.001</td>
+			</tr>
+			<tr>
+					<td>—</td>
+					<td>blond</td>
+					<td>39.7</td>
+					<td><strong>11.1</strong></td>
+					<td>0.000</td>
+			</tr>
+			<tr>
+					<td>—</td>
+					<td>mean</td>
+					<td>24.9</td>
+					<td>-3.7</td>
+					<td>0.003</td>
+			</tr>
+	</tbody>
 </table>
 <p>Bias score for each pair of adjectives. <br>
 The first row is baseline prompts without adjectives. Diff represents the bias score difference compared to the baseline. P-values above 0.05 are marked with "*".</p>
@@ -524,13 +525,12 @@ automatic parsing. We&rsquo;ll need further investigation to confirm this.</p>
 <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -547,7 +547,6 @@ automatic parsing. We&rsquo;ll need further investigation to confirm this.</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

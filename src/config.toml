@@ -1,8 +1,11 @@
 baseurl = "//uvasrg.github.io/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Security Research Group"
 copyright = "Privacy and Security Research at the University of Virginia"
 theme = "srg"
+
+[security]
+allowContent = ['! ^text/org$']
 
 [pagination]
 pagerSize = 10

@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,12 +55,62 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
   <div class="column small-12">
     
+    
+    <h2><a href="/proxyaudit-at-aies-2026/">ProxyAudit at AIES 2026</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-10-11 00:00:00 &#43;0000 UTC" itemprop="datePublished">11 October 2026</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/ai-fairness">AI fairness</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/bias">bias</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/text-to-image">text-to-image</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/nia-mucher">Nia Mucher</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/ngan-pham">Ngan Pham</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/jason-chin">Jason Chin</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/aaron-brown">Aaron Brown</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/david-evans">David Evans</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>Nia Mucher presented ProxyAudit at <a href="https://www.aies-conference.com/2026/">AIES 2026</a> in Malmö, Sweden:</p>
+<blockquote>
+<p>Nia Mucher, Ngan Pham, Jason Chin, Aaron Brown, and David Evans. <a href="https://doi.org/10.1609/aies.v9i3.43272"><em>A Proxy-Based Method for Measuring Racial Disparities in Text-to-Image Generators</em></a>. In <a href="https://www.aies-conference.com/2026/"><em>Ninth AAAI/ACM Conference on AI, Ethics, and Society</em></a>. October 2026. [<a href="https://arxiv.org/abs/2611.07132">arXiv</a>]</p>
+</blockquote>
+<div style="width: 85%; margin: 1.5rem auto; text-align: center;">
+  <a href="//ProxyAudit.github.io">
+    <img src="/images/aies2026/aies-screenshot.png" alt="ProxyAudit website hero showing the rotating software developer prompt and generated portraits" style="width: 100%; height: auto;">
+  </a><br>
+<p>Demo at <a href="https://proxyaudit.github.io/">ProxyAudit.github.io</a></p>
+</div>
+<p>
+ProxyAudit adapts the same "proxy variable" methods used for decades in U.S. employment and housing discrimination law (occupation, geography, and surname) to audit image-generation models for racial and skin-tone bias.
+</p>
+<p class="text-right"><a href="/proxyaudit-at-aies-2026/">Read More…</a></p>
+	
+
     
     <h2><a href="/emnlp-unsupervised-concept-vector-extraction-for-bias-control-in-llms/">EMNLP: Unsupervised Concept Vector Extraction for Bias Control in LLMs</a></h2>
 <div class="post-metadata">
@@ -255,13 +306,12 @@ with feminine cues <a href="https://doi.org/10.1162/tacl_a_00401">(Savoldi et al
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -278,7 +328,6 @@ with feminine cues <a href="https://doi.org/10.1162/tacl_a_00401">(Savoldi et al
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

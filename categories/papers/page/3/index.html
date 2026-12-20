@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,12 +55,98 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
   <div class="column small-12">
     
+    
+    <h2><a href="/intrinsic-robustness-using-conditional-gans/">Intrinsic Robustness using Conditional GANs</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2020-08-14 00:00:00 &#43;0000 UTC" itemprop="datePublished">14 August 2020</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/aistats">AISTATS</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/xiao-zhang">Xiao Zhang</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/jinghui-chen">Jinghui Chen</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/quanquan-gu">Quanquan Gu</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>The video of Xiao&rsquo;s presentation for AISTATS 2020 is now available:
+<a href="https://slideslive.com/38930305/understanding-the-intrinsic-robustness-of-image-distributions-using-conditional-generative-models"><em>Understanding the Intrinsic Robustness of Image Distributions using Conditional Generative Models</em></a></p>
+<p>Starting with Gilmer et al. (2018), several works have demonstrated
+the inevitability of adversarial examples based on different
+assumptions about the underlying input probability space. It remains
+unclear, however, whether these results apply to natural image
+distributions. In this work, we assume the underlying data
+distribution is captured by some conditional generative model, and
+prove intrinsic robustness bounds for a general class of classifiers,
+which solves an open problem in Fawzi et al. (2018). Building upon the
+state-of-the-art conditional generative models, we study the intrinsic
+robustness of two common image benchmarks under <em>l</em><sub>2</sub>
+perturbations, and show the existence of a large gap between the
+robustness limits implied by our theory and the adversarial robustness
+achieved by current state-of-the-art robust models.</p>
+<p class="text-right"><a href="/intrinsic-robustness-using-conditional-gans/">Read More…</a></p>
+	
+
+    
+    <h2><a href="/hybrid-batch-attacks-at-usenix-security-2020/">Hybrid Batch Attacks at USENIX Security 2020</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2020-08-13 00:00:00 &#43;0000 UTC" itemprop="datePublished">13 August 2020</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/fnu-suya">Fnu Suya</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/yuan-tian">Yuan Tian</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/jianfeng-chi">Jianfeng Chi</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/usenix-security">USENIX Security</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>Here&rsquo;s the video for Suya&rsquo;s presentation on <a href="/usenix-security-2020-hybrid-batch-attacks">Hybrid Batch Attacks</a> at USENIX Security 2020:</p>
+<center>
+  <video width="90%" id="usenix-media-video-1" data-setup="{}" poster="" class="video-js vjs-default-skin vjs-big-play-centered" preload="auto" controls>
+    <source src='https://2459d6dc103cb5933875-c0245c5c937c5dedcca3f1764ecc9b2f.ssl.cf2.rackcdn.com/sec20/videos/0813/s5_machine_learning_1/3_sec20summer-paper412-presentation-video.mp4' type='video/mp4; codecs="avc1.42E01E, mp4a.40.2"'>
+  </video><br> 
+<a href="https://2459d6dc103cb5933875-c0245c5c937c5dedcca3f1764ecc9b2f.ssl.cf2.rackcdn.com/sec20/videos/0813/s5_machine_learning_1/3_sec20summer-paper412-presentation-video.mp4">Download Video [mp4]</a></p>
+</center>
+<p><a href="/usenix-security-2020-hybrid-batch-attacks">Blog Post</a><br>
+Paper: [<a href="/docs/hybrid_attack.pdf">PDF</a>] [<a href="https://arxiv.org/abs/1908.07000">arXiv</a>]</p>
+
+	
+
     
     <h2><a href="/pointwise-paraphrase-appraisal-is-potentially-problematic/">Pointwise Paraphrase Appraisal is Potentially Problematic</a></h2>
 <div class="post-metadata">
@@ -106,6 +193,7 @@ perform poorly on simple tasks like identifying pairs with two
 identical sentences. Moreover, we show that these models may even
 predict a pair of randomly-selected sentences with higher paraphrase
 score than a pair of identical ones.</p>
+</blockquote>
 <p class="text-right"><a href="/pointwise-paraphrase-appraisal-is-potentially-problematic/">Read More…</a></p>
 	
 
@@ -150,6 +238,8 @@ candidate adversarial examples that transfer to the target model.</p>
 <li>
 <p><strong>Optimization Attacks</strong> use queries to the target model and apply
 optimization techniques to search for adversarial examples.</p>
+</li>
+</ul>
 <p class="text-right"><a href="/usenix-security-2020-hybrid-batch-attacks/">Read More…</a></p>
 	
 
@@ -402,94 +492,13 @@ classification accuracy.</p>
 	
 
     
-    <h2><a href="/a-pragmatic-introduction-to-secure-multi-party-computation/">A Pragmatic Introduction to Secure Multi-Party Computation</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2018-12-19 00:00:00 &#43;0000 UTC" itemprop="datePublished">19 December 2018</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/secure-computation">secure computation</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/vladimir-kolesnikov">Vladimir Kolesnikov</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/mike-rosulek">Mike Rosulek</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p><a href="//securecomputation.org"><img src="/images/pragmaticmpc.jpg" align="right"></a></p>
-<p><em>A Pragmatic Introduction to Secure Multi-Party Computation</em>,
-co-authored with Vladimir Kolesnikov and Mike Rosulek, is now
-published by Now Publishers in their
-<a href="https://www.nowpublishers.com/SEC"><em>Foundations and Trends in Privacy and Security</em></a> series.</p>
-<p>You can download the book for free (we retain the copyright and are
-allowed to post an open version) from
-<a href="//securecomputation.org">securecomputation.org</a>, or buy an PDF
-version from the published for $260 (there is also a printed $99
-version).</p>
-<div class="abstract">
-Secure multi-party computation (MPC) has evolved from a theoretical
-curiosity in the 1980s to a tool for building real systems today. Over
-the past decade, MPC has been one of the most active research areas in
-both theoretical and applied cryptography. This book introduces
-several important MPC protocols, and surveys methods for improving the
-efficiency of privacy-preserving applications built using MPC. Besides
-giving a broad overview of the field and the insights of the main
-constructions, we overview the most currently active areas of MPC
-research and aim to give readers insights into what problems are
-practically solvable using MPC today and how different threat models
-and assumptions impact the practicality of different approaches.
-</div>
-	
-
-    
-    <h2><a href="/neurips-2018-distributed-learning-without-distress/">NeurIPS 2018: Distributed Learning without Distress</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2018-12-08 00:00:00 &#43;0000 UTC" itemprop="datePublished">8 December 2018</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/privacy-preserving-machine-learning">privacy-preserving machine learning</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/secure-computation">secure computation</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/bargav-jayaraman">Bargav Jayaraman</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p>Bargav Jayaraman presented our work on privacy-preserving machine learning at the <a href="https://nips.cc/Conferences/2018/">32<sup>nd</sup> <em>Conference on Neural Information Processing Systems</em></a> (NeurIPS 2018) in Montreal.</p>
-<p><em>Distributed learning</em> (sometimes known as <em>federated learning</em>)
-allows a group of independent data owners to collaboratively learn a
-model over their data sets without exposing their private data.  Our
-approach combines <em>differential privacy</em> with secure <em>multi-party
-computation</em> to both protect the data during training and produce a
-model that provides privacy against inference attacks.</p>
-<p class="text-right"><a href="/neurips-2018-distributed-learning-without-distress/">Read More…</a></p>
-	
-
-    
     <div class="row">
   <div class="column small-12">
     <ul class="pagination" role="navigation" aria-label="Pagination">
       
-      <li><span>Page 3 of 3</span></li>      
+      <li class="arrow" aria-disabled="true"><a href="/categories/papers/page/4/">&laquo; <em>Older<span class="show-for-sr"> blog entries</span></em></a></li>
+      
+      <li><span>Page 3 of 4</span></li>      
       
       <li class="arrow" aria-disabled="true"><a href="/categories/papers/page/2/"><em>Newer<span class="show-for-sr"> blog entries</span></em>:&nbsp;&raquo;</a></li>
       
@@ -509,13 +518,12 @@ model that provides privacy against inference attacks.</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -532,7 +540,6 @@ model that provides privacy against inference attacks.</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

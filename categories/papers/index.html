@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,12 +55,102 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
   <div class="column small-12">
     
+    
+    <h2><a href="/evolution-of-log-based-detection-rules/">Evolution of Log-Based Detection Rules</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-10-15 00:00:00 &#43;0000 UTC" itemprop="datePublished">15 October 2026</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/detection-rules">detection rules</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/security">security</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/sigma">Sigma</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/splunk">Splunk</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/minjun-long">Minjun Long</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/david-evans">David Evans</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>Minjun (Elena) Long&rsquo;s paper on <a href="https://elena6918.github.io/assets/pdf/SP_Rules_2027.pdf"><em>Evolution of Log-Based Detection Rules in Public Repositories</em></a> will be presented at the <a href="https://sp2027.ieee-security.org/cfpapers.html">48th IEEE Symposium on Security and Privacy</a>, May 17–20, 2027, Montréal, Canada.</p>
+<div style="margin-left: 2.5em;">
+<p>Minjun Long and David Evans. <a href="https://arxiv.org/abs/2605.05383"><em>Evolution of Log-Based Detection Rules in Public Repositories</em></a>. In <a href="https://sp2027.ieee-security.org/cfpapers.html">48th IEEE Symposium on Security and Privacy</a> (Montréal 2027). [<a href="https://arxiv.org/abs/2605.05383">arXiv</a>]
+[<a href="https://elena6918.github.io/assets/pdf/SP_Rules_2027.pdf">PDF</a>]
+[<a href="https://github.com/Elena6918/Evolution-of-Log-Based-Detection-Rules">Code</a>]</p>
+</div>
+<p>We present the first longitudinal analysis of detection rule evolution across two widely used repositories: the community-driven Sigma project and the curated Splunk Security Content (SSC). To compare rule versions based on detection logic rather than surface syntax, we introduce a predicate graph intermediate representation that canonicalizes the logical structure of a rule, together with a tree alignment procedure for analyzing changes across revisions.</p>
+<p class="text-right"><a href="/evolution-of-log-based-detection-rules/">Read More…</a></p>
+	
+
+    
+    <h2><a href="/proxyaudit-at-aies-2026/">ProxyAudit at AIES 2026</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-10-11 00:00:00 &#43;0000 UTC" itemprop="datePublished">11 October 2026</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/ai-fairness">AI fairness</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/bias">bias</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/text-to-image">text-to-image</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/nia-mucher">Nia Mucher</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/ngan-pham">Ngan Pham</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/jason-chin">Jason Chin</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/aaron-brown">Aaron Brown</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/david-evans">David Evans</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>Nia Mucher presented ProxyAudit at <a href="https://www.aies-conference.com/2026/">AIES 2026</a> in Malmö, Sweden:</p>
+<blockquote>
+<p>Nia Mucher, Ngan Pham, Jason Chin, Aaron Brown, and David Evans. <a href="https://doi.org/10.1609/aies.v9i3.43272"><em>A Proxy-Based Method for Measuring Racial Disparities in Text-to-Image Generators</em></a>. In <a href="https://www.aies-conference.com/2026/"><em>Ninth AAAI/ACM Conference on AI, Ethics, and Society</em></a>. October 2026. [<a href="https://arxiv.org/abs/2611.07132">arXiv</a>]</p>
+</blockquote>
+<div style="width: 85%; margin: 1.5rem auto; text-align: center;">
+  <a href="//ProxyAudit.github.io">
+    <img src="/images/aies2026/aies-screenshot.png" alt="ProxyAudit website hero showing the rotating software developer prompt and generated portraits" style="width: 100%; height: auto;">
+  </a><br>
+<p>Demo at <a href="https://proxyaudit.github.io/">ProxyAudit.github.io</a></p>
+</div>
+<p>
+ProxyAudit adapts the same "proxy variable" methods used for decades in U.S. employment and housing discrimination law (occupation, geography, and surname) to audit image-generation models for racial and skin-tone bias.
+</p>
+<p class="text-right"><a href="/proxyaudit-at-aies-2026/">Read More…</a></p>
+	
+
     
     <h2><a href="/beyond-indistinguishability/">Beyond Indistinguishability</a></h2>
 <div class="post-metadata">
@@ -427,113 +518,13 @@ models.</p>
 	
 
     
-    <h2><a href="/sok-let-the-privacy-games-begin-a-unified-treatment-of-data-inference-privacy-in-machine-learning/">SoK: Let the Privacy Games Begin! A Unified Treatment of Data Inference Privacy in Machine Learning</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2023-05-26 00:00:00 &#43;0000 UTC" itemprop="datePublished">26 May 2023</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/ahmed-salem">Ahmed Salem</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/anshuman-suri">Anshuman Suri</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/giovanni-cherubin">Giovanni Cherubin</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/boris-k%c3%b6pf">Boris Köpf</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/andrew-paverd">Andrew Paverd</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/shruti-tople">Shruti Tople</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/santiago-zanella-b%c3%a9guelin">Santiago Zanella-Béguelin</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/privacy-preserving-machine-learning">privacy-preserving machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/membership-inference">membership inference</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/inference-privacy">inference privacy</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p>Our paper on the use of cryptographic-style games to model inference privacy is published in <a href="https://www.ieee-security.org/TC/SP2023/"><em>IEEE Symposium on Security and Privacy</em></a> (Oakland):</p>
-<blockquote>
-<a href="https://www.microsoft.com/en-us/research/people/t-salemahmed/>Ahmed Salem</a>, <a href="https://www.microsoft.com/en-us/research/people/gcherubin/">Giovanni Cherubin</a>, <a href="https://www.cs.virginia.edu/evans"/David Evans</a>, <a href="https://www.microsoft.com/en-us/research/people/bokoepf/">Boris Köpf</a>, <a href="https://www.microsoft.com/en-us/research/people/anpaverd/">Andrew Paverd</a>, <a href="https://www.anshumansuri.com/">Anshuman Suri</a>, <a href="https://www.microsoft.com/en-us/research/people/shtople/">Shruti Tople</a>, and <a href="https://www.microsoft.com/en-us/research/people/santiago/">Santiago Zanella-Béguelin</a>. <em>SoK: Let the Privacy Games Begin! A Unified Treatment of Data Inference Privacy in Machine Learning</em>. IEEE Symposium on Security and Privacy, 2023. [<a href="https://arxiv.org/abs/2212.10986">Arxiv</a>]
-</blockquote>
-<h2></h2>
-<center>
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Tired of diverse definitions of machine learning privacy risks? Curious about game-based definitions? In our paper, we present privacy games as a tool for describing and analyzing privacy risks in machine learning. Join us on May 22nd, 11 AM <a href="https://twitter.com/IEEESSP?ref_src=twsrc%5Etfw">@IEEESSP</a> &#39;23 <a href="https://t.co/NbRuTmHyd2">https://t.co/NbRuTmHyd2</a> <a href="https://t.co/CIzsT7UY4b">pic.twitter.com/CIzsT7UY4b</a></p>
-<p class="text-right"><a href="/sok-let-the-privacy-games-begin-a-unified-treatment-of-data-inference-privacy-in-machine-learning/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/cvpr-2023-manipulating-transfer-learning-for-property-inference/">CVPR 2023: Manipulating Transfer Learning for Property Inference</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2023-05-02 00:00:00 &#43;0000 UTC" itemprop="datePublished">2 May 2023</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/yulong-tian">Yulong Tian</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/anshuman-suri">Anshuman Suri</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/fnu-suya">Fnu Suya</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/privacy-preserving-machine-learning">privacy-preserving machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/distribution-inference">distribution inference</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/inference-privacy">inference privacy</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/transfer-learning">transfer learning</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<h1 id="manipulating-transfer-learning-for-property-inference">Manipulating Transfer Learning for Property Inference</h1>
-<p>Transfer learning is a popular method to train deep learning models
-efficiently. By reusing parameters from upstream pre-trained models,
-the downstream trainer can use fewer computing resources to train
-downstream models, compared to training models from scratch.</p>
-<p>The figure below shows the typical process of transfer learning for
-vision tasks:</p>
-<center>
-<a href="/images/mtlpi/fig1.png"><img src="/images/mtlpi/fig1.png" width="80%"></a>
-</center>
-<p>However, the nature of transfer learning can be exploited by a
-malicious upstream trainer, leading to severe risks to the downstream
-trainer.</p>
-<p class="text-right"><a href="/cvpr-2023-manipulating-transfer-learning-for-property-inference/">Read More…</a></p>
-	
-
-    
     <div class="row">
   <div class="column small-12">
     <ul class="pagination" role="navigation" aria-label="Pagination">
       
       <li class="arrow" aria-disabled="true"><a href="/categories/papers/page/2/">&laquo; <em>Older<span class="show-for-sr"> blog entries</span></em></a></li>
       
-      <li><span>Page 1 of 3</span></li>      
+      <li><span>Page 1 of 4</span></li>      
       
     </ul>    
     All Posts by <a href="//uvasrg.github.io/categories">Category</a> or <a href="//uvasrg.github.io/tags">Tags</a>.
@@ -551,13 +542,12 @@ trainer.</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -574,7 +564,6 @@ trainer.</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

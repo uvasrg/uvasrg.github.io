@@ -1,139 +1,166 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>David Evans on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/david-evans/</link>
-    <description>Recent content in David Evans on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Mon, 11 May 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/david-evans/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Beyond Indistinguishability</title>
-      <link>//uvasrg.github.io/beyond-indistinguishability/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/beyond-indistinguishability/</guid>
-      <description>&lt;p&gt;Ruixuan Liu has made an &lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;interactive demo of our work on measuring extraction risk&lt;/a&gt; in LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/extractiondemo.png&#34; width=70%&gt;&lt;/img&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Ruixuan will present the paper at IEEE Security and Privacy:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ruixuan Liu, David Evans, Li Xiong. &lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;&lt;em&gt;Beyond Indistinguishability: Measuring Extraction Risk in LLM APIs&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://sp2026.ieee-security.org/&#34;&gt;47&lt;sup&gt;th&lt;/sup&gt; IEEE Symposium on Security and Privacy&lt;/a&gt; (Oakland). [&lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;arXiv&lt;/a&gt;] [&lt;a href=&#34;https://github.com/Emory-AIMS/Inextractability&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Visit to University of Tennessee</title>
-      <link>//uvasrg.github.io/visit-to-university-of-tennessee/</link>
-      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/visit-to-university-of-tennessee/</guid>
-      <description>&lt;p&gt;Had a great time visiting &lt;a href=&#34;https://fsuya.org/&#34;&gt;Professor Suya&lt;/a&gt; at the University of Tennessee, Knoxville.&lt;/p&gt;&#xA;&lt;p&gt;I gave a talk (mostly on Hannah&amp;rsquo;s work, but also including some new work by Nia) in the &lt;a href=&#34;https://trustai-seminar.github.io/&#34;&gt;Tennessee RobUst, Secure, and Trustworthy AI Seminar&lt;/a&gt; (TRUST-AI) organized by Suya:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;, &lt;a href=&#34;https://calendar.utk.edu/event/david-evans-uva-tilting-the-bobbytables-and-steering-the-censorship&#34;&gt;TRUST-AI Distinguished Seminar Seriesand Center for Social Theory&lt;/a&gt;. University of Tennessee, Knoxville. 27 March 2026.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;center&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/receivingaward.jpg&#34; width=&#34;85%&#34;&gt;&#xA;&lt;/center&gt;&#xA;&lt;table&gt;&#xA;&lt;tr&gt;&#xA;&lt;td width=&#34;42%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/knoxvilleslide.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;td width=&#34;50%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/aftertalk.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr&gt;&#xA;&lt;td colspan=2&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/outsidehall.jpg&#34;&gt;&lt;center&gt;&#xA;&lt;a href=&#34;https://github.com/OnyHoque&#34;&gt;Ony Hoque&lt;/a&gt;, &lt;a href=&#34;https://fsuya.org/&#34;&gt;Suya&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;, and &lt;a href=&#34;https://sanskaramgain.com.np/&#34;&gt;Sanskar Amgain&lt;/a&gt; &#xA;&lt;/center&gt;&lt;/td&gt;&#xA;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>University of Wisconsin Talk</title>
-      <link>//uvasrg.github.io/university-of-wisconsin-talk/</link>
-      <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/university-of-wisconsin-talk/</guid>
-      <description>&lt;p&gt;I visited the University of Wisconsin-Madison, and gave a talk mostly on &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt;&amp;rsquo;s work in their amazing new Morgridge Hall CS building:&lt;/p&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/uwisc.png&#34; alt=&#34;University of Wisconsin&#34; width=&#34;30%&#34; align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://today.wisc.edu/events/view/215156&#34;&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Abstract:  AI systems including Large Language Models (LLMs) increasingly influence human writing, thoughts, and actions, yet our ability to measure and control the behavior of these systems is inadequate. In this talk, I will describe some of the risks of uses of language models and ways to measure biases in LLMs. Then, I will advocate for measurement and control strategies that depend on analysis and manipulation of internal representations, and show how a simple inference-time intervention can be used to mitigate gender bias and control model censorship without degrading overall model utility.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Exchange Podcast</title>
-      <link>//uvasrg.github.io/ai-exchange-podcast/</link>
-      <pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/ai-exchange-podcast/</guid>
-      <description>&lt;img src=&#34;//uvasrg.github.io/images/ai-exchange-logo.webp&#34; width=150 align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;I was a guest, together with &lt;a href=&#34;https://datascience.virginia.edu/people/chirag-agarwal&#34;&gt;Chirag Agarwal&lt;/a&gt; on the AI Exchange podcast hosted by Ryan Wright and Varun Korisapati:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://aiatuva.substack.com/p/ai-exchange-uva-podcast-episode-4&#34;&gt;&lt;strong&gt;AI Exchange @ UVA Podcast, Episode 4&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Topic: &lt;em&gt;Trustworthy AI depends on ensuring security, privacy, fairness, and explainability&lt;/em&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Olsen Bicentennial Professor</title>
-      <link>//uvasrg.github.io/olsen-bicentennial-professor/</link>
-      <pubDate>Fri, 12 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/olsen-bicentennial-professor/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;m honored to have been elected the &amp;ldquo;Olsen Bicentennial Professor of Engineering&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;The appointment is in the 12 Septemember 2025 &lt;a href=&#34;https://bov.virginia.edu/sites/bov/files/2025-10/%2725%20SEPTEMBER%2011-12%20FULL%20BOARD%20MINUTES.pdf&#34;&gt;Board of Visitors minutes&lt;/a&gt; (page 13072):&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/bov-excerpt1.png&#34; width=&#34;90%&#34; alt=&#34;RESOLVED, the actions relating to the chairholders are approved as shown below:&#34;&gt;&lt;br&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/bov-excerpt2.png&#34; width=&#34;90%&#34; alt=&#34;David E. Evans, as Olsen Bicentennial Professor of Engineering, for the periodAugust 25, 2025 through August 24, 2030. Evans will continue as Professor of Computer&#xA;Science, without term.&#34;&gt;&lt;br&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;The professorship was created by a gift from Greg Olsen in 2019 to celebrate the bicentennial of the University&amp;rsquo;s founding in 1819:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Steering the CensorShip</title>
-      <link>//uvasrg.github.io/steering-the-censorship/</link>
-      <pubDate>Sun, 27 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/steering-the-censorship/</guid>
-      <description>&lt;center&gt;&#xA;&lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steeringexamples.png&#34; width=&#34;80%&#34; alt=&#34;Steering Censorship Examples&#34;&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;em&gt;Orthodoxy means not thinking—not needing to think.&lt;/em&gt;&lt;br&gt;&#xA;(George Orwell, 1984)&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;h3&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Uncovering Representation Vectors for LLM &amp;lsquo;Thought&amp;rsquo; Control&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hannah Cyberey&amp;rsquo;s &lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;strong&gt;blog post&lt;/strong&gt;&lt;/a&gt; summarizes our work on controlling the censorship imposed through refusal and thought suppression in model outputs.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Paper:&lt;/strong&gt; Hannah Cyberey and David Evans. &lt;a href=&#34;https://arxiv.org/abs/2504.17130&#34;&gt;&lt;em&gt;Steering the CensorShip: Uncovering Representation Vectors for LLM “Thought” Control&lt;/em&gt;&lt;/a&gt;. 23 April 2025.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Demos:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🐳 &lt;a href=&#34;https://mightbeevil.com/censorship&#34;&gt;Steeing Thought Suppression&lt;/a&gt;  with DeepSeek-R1-Distill-Qwen-7B (this demo should work for everyone!)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🦙 &lt;a href=&#34;https://hannahcyberey-refusal-censorship-steering.hf.space/&#34;&gt;Steering Refusal–Compliance&lt;/a&gt; with Llama-3.1-8B-Instruct (this demo requires a Huggingface account, which is free to all users with limited daily usage quota).&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New Classes Explore Promise and Predicaments of Artificial Intelligence</title>
-      <link>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</link>
-      <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</guid>
-      <description>&lt;p&gt;&lt;em&gt;The Docket&lt;/em&gt; (UVA Law News) has an article about the AI Law class I&amp;rsquo;m helping Tom Nachbar teach:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.law.virginia.edu/news/202503/new-classes-explore-promise-and-predicaments-artificial-intelligence&#34;&gt;New Classes Explore Promise and Predicaments of Artificial Intelligence&lt;/a&gt;&lt;br&gt;&#xA;&lt;em&gt;Attorneys-in-Training Learn About Prompts, Policies and Governance&lt;/em&gt;&lt;br&gt;&#xA;The Docket, 17 March 2025&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Nachbar teamed up with David Evans, a professor of computer science at UVA, to teach the course, which, he said, is “a big part of what makes this class work.”&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;“This course takes a much more technical approach than typical law school courses do. We have the students actually going in, creating their own chatbots — they’re looking at the technology underlying generative AI,” Nachbar said. Better understanding how AI actually works, Nachbar said, is key in training lawyers to handle AI-related litigation in the future.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is Taiwan a Country?</title>
-      <link>//uvasrg.github.io/is-taiwan-a-country/</link>
-      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/is-taiwan-a-country/</guid>
-      <description>&lt;p&gt;I gave a short talk at an NSF workshop to spark research collaborations between researchers in Taiwan and the United States. My talk was about work &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; is leading on steering the internal representations of LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;dl=0&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;amp;dl=0&#34;&gt;&lt;strong&gt;Steering around Censorship&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;&#xA;Taiwan-US Cybersecurity Workshop&lt;br&gt;&#xA;Arlington, Virginia&lt;br&gt;&#xA;3 March 2025&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Can we explain AI model outputs?</title>
-      <link>//uvasrg.github.io/can-we-explain-ai-model-outputs/</link>
-      <pubDate>Fri, 21 Feb 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/can-we-explain-ai-model-outputs/</guid>
-      <description>&lt;p&gt;I gave a short talk on explanability at the &lt;em&gt;Virginia Journal of Social Policy and the Law Symposium on Artificial Intelligence&lt;/em&gt; at UVA Law School, 21 February 2025.&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/pnkhi9a8iqx797tp468ic/ailaw-symposium.pdf?rlkey=ahzw9ka13335b7odvpaap0jkp&amp;amp;dl=0&#34;&gt;&lt;em&gt;Can we explain AI model outputs?&lt;/em&gt; (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;There&amp;rsquo;s an article about the event in the Virginia Law Weekly:&#xA;&lt;a href=&#34;https://www.lawweekly.org/front-page/2025/2/26/hdt21vnfc7ygs4xf58rrg7slmmjcm8&#34;&gt;&lt;em&gt;Law School Hosts LawTech Events&lt;/em&gt;&lt;/a&gt;, 26 February 2025.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?</title>
-      <link>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</link>
-      <pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt; and &lt;a href=&#34;https://pratyushmaini.github.io/&#34;&gt;Pratyush Maini&lt;/a&gt; wrote a blog about the EMNLP 2024 best paper award winner: &lt;a href=&#34;https://www.anshumansuri.com/blog/2024/calibrated-mia/&#34;&gt;&lt;em&gt;Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;As we explored in &lt;a href=&#34;https://uvasrg.github.io/do-membership-inference-attacks-work-on-large-language-models/&#34;&gt;&lt;em&gt;Do Membership Inference Attacks Work on Large Language Models?&lt;/em&gt;&lt;/a&gt;, to test a membership inference attack it is essentail to have a candidate set where the members and non-members are from the same distribution. If the distributions are different, the ability of an attack to distinguish members and non-members is indicative of distribution inference, not necessarily membership inference.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Common Way To Test for Leaks in Large Language Models May Be Flawed</title>
-      <link>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</link>
-      <pubDate>Wed, 13 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</guid>
-      <description>&lt;p&gt;UVA News has an article on our LLM membership inference work:&#xA;&lt;a href=&#34;https://engineering.virginia.edu/news-events/news/common-way-test-leaks-large-language-models-may-be-flawed&#34;&gt;&lt;em&gt;Common Way To Test for Leaks in Large Language Models May Be Flawed: UVA Researchers Collaborated To Study the Effectiveness of Membership Inference Attacks&lt;/em&gt;&lt;/a&gt;, Eric Williamson, 13 November 2024.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Mismeasure of Man and Models</title>
-      <link>//uvasrg.github.io/the-mismeasure-of-man-and-models/</link>
-      <pubDate>Sun, 11 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/the-mismeasure-of-man-and-models/</guid>
-      <description>&lt;h1 id=&#34;evaluating-allocational-harms-in-large-language-models&#34;&gt;Evaluating Allocational Harms in Large Language Models&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Blog post written by &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Chen&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Our work considers &lt;i&gt;allocational harms&lt;/i&gt; that arise when model predictions are used to distribute scarce resources or opportunities.&lt;/p&gt;&#xA;&lt;h2 id=&#34;current-bias-metrics-do-not-reliably-reflect-allocation-disparities&#34;&gt;Current Bias Metrics Do Not Reliably Reflect Allocation Disparities&lt;/h2&gt;&#xA;&lt;p&gt;Several methods have been proposed to audit large language models (LLMs) for bias when used in critical decision-making, such as resume screening for hiring. Yet, these methods focus on &lt;i&gt;predictions&lt;/i&gt;, without considering how the predictions are used to make &lt;i&gt;decisions&lt;/i&gt;. In many settings, making decisions involve prioritizing options due to limited resource constraints. We find that prediction-based evaluation methods, which measure bias as the &lt;i&gt;average performance gap&lt;/i&gt; (δ) in prediction outcomes, do not reliably reflect disparities in allocation decision outcomes.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google&#39;s Trail of Crumbs</title>
-      <link>//uvasrg.github.io/googles-trail-of-crumbs/</link>
-      <pubDate>Mon, 05 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/googles-trail-of-crumbs/</guid>
-      <description>&lt;p&gt;Matt Stoller published &lt;a href=&#34;https://www.thebignewsletter.com/p/googles-trail-of-crumbs&#34;&gt;my essay on Google&amp;rsquo;s decision to abandon its Privacy Sandbox Initiative&lt;/a&gt; in his Big newsletter:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.thebignewsletter.com/p/googles-trail-of-crumbs&#34;&gt;&#xA;&lt;div class=&#34;substack-post-embed&#34;&gt;&lt;p lang=&#34;en&#34;&gt;Google&#39;s Trail of Crumbs by Matt Stoller&lt;/p&gt;&lt;p&gt;Google is too big to get rid of cookies. Even when it wants to protect users, it can&#39;t.&lt;/p&gt;&lt;a data-post-link href=&#34;https://www.thebignewsletter.com/p/googles-trail-of-crumbs&#34;&gt;Read on Substack&lt;/a&gt;&lt;/div&gt;&lt;script async src=&#34;https://substack.com/embedjs/embed.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;For more technical background on this, see Minjun&amp;rsquo;s paper: &lt;a href=&#34;https://arxiv.org/abs/2405.08102&#34;&gt;&lt;em&gt;Evaluating Google&amp;rsquo;s Protected Audience Protocol&lt;/em&gt;&lt;/a&gt; in PETS 2024.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Technology: US authorities survey AI ecosystem through antitrust lens</title>
-      <link>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</link>
-      <pubDate>Sun, 04 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;m quoted in this article for the International Bar Association:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.ibanet.org/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens&#34;&gt;&lt;em&gt;Technology: US authorities survey AI ecosystem through antitrust lens&lt;/em&gt;&lt;/a&gt;&lt;br&gt;&#xA;William Roberts, IBA US Correspondent&lt;br&gt;&#xA;Friday 2 August 2024&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;blockquote&gt;&#xA;Antitrust authorities in the US are targeting the new frontier of artificial intelligence (AI) for potential enforcement action.&#xA;&lt;p&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Jonathan Kanter, Assistant Attorney General for the Antitrust Division of the DoJ, warns that the government sees ‘structures and trends in AI that should give us pause’. He says that AI relies on massive amounts of data and computing power, which can give already dominant companies a substantial advantage. ‘Powerful network and feedback effects’ may enable dominant companies to control these new markets, Kanter adds.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>John Guttag Birthday Celebration</title>
-      <link>//uvasrg.github.io/john-guttag-birthday-celebration/</link>
-      <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/john-guttag-birthday-celebration/</guid>
-      <description>&lt;p&gt;Maggie Makar organized a celebration for the 75th birthday of my PhD advisor, &lt;a href=&#34;https://people.csail.mit.edu/guttag/&#34;&gt;John Guttag&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;I wasn&amp;rsquo;t able to attend in person, unfortunately, but the occasion provided an opportunity to create a poster that looks back on what I&amp;rsquo;ve done since I started working with John over 30 years ago.&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/poster-for-jvg.pdf&#34; style=&#34;border-width:2px; border-color:blue&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/poster-for-jvg.png&#34; width=&#34;90%&#34; class=&#34;image-shadow&#34;&gt;&#xA;&lt;/a&gt;&#xA;&lt;/center&gt;</description>
-    </item>
-    <item>
-      <title>SaTML Talk: SoK: Pitfalls in Evaluating Black-Box Attacks</title>
-      <link>//uvasrg.github.io/satml-talk-sok-pitfalls-in-evaluating-black-box-attacks/</link>
-      <pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/satml-talk-sok-pitfalls-in-evaluating-black-box-attacks/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt;&amp;rsquo;s talk at &lt;a href=&#34;https://satml.org/&#34;&gt;IEEE Conference on Secure and Trustworthy Machine Learning&lt;/a&gt; (SaTML) is now available:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube-nocookie.com/embed/ui4HMGe3aUs?si=M2A-uD77s4BdhXPR&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://uvasrg.github.io/sok-pitfalls-in-evaluating-black-box-attacks/&#34;&gt;earlier blog post&lt;/a&gt; for more on the work, and the paper at &lt;a href=&#34;https://arxiv.org/abs/2310.17534&#34;&gt;https://arxiv.org/abs/2310.17534&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SoK: Pitfalls in Evaluating Black-Box Attacks</title>
-      <link>//uvasrg.github.io/sok-pitfalls-in-evaluating-black-box-attacks/</link>
-      <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/sok-pitfalls-in-evaluating-black-box-attacks/</guid>
-      <description>&lt;p&gt;Post by &lt;strong&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt;&lt;/strong&gt; and &lt;strong&gt;&lt;a href=&#34;https://fsuya.org/&#34;&gt;Fnu Suya&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Much research has studied black-box attacks on image classifiers,&#xA;where adversaries generate adversarial examples against unknown target&#xA;models without having access to their internal information. Our&#xA;analysis of over 164 attacks (published in 102 major security, machine&#xA;learning and security conferences) shows how these works make&#xA;different assumptions about the adversary’s knowledge.&lt;/p&gt;&#xA;&lt;p&gt;The current literature lacks cohesive organization centered around the&#xA;threat model. Our &lt;a href=&#34;https://arxiv.org/abs/2310.17534&#34;&gt;SoK paper&lt;/a&gt; (to&#xA;appear at &lt;a href=&#34;https://satml.org/&#34;&gt;IEEE SaTML 2024&lt;/a&gt;) introduces a taxonomy&#xA;for systematizing these attacks and demonstrates the importance of&#xA;careful evaluations that consider adversary resources and threat&#xA;models.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Model-Targeted Poisoning Attacks with Provable Convergence</title>
-      <link>//uvasrg.github.io/model-targeted-poisoning-attacks-with-provable-convergence/</link>
-      <pubDate>Tue, 29 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/model-targeted-poisoning-attacks-with-provable-convergence/</guid>
-      <description>&lt;p&gt;(Post by Sean Miller, using images adapted from Suya&amp;rsquo;s talk slides)&lt;/p&gt;&#xA;&lt;h2 id=&#34;data-poisoning-attacks&#34;&gt;Data Poisoning Attacks&lt;/h2&gt;&#xA;&lt;p&gt;Machine learning models are often trained using data from untrusted&#xA;sources, leaving them open to poisoning attacks where adversaries use&#xA;their control over a small fraction of that training data to poison&#xA;the model in a particular way.&lt;/p&gt;&#xA;&lt;p&gt;Most work on poisoning attacks is directly driven by an attacker&amp;rsquo;s&#xA;objective, where the adversary chooses poisoning points that maximize&#xA;some target objective. Our work focuses on &lt;em&gt;model-targeted&lt;/em&gt; poisoning&#xA;attacks, where the adversary splits the attack into choosing a target&#xA;model that satisfies the objective and then choosing poisoning points&#xA;that induce the target model.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>David Evans on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/david-evans/</link>
+		<description>Recent content in David Evans on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/david-evans/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CAMLIS 2026 Keynote</title>
+				<link>//uvasrg.github.io/camlis-2026-keynote/</link>
+				<pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/camlis-2026-keynote/</guid>
+				<description>&lt;div style=&#34;width: 100%; margin: 0 0 1.5rem;&#34;&gt;&#xA;  &lt;a href=&#34;//uvasrg.github.io/images/camlis2026/camlis-tweet.jpg&#34;&gt;&#xA;    &lt;img src=&#34;//uvasrg.github.io/images/camlis2026/camlis-tweet-crop.jpg&#34; alt=&#34;David Evans presenting the CAMLIS 2026 keynote to an audience&#34; style=&#34;width: 100%; height: auto;&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;I gave the opening keynote, &lt;a href=&#34;https://www.camlis.org/camlis-2026&#34;&gt;&lt;em&gt;AI Security: A 10+-year Perspective&lt;/em&gt;&lt;/a&gt;, at the 2026 Conference on Applied Machine Learning in Information Security (CAMLIS) in Arlington, Virginia. Was a great chance to reminisce about the past ten years, and to make some speculations about the future.&lt;/p&gt;&#xA;&lt;div style=&#34;width: 85%; max-width: 960px; margin: 1.5rem auto; aspect-ratio: 16 / 9;&#34;&gt;&#xA;&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube-nocookie.com/embed/m4HgnR6ut4c&#34; title=&#34;CAMLIS 2026 keynote: AI Security: A 10+-year Perspective&#34; style=&#34;width: 100%; height: 100%;&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;Thanks a bunch to Hyrum Anderson for the amazing introduction, and to Patrick McDaniel for the invitation to do the keynote.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Evolution of Log-Based Detection Rules</title>
+				<link>//uvasrg.github.io/evolution-of-log-based-detection-rules/</link>
+				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/evolution-of-log-based-detection-rules/</guid>
+				<description>&lt;p&gt;Minjun (Elena) Long&amp;rsquo;s paper on &lt;a href=&#34;https://elena6918.github.io/assets/pdf/SP_Rules_2027.pdf&#34;&gt;&lt;em&gt;Evolution of Log-Based Detection Rules in Public Repositories&lt;/em&gt;&lt;/a&gt; will be presented at the &lt;a href=&#34;https://sp2027.ieee-security.org/cfpapers.html&#34;&gt;48th IEEE Symposium on Security and Privacy&lt;/a&gt;, May 17–20, 2027, Montréal, Canada.&lt;/p&gt;&#xA;&lt;div style=&#34;margin-left: 2.5em;&#34;&gt;&#xA;&lt;p&gt;Minjun Long and David Evans. &lt;a href=&#34;https://arxiv.org/abs/2605.05383&#34;&gt;&lt;em&gt;Evolution of Log-Based Detection Rules in Public Repositories&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://sp2027.ieee-security.org/cfpapers.html&#34;&gt;48th IEEE Symposium on Security and Privacy&lt;/a&gt; (Montréal 2027). [&lt;a href=&#34;https://arxiv.org/abs/2605.05383&#34;&gt;arXiv&lt;/a&gt;]&#xA;[&lt;a href=&#34;https://elena6918.github.io/assets/pdf/SP_Rules_2027.pdf&#34;&gt;PDF&lt;/a&gt;]&#xA;[&lt;a href=&#34;https://github.com/Elena6918/Evolution-of-Log-Based-Detection-Rules&#34;&gt;Code&lt;/a&gt;]&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;We present the first longitudinal analysis of detection rule evolution across two widely used repositories: the community-driven Sigma project and the curated Splunk Security Content (SSC). To compare rule versions based on detection logic rather than surface syntax, we introduce a predicate graph intermediate representation that canonicalizes the logical structure of a rule, together with a tree alignment procedure for analyzing changes across revisions.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ProxyAudit at AIES 2026</title>
+				<link>//uvasrg.github.io/proxyaudit-at-aies-2026/</link>
+				<pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/proxyaudit-at-aies-2026/</guid>
+				<description>&lt;p&gt;Nia Mucher presented ProxyAudit at &lt;a href=&#34;https://www.aies-conference.com/2026/&#34;&gt;AIES 2026&lt;/a&gt; in Malmö, Sweden:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Nia Mucher, Ngan Pham, Jason Chin, Aaron Brown, and David Evans. &lt;a href=&#34;https://doi.org/10.1609/aies.v9i3.43272&#34;&gt;&lt;em&gt;A Proxy-Based Method for Measuring Racial Disparities in Text-to-Image Generators&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://www.aies-conference.com/2026/&#34;&gt;&lt;em&gt;Ninth AAAI/ACM Conference on AI, Ethics, and Society&lt;/em&gt;&lt;/a&gt;. October 2026. [&lt;a href=&#34;https://arxiv.org/abs/2611.07132&#34;&gt;arXiv&lt;/a&gt;]&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;div style=&#34;width: 85%; margin: 1.5rem auto; text-align: center;&#34;&gt;&#xA;  &lt;a href=&#34;//ProxyAudit.github.io&#34;&gt;&#xA;    &lt;img src=&#34;//uvasrg.github.io/images/aies2026/aies-screenshot.png&#34; alt=&#34;ProxyAudit website hero showing the rotating software developer prompt and generated portraits&#34; style=&#34;width: 100%; height: auto;&#34;&gt;&#xA;  &lt;/a&gt;&lt;br&gt;&#xA;&lt;p&gt;Demo at &lt;a href=&#34;https://proxyaudit.github.io/&#34;&gt;ProxyAudit.github.io&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;&#xA;ProxyAudit adapts the same &#34;proxy variable&#34; methods used for decades in U.S. employment and housing discrimination law (occupation, geography, and surname) to audit image-generation models for racial and skin-tone bias.&#xA;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Beyond Indistinguishability</title>
+				<link>//uvasrg.github.io/beyond-indistinguishability/</link>
+				<pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/beyond-indistinguishability/</guid>
+				<description>&lt;p&gt;Ruixuan Liu has made an &lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;interactive demo of our work on measuring extraction risk&lt;/a&gt; in LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/extractiondemo.png&#34; width=70%&gt;&lt;/img&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Ruixuan will present the paper at IEEE Security and Privacy:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ruixuan Liu, David Evans, Li Xiong. &lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;&lt;em&gt;Beyond Indistinguishability: Measuring Extraction Risk in LLM APIs&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://sp2026.ieee-security.org/&#34;&gt;47&lt;sup&gt;th&lt;/sup&gt; IEEE Symposium on Security and Privacy&lt;/a&gt; (Oakland). [&lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;arXiv&lt;/a&gt;] [&lt;a href=&#34;https://github.com/Emory-AIMS/Inextractability&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Visit to University of Tennessee</title>
+				<link>//uvasrg.github.io/visit-to-university-of-tennessee/</link>
+				<pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/visit-to-university-of-tennessee/</guid>
+				<description>&lt;p&gt;Had a great time visiting &lt;a href=&#34;https://fsuya.org/&#34;&gt;Professor Suya&lt;/a&gt; at the University of Tennessee, Knoxville.&lt;/p&gt;&#xA;&lt;p&gt;I gave a talk (mostly on Hannah&amp;rsquo;s work, but also including some new work by Nia) in the &lt;a href=&#34;https://trustai-seminar.github.io/&#34;&gt;Tennessee RobUst, Secure, and Trustworthy AI Seminar&lt;/a&gt; (TRUST-AI) organized by Suya:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;, &lt;a href=&#34;https://calendar.utk.edu/event/david-evans-uva-tilting-the-bobbytables-and-steering-the-censorship&#34;&gt;TRUST-AI Distinguished Seminar Seriesand Center for Social Theory&lt;/a&gt;. University of Tennessee, Knoxville. 27 March 2026.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;center&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/receivingaward.jpg&#34; width=&#34;85%&#34;&gt;&#xA;&lt;/center&gt;&#xA;&lt;table&gt;&#xA;&lt;tr&gt;&#xA;&lt;td width=&#34;42%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/knoxvilleslide.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;td width=&#34;50%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/aftertalk.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr&gt;&#xA;&lt;td colspan=2&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/outsidehall.jpg&#34;&gt;&lt;center&gt;&#xA;&lt;a href=&#34;https://github.com/OnyHoque&#34;&gt;Ony Hoque&lt;/a&gt;, &lt;a href=&#34;https://fsuya.org/&#34;&gt;Suya&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;, and &lt;a href=&#34;https://sanskaramgain.com.np/&#34;&gt;Sanskar Amgain&lt;/a&gt; &#xA;&lt;/center&gt;&lt;/td&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>University of Wisconsin Talk</title>
+				<link>//uvasrg.github.io/university-of-wisconsin-talk/</link>
+				<pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/university-of-wisconsin-talk/</guid>
+				<description>&lt;p&gt;I visited the University of Wisconsin-Madison, and gave a talk mostly on &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt;&amp;rsquo;s work in their amazing new Morgridge Hall CS building:&lt;/p&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/uwisc.png&#34; alt=&#34;University of Wisconsin&#34; width=&#34;30%&#34; align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://today.wisc.edu/events/view/215156&#34;&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Abstract:  AI systems including Large Language Models (LLMs) increasingly influence human writing, thoughts, and actions, yet our ability to measure and control the behavior of these systems is inadequate. In this talk, I will describe some of the risks of uses of language models and ways to measure biases in LLMs. Then, I will advocate for measurement and control strategies that depend on analysis and manipulation of internal representations, and show how a simple inference-time intervention can be used to mitigate gender bias and control model censorship without degrading overall model utility.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>AI Exchange Podcast</title>
+				<link>//uvasrg.github.io/ai-exchange-podcast/</link>
+				<pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/ai-exchange-podcast/</guid>
+				<description>&lt;img src=&#34;//uvasrg.github.io/images/ai-exchange-logo.webp&#34; width=150 align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;I was a guest, together with &lt;a href=&#34;https://datascience.virginia.edu/people/chirag-agarwal&#34;&gt;Chirag Agarwal&lt;/a&gt; on the AI Exchange podcast hosted by Ryan Wright and Varun Korisapati:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://aiatuva.substack.com/p/ai-exchange-uva-podcast-episode-4&#34;&gt;&lt;strong&gt;AI Exchange @ UVA Podcast, Episode 4&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Topic: &lt;em&gt;Trustworthy AI depends on ensuring security, privacy, fairness, and explainability&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Olsen Bicentennial Professor</title>
+				<link>//uvasrg.github.io/olsen-bicentennial-professor/</link>
+				<pubDate>Fri, 12 Sep 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/olsen-bicentennial-professor/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m honored to have been elected the &amp;ldquo;Olsen Bicentennial Professor of Engineering&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;The appointment is in the 12 Septemember 2025 &lt;a href=&#34;https://bov.virginia.edu/sites/bov/files/2025-10/%2725%20SEPTEMBER%2011-12%20FULL%20BOARD%20MINUTES.pdf&#34;&gt;Board of Visitors minutes&lt;/a&gt; (page 13072):&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/bov-excerpt1.png&#34; width=&#34;90%&#34; alt=&#34;RESOLVED, the actions relating to the chairholders are approved as shown below:&#34;&gt;&lt;br&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/bov-excerpt2.png&#34; width=&#34;90%&#34; alt=&#34;David E. Evans, as Olsen Bicentennial Professor of Engineering, for the periodAugust 25, 2025 through August 24, 2030. Evans will continue as Professor of Computer&#xA;Science, without term.&#34;&gt;&lt;br&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;The professorship was created by a gift from Greg Olsen in 2019 to celebrate the bicentennial of the University&amp;rsquo;s founding in 1819:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Steering the CensorShip</title>
+				<link>//uvasrg.github.io/steering-the-censorship/</link>
+				<pubDate>Sun, 27 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/steering-the-censorship/</guid>
+				<description>&lt;center&gt;&#xA;&lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steeringexamples.png&#34; width=&#34;80%&#34; alt=&#34;Steering Censorship Examples&#34;&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;em&gt;Orthodoxy means not thinking—not needing to think.&lt;/em&gt;&lt;br&gt;&#xA;(George Orwell, 1984)&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;h3&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Uncovering Representation Vectors for LLM &amp;lsquo;Thought&amp;rsquo; Control&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hannah Cyberey&amp;rsquo;s &lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;strong&gt;blog post&lt;/strong&gt;&lt;/a&gt; summarizes our work on controlling the censorship imposed through refusal and thought suppression in model outputs.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Paper:&lt;/strong&gt; Hannah Cyberey and David Evans. &lt;a href=&#34;https://arxiv.org/abs/2504.17130&#34;&gt;&lt;em&gt;Steering the CensorShip: Uncovering Representation Vectors for LLM “Thought” Control&lt;/em&gt;&lt;/a&gt;. 23 April 2025.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Demos:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🐳 &lt;a href=&#34;https://mightbeevil.com/censorship&#34;&gt;Steeing Thought Suppression&lt;/a&gt;  with DeepSeek-R1-Distill-Qwen-7B (this demo should work for everyone!)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🦙 &lt;a href=&#34;https://hannahcyberey-refusal-censorship-steering.hf.space/&#34;&gt;Steering Refusal–Compliance&lt;/a&gt; with Llama-3.1-8B-Instruct (this demo requires a Huggingface account, which is free to all users with limited daily usage quota).&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>New Classes Explore Promise and Predicaments of Artificial Intelligence</title>
+				<link>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</link>
+				<pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</guid>
+				<description>&lt;p&gt;&lt;em&gt;The Docket&lt;/em&gt; (UVA Law News) has an article about the AI Law class I&amp;rsquo;m helping Tom Nachbar teach:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.law.virginia.edu/news/202503/new-classes-explore-promise-and-predicaments-artificial-intelligence&#34;&gt;New Classes Explore Promise and Predicaments of Artificial Intelligence&lt;/a&gt;&lt;br&gt;&#xA;&lt;em&gt;Attorneys-in-Training Learn About Prompts, Policies and Governance&lt;/em&gt;&lt;br&gt;&#xA;The Docket, 17 March 2025&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Nachbar teamed up with David Evans, a professor of computer science at UVA, to teach the course, which, he said, is “a big part of what makes this class work.”&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;“This course takes a much more technical approach than typical law school courses do. We have the students actually going in, creating their own chatbots — they’re looking at the technology underlying generative AI,” Nachbar said. Better understanding how AI actually works, Nachbar said, is key in training lawyers to handle AI-related litigation in the future.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Is Taiwan a Country?</title>
+				<link>//uvasrg.github.io/is-taiwan-a-country/</link>
+				<pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/is-taiwan-a-country/</guid>
+				<description>&lt;p&gt;I gave a short talk at an NSF workshop to spark research collaborations between researchers in Taiwan and the United States. My talk was about work &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; is leading on steering the internal representations of LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;dl=0&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;amp;dl=0&#34;&gt;&lt;strong&gt;Steering around Censorship&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;&#xA;Taiwan-US Cybersecurity Workshop&lt;br&gt;&#xA;Arlington, Virginia&lt;br&gt;&#xA;3 March 2025&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Can we explain AI model outputs?</title>
+				<link>//uvasrg.github.io/can-we-explain-ai-model-outputs/</link>
+				<pubDate>Fri, 21 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/can-we-explain-ai-model-outputs/</guid>
+				<description>&lt;p&gt;I gave a short talk on explanability at the &lt;em&gt;Virginia Journal of Social Policy and the Law Symposium on Artificial Intelligence&lt;/em&gt; at UVA Law School, 21 February 2025.&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/pnkhi9a8iqx797tp468ic/ailaw-symposium.pdf?rlkey=ahzw9ka13335b7odvpaap0jkp&amp;amp;dl=0&#34;&gt;&lt;em&gt;Can we explain AI model outputs?&lt;/em&gt; (PDF)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;There&amp;rsquo;s an article about the event in the Virginia Law Weekly:&#xA;&lt;a href=&#34;https://www.lawweekly.org/front-page/2025/2/26/hdt21vnfc7ygs4xf58rrg7slmmjcm8&#34;&gt;&lt;em&gt;Law School Hosts LawTech Events&lt;/em&gt;&lt;/a&gt;, 26 February 2025.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?</title>
+				<link>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</link>
+				<pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt; and &lt;a href=&#34;https://pratyushmaini.github.io/&#34;&gt;Pratyush Maini&lt;/a&gt; wrote a blog about the EMNLP 2024 best paper award winner: &lt;a href=&#34;https://www.anshumansuri.com/blog/2024/calibrated-mia/&#34;&gt;&lt;em&gt;Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;As we explored in &lt;a href=&#34;https://uvasrg.github.io/do-membership-inference-attacks-work-on-large-language-models/&#34;&gt;&lt;em&gt;Do Membership Inference Attacks Work on Large Language Models?&lt;/em&gt;&lt;/a&gt;, to test a membership inference attack it is essentail to have a candidate set where the members and non-members are from the same distribution. If the distributions are different, the ability of an attack to distinguish members and non-members is indicative of distribution inference, not necessarily membership inference.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Common Way To Test for Leaks in Large Language Models May Be Flawed</title>
+				<link>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</link>
+				<pubDate>Wed, 13 Nov 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</guid>
+				<description>&lt;p&gt;UVA News has an article on our LLM membership inference work:&#xA;&lt;a href=&#34;https://engineering.virginia.edu/news-events/news/common-way-test-leaks-large-language-models-may-be-flawed&#34;&gt;&lt;em&gt;Common Way To Test for Leaks in Large Language Models May Be Flawed: UVA Researchers Collaborated To Study the Effectiveness of Membership Inference Attacks&lt;/em&gt;&lt;/a&gt;, Eric Williamson, 13 November 2024.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Mismeasure of Man and Models</title>
+				<link>//uvasrg.github.io/the-mismeasure-of-man-and-models/</link>
+				<pubDate>Sun, 11 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/the-mismeasure-of-man-and-models/</guid>
+				<description>&lt;h1 id=&#34;evaluating-allocational-harms-in-large-language-models&#34;&gt;Evaluating Allocational Harms in Large Language Models&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Blog post written by &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Chen&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Our work considers &lt;i&gt;allocational harms&lt;/i&gt; that arise when model predictions are used to distribute scarce resources or opportunities.&lt;/p&gt;&#xA;&lt;h2 id=&#34;current-bias-metrics-do-not-reliably-reflect-allocation-disparities&#34;&gt;Current Bias Metrics Do Not Reliably Reflect Allocation Disparities&lt;/h2&gt;&#xA;&lt;p&gt;Several methods have been proposed to audit large language models (LLMs) for bias when used in critical decision-making, such as resume screening for hiring. Yet, these methods focus on &lt;i&gt;predictions&lt;/i&gt;, without considering how the predictions are used to make &lt;i&gt;decisions&lt;/i&gt;. In many settings, making decisions involve prioritizing options due to limited resource constraints. We find that prediction-based evaluation methods, which measure bias as the &lt;i&gt;average performance gap&lt;/i&gt; (δ) in prediction outcomes, do not reliably reflect disparities in allocation decision outcomes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Google&#39;s Trail of Crumbs</title>
+				<link>//uvasrg.github.io/googles-trail-of-crumbs/</link>
+				<pubDate>Mon, 05 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/googles-trail-of-crumbs/</guid>
+				<description>&lt;p&gt;Matt Stoller published &lt;a href=&#34;https://www.thebignewsletter.com/p/googles-trail-of-crumbs&#34;&gt;my essay on Google&amp;rsquo;s decision to abandon its Privacy Sandbox Initiative&lt;/a&gt; in his Big newsletter:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.thebignewsletter.com/p/googles-trail-of-crumbs&#34;&gt;&#xA;&lt;div class=&#34;substack-post-embed&#34;&gt;&lt;p lang=&#34;en&#34;&gt;Google&#39;s Trail of Crumbs by Matt Stoller&lt;/p&gt;&lt;p&gt;Google is too big to get rid of cookies. Even when it wants to protect users, it can&#39;t.&lt;/p&gt;&lt;a data-post-link href=&#34;https://www.thebignewsletter.com/p/googles-trail-of-crumbs&#34;&gt;Read on Substack&lt;/a&gt;&lt;/div&gt;&lt;script async src=&#34;https://substack.com/embedjs/embed.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;For more technical background on this, see Minjun&amp;rsquo;s paper: &lt;a href=&#34;https://arxiv.org/abs/2405.08102&#34;&gt;&lt;em&gt;Evaluating Google&amp;rsquo;s Protected Audience Protocol&lt;/em&gt;&lt;/a&gt; in PETS 2024.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Technology: US authorities survey AI ecosystem through antitrust lens</title>
+				<link>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</link>
+				<pubDate>Sun, 04 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m quoted in this article for the International Bar Association:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.ibanet.org/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens&#34;&gt;&lt;em&gt;Technology: US authorities survey AI ecosystem through antitrust lens&lt;/em&gt;&lt;/a&gt;&lt;br&gt;&#xA;William Roberts, IBA US Correspondent&lt;br&gt;&#xA;Friday 2 August 2024&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;blockquote&gt;&#xA;Antitrust authorities in the US are targeting the new frontier of artificial intelligence (AI) for potential enforcement action.&#xA;&lt;p&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Jonathan Kanter, Assistant Attorney General for the Antitrust Division of the DoJ, warns that the government sees ‘structures and trends in AI that should give us pause’. He says that AI relies on massive amounts of data and computing power, which can give already dominant companies a substantial advantage. ‘Powerful network and feedback effects’ may enable dominant companies to control these new markets, Kanter adds.&lt;/p&gt;&#xA;&lt;p&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Part of the struggle for policymakers is that even defining AI is something of an unfathomable moving target, according to computer scientists. ‘What&amp;rsquo;s different with AI is, this is making computers do things that no human understands how to do’, says David Evans, a professor of computer science at the University of Virginia who conducts research into machine learning. ‘Instead of humans working either individually or as a group to write a program, AI works by training an algorithm’, he explains.&lt;/p&gt;&#xA;&lt;p&gt;New foundational AI systems such as ChatGPT&amp;rsquo;s large language model are based on hundreds of billions of parameters and trained with everything on the internet and terabytes of material from other sources. Newer models are being trained in ways that are ten or 100 times more efficient. ‘Once you scale it up to the size of models that you&amp;rsquo;re training, and the amount of data that you&amp;rsquo;re using to train them, it is very hard to predict, or understand, or have any constraints on what they might do’, Evans says.&lt;/p&gt;&#xA;&lt;p&gt;If anything, that opacity is encouraging the DoJ’s Antitrust Division to take a close look at the AI ecosystem. ‘Over and over again, we see that antitrust enforcement in moments of industrial evolution has the opportunity to spur innovation in its wake, opening the door to new competitors, allowing for the development of different business models and new economies’, Kanter says.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>John Guttag Birthday Celebration</title>
+				<link>//uvasrg.github.io/john-guttag-birthday-celebration/</link>
+				<pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/john-guttag-birthday-celebration/</guid>
+				<description>&lt;p&gt;Maggie Makar organized a celebration for the 75th birthday of my PhD advisor, &lt;a href=&#34;https://people.csail.mit.edu/guttag/&#34;&gt;John Guttag&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;I wasn&amp;rsquo;t able to attend in person, unfortunately, but the occasion provided an opportunity to create a poster that looks back on what I&amp;rsquo;ve done since I started working with John over 30 years ago.&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/poster-for-jvg.pdf&#34; style=&#34;border-width:2px; border-color:blue&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/poster-for-jvg.png&#34; width=&#34;90%&#34; class=&#34;image-shadow&#34;&gt;&#xA;&lt;/a&gt;&#xA;&lt;/center&gt;</description>
+			</item>
+			<item>
+				<title>SaTML Talk: SoK: Pitfalls in Evaluating Black-Box Attacks</title>
+				<link>//uvasrg.github.io/satml-talk-sok-pitfalls-in-evaluating-black-box-attacks/</link>
+				<pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/satml-talk-sok-pitfalls-in-evaluating-black-box-attacks/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt;&amp;rsquo;s talk at &lt;a href=&#34;https://satml.org/&#34;&gt;IEEE Conference on Secure and Trustworthy Machine Learning&lt;/a&gt; (SaTML) is now available:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube-nocookie.com/embed/ui4HMGe3aUs?si=M2A-uD77s4BdhXPR&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://uvasrg.github.io/sok-pitfalls-in-evaluating-black-box-attacks/&#34;&gt;earlier blog post&lt;/a&gt; for more on the work, and the paper at &lt;a href=&#34;https://arxiv.org/abs/2310.17534&#34;&gt;https://arxiv.org/abs/2310.17534&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SoK: Pitfalls in Evaluating Black-Box Attacks</title>
+				<link>//uvasrg.github.io/sok-pitfalls-in-evaluating-black-box-attacks/</link>
+				<pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/sok-pitfalls-in-evaluating-black-box-attacks/</guid>
+				<description>&lt;p&gt;Post by &lt;strong&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt;&lt;/strong&gt; and &lt;strong&gt;&lt;a href=&#34;https://fsuya.org/&#34;&gt;Fnu Suya&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Much research has studied black-box attacks on image classifiers,&#xA;where adversaries generate adversarial examples against unknown target&#xA;models without having access to their internal information. Our&#xA;analysis of over 164 attacks (published in 102 major security, machine&#xA;learning and security conferences) shows how these works make&#xA;different assumptions about the adversary’s knowledge.&lt;/p&gt;&#xA;&lt;p&gt;The current literature lacks cohesive organization centered around the&#xA;threat model. Our &lt;a href=&#34;https://arxiv.org/abs/2310.17534&#34;&gt;SoK paper&lt;/a&gt; (to&#xA;appear at &lt;a href=&#34;https://satml.org/&#34;&gt;IEEE SaTML 2024&lt;/a&gt;) introduces a taxonomy&#xA;for systematizing these attacks and demonstrates the importance of&#xA;careful evaluations that consider adversary resources and threat&#xA;models.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Model-Targeted Poisoning Attacks with Provable Convergence</title>
+				<link>//uvasrg.github.io/model-targeted-poisoning-attacks-with-provable-convergence/</link>
+				<pubDate>Tue, 29 Jun 2021 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/model-targeted-poisoning-attacks-with-provable-convergence/</guid>
+				<description>&lt;p&gt;(Post by Sean Miller, using images adapted from Suya&amp;rsquo;s talk slides)&lt;/p&gt;&#xA;&lt;h2 id=&#34;data-poisoning-attacks&#34;&gt;Data Poisoning Attacks&lt;/h2&gt;&#xA;&lt;p&gt;Machine learning models are often trained using data from untrusted&#xA;sources, leaving them open to poisoning attacks where adversaries use&#xA;their control over a small fraction of that training data to poison&#xA;the model in a particular way.&lt;/p&gt;&#xA;&lt;p&gt;Most work on poisoning attacks is directly driven by an attacker&amp;rsquo;s&#xA;objective, where the adversary chooses poisoning points that maximize&#xA;some target objective. Our work focuses on &lt;em&gt;model-targeted&lt;/em&gt; poisoning&#xA;attacks, where the adversary splits the attack into choosing a target&#xA;model that satisfies the objective and then choosing poisoning points&#xA;that induce the target model.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

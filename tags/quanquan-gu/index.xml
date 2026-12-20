@@ -1,27 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Quanquan Gu on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/quanquan-gu/</link>
-    <description>Recent content in Quanquan Gu on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Fri, 02 Oct 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/quanquan-gu/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Merlin, Morgan, and the Importance of Thresholds and Priors</title>
-      <link>//uvasrg.github.io/merlin-morgan-and-the-importance-of-thresholds-and-priors/</link>
-      <pubDate>Fri, 02 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/merlin-morgan-and-the-importance-of-thresholds-and-priors/</guid>
-      <description>&lt;p&gt;&lt;em&gt;Post by Katherine Knipmeyer&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Machine learning poses a substantial risk that adversaries will be&#xA;able to discover information that the model does not intend to&#xA;reveal. One set of methods by which consumers can learn this sensitive&#xA;information, known broadly as &lt;em&gt;membership inference&lt;/em&gt; attacks,&#xA;predicts whether or not a query record belongs to the training set. A&#xA;basic membership inference attack involves an attacker with a given&#xA;record and black-box access to a model who tries to determine whether&#xA;said record was a member of the model’s training set.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Intrinsic Robustness using Conditional GANs</title>
-      <link>//uvasrg.github.io/intrinsic-robustness-using-conditional-gans/</link>
-      <pubDate>Fri, 14 Aug 2020 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/intrinsic-robustness-using-conditional-gans/</guid>
-      <description>&lt;p&gt;The video of Xiao&amp;rsquo;s presentation for AISTATS 2020 is now available:&#xA;&lt;a href=&#34;https://slideslive.com/38930305/understanding-the-intrinsic-robustness-of-image-distributions-using-conditional-generative-models&#34;&gt;&lt;em&gt;Understanding the Intrinsic Robustness of Image Distributions using Conditional Generative Models&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Starting with Gilmer et al. (2018), several works have demonstrated&#xA;the inevitability of adversarial examples based on different&#xA;assumptions about the underlying input probability space. It remains&#xA;unclear, however, whether these results apply to natural image&#xA;distributions. In this work, we assume the underlying data&#xA;distribution is captured by some conditional generative model, and&#xA;prove intrinsic robustness bounds for a general class of classifiers,&#xA;which solves an open problem in Fawzi et al. (2018). Building upon the&#xA;state-of-the-art conditional generative models, we study the intrinsic&#xA;robustness of two common image benchmarks under &lt;em&gt;l&lt;/em&gt;&lt;sub&gt;2&lt;/sub&gt;&#xA;perturbations, and show the existence of a large gap between the&#xA;robustness limits implied by our theory and the adversarial robustness&#xA;achieved by current state-of-the-art robust models.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Quanquan Gu on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/quanquan-gu/</link>
+		<description>Recent content in Quanquan Gu on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Fri, 02 Oct 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/quanquan-gu/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Merlin, Morgan, and the Importance of Thresholds and Priors</title>
+				<link>//uvasrg.github.io/merlin-morgan-and-the-importance-of-thresholds-and-priors/</link>
+				<pubDate>Fri, 02 Oct 2020 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/merlin-morgan-and-the-importance-of-thresholds-and-priors/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Post by Katherine Knipmeyer&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Machine learning poses a substantial risk that adversaries will be&#xA;able to discover information that the model does not intend to&#xA;reveal. One set of methods by which consumers can learn this sensitive&#xA;information, known broadly as &lt;em&gt;membership inference&lt;/em&gt; attacks,&#xA;predicts whether or not a query record belongs to the training set. A&#xA;basic membership inference attack involves an attacker with a given&#xA;record and black-box access to a model who tries to determine whether&#xA;said record was a member of the model’s training set.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Intrinsic Robustness using Conditional GANs</title>
+				<link>//uvasrg.github.io/intrinsic-robustness-using-conditional-gans/</link>
+				<pubDate>Fri, 14 Aug 2020 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/intrinsic-robustness-using-conditional-gans/</guid>
+				<description>&lt;p&gt;The video of Xiao&amp;rsquo;s presentation for AISTATS 2020 is now available:&#xA;&lt;a href=&#34;https://slideslive.com/38930305/understanding-the-intrinsic-robustness-of-image-distributions-using-conditional-generative-models&#34;&gt;&lt;em&gt;Understanding the Intrinsic Robustness of Image Distributions using Conditional Generative Models&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Starting with Gilmer et al. (2018), several works have demonstrated&#xA;the inevitability of adversarial examples based on different&#xA;assumptions about the underlying input probability space. It remains&#xA;unclear, however, whether these results apply to natural image&#xA;distributions. In this work, we assume the underlying data&#xA;distribution is captured by some conditional generative model, and&#xA;prove intrinsic robustness bounds for a general class of classifiers,&#xA;which solves an open problem in Fawzi et al. (2018). Building upon the&#xA;state-of-the-art conditional generative models, we study the intrinsic&#xA;robustness of two common image benchmarks under &lt;em&gt;l&lt;/em&gt;&lt;sub&gt;2&lt;/sub&gt;&#xA;perturbations, and show the existence of a large gap between the&#xA;robustness limits implied by our theory and the adversarial robustness&#xA;achieved by current state-of-the-art robust models.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

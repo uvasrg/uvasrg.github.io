@@ -2,13 +2,97 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>//uvasrg.github.io/beyond-indistinguishability/</loc>
-    <lastmod>2026-05-11T00:00:00+00:00</lastmod>
+    <loc>//uvasrg.github.io/tags/ai-policy/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/andrew-ferguson/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/andrew-ferguson-visit/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/anti-trust/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/categories/</loc>
-    <lastmod>2026-05-11T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/post/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/categories/teaching/</loc>
+    <lastmod>2026-11-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/agent-security/</loc>
+    <lastmod>2026-10-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/ai-security/</loc>
+    <lastmod>2026-10-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/camlis/</loc>
+    <lastmod>2026-10-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/camlis-2026-keynote/</loc>
+    <lastmod>2026-10-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/tags/david-evans/</loc>
+    <lastmod>2026-10-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/categories/talks/</loc>
+    <lastmod>2026-10-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/detection-rules/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/evolution-of-log-based-detection-rules/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/minjun-long/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/categories/papers/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/security/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/sigma/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/splunk/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/aaron-brown/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/ai-fairness/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/bias/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/jason-chin/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/ngan-pham/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/nia-mucher/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/proxyaudit-at-aies-2026/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/tags/text-to-image/</loc>
+    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//uvasrg.github.io/beyond-indistinguishability/</loc>
     <lastmod>2026-05-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/tags/li-xiong/</loc>
@@ -20,19 +104,7 @@
     <loc>//uvasrg.github.io/tags/memorization/</loc>
     <lastmod>2026-05-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//uvasrg.github.io/categories/papers/</loc>
-    <lastmod>2026-05-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//uvasrg.github.io/post/</loc>
-    <lastmod>2026-05-11T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>//uvasrg.github.io/tags/ruixuan-liu/</loc>
-    <lastmod>2026-05-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//uvasrg.github.io/</loc>
-    <lastmod>2026-05-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//uvasrg.github.io/tags/</loc>
     <lastmod>2026-05-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/tags/auditing/</loc>
@@ -41,16 +113,10 @@
     <loc>//uvasrg.github.io/tags/suya/</loc>
     <lastmod>2026-03-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//uvasrg.github.io/categories/talks/</loc>
-    <lastmod>2026-03-28T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>//uvasrg.github.io/visit-to-university-of-tennessee/</loc>
     <lastmod>2026-03-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/tags/activation-steering/</loc>
-    <lastmod>2025-11-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//uvasrg.github.io/tags/bias/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/emnlp-unsupervised-concept-vector-extraction-for-bias-control-in-llms/</loc>
@@ -173,9 +239,6 @@
     <loc>//uvasrg.github.io/new-classes-explore-promise-and-predicaments-of-artificial-intelligence/</loc>
     <lastmod>2025-03-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//uvasrg.github.io/categories/teaching/</loc>
-    <lastmod>2025-03-18T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>//uvasrg.github.io/tags/tom-nachbar/</loc>
     <lastmod>2025-03-18T00:00:00+00:00</lastmod>
   </url><url>
@@ -232,9 +295,6 @@
   </url><url>
     <loc>//uvasrg.github.io/googles-trail-of-crumbs/</loc>
     <lastmod>2024-08-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//uvasrg.github.io/tags/anti-trust/</loc>
-    <lastmod>2024-08-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//uvasrg.github.io/tags/artificial-intelligence/</loc>
     <lastmod>2024-08-04T00:00:00+00:00</lastmod>

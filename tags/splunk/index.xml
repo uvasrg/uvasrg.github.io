@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Splunk on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/splunk/</link>
+		<description>Recent content in Splunk on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Thu, 15 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/splunk/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Evolution of Log-Based Detection Rules</title>
+				<link>//uvasrg.github.io/evolution-of-log-based-detection-rules/</link>
+				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/evolution-of-log-based-detection-rules/</guid>
+				<description>&lt;p&gt;Minjun (Elena) Long&amp;rsquo;s paper on &lt;a href=&#34;https://elena6918.github.io/assets/pdf/SP_Rules_2027.pdf&#34;&gt;&lt;em&gt;Evolution of Log-Based Detection Rules in Public Repositories&lt;/em&gt;&lt;/a&gt; will be presented at the &lt;a href=&#34;https://sp2027.ieee-security.org/cfpapers.html&#34;&gt;48th IEEE Symposium on Security and Privacy&lt;/a&gt;, May 17–20, 2027, Montréal, Canada.&lt;/p&gt;&#xA;&lt;div style=&#34;margin-left: 2.5em;&#34;&gt;&#xA;&lt;p&gt;Minjun Long and David Evans. &lt;a href=&#34;https://arxiv.org/abs/2605.05383&#34;&gt;&lt;em&gt;Evolution of Log-Based Detection Rules in Public Repositories&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://sp2027.ieee-security.org/cfpapers.html&#34;&gt;48th IEEE Symposium on Security and Privacy&lt;/a&gt; (Montréal 2027). [&lt;a href=&#34;https://arxiv.org/abs/2605.05383&#34;&gt;arXiv&lt;/a&gt;]&#xA;[&lt;a href=&#34;https://elena6918.github.io/assets/pdf/SP_Rules_2027.pdf&#34;&gt;PDF&lt;/a&gt;]&#xA;[&lt;a href=&#34;https://github.com/Elena6918/Evolution-of-Log-Based-Detection-Rules&#34;&gt;Code&lt;/a&gt;]&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;We present the first longitudinal analysis of detection rule evolution across two widely used repositories: the community-driven Sigma project and the curated Splunk Security Content (SSC). To compare rule versions based on detection logic rather than surface syntax, we introduce a predicate graph intermediate representation that canonicalizes the logical structure of a rule, together with a tree alignment procedure for analyzing changes across revisions.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

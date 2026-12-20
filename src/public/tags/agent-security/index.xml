@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Agent Security on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/agent-security/</link>
+		<description>Recent content in Agent Security on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/agent-security/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>CAMLIS 2026 Keynote</title>
+				<link>//uvasrg.github.io/camlis-2026-keynote/</link>
+				<pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/camlis-2026-keynote/</guid>
+				<description>&lt;div style=&#34;width: 100%; margin: 0 0 1.5rem;&#34;&gt;&#xA;  &lt;a href=&#34;//uvasrg.github.io/images/camlis2026/camlis-tweet.jpg&#34;&gt;&#xA;    &lt;img src=&#34;//uvasrg.github.io/images/camlis2026/camlis-tweet-crop.jpg&#34; alt=&#34;David Evans presenting the CAMLIS 2026 keynote to an audience&#34; style=&#34;width: 100%; height: auto;&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;I gave the opening keynote, &lt;a href=&#34;https://www.camlis.org/camlis-2026&#34;&gt;&lt;em&gt;AI Security: A 10+-year Perspective&lt;/em&gt;&lt;/a&gt;, at the 2026 Conference on Applied Machine Learning in Information Security (CAMLIS) in Arlington, Virginia. Was a great chance to reminisce about the past ten years, and to make some speculations about the future.&lt;/p&gt;&#xA;&lt;div style=&#34;width: 85%; max-width: 960px; margin: 1.5rem auto; aspect-ratio: 16 / 9;&#34;&gt;&#xA;&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube-nocookie.com/embed/m4HgnR6ut4c&#34; title=&#34;CAMLIS 2026 keynote: AI Security: A 10+-year Perspective&#34; style=&#34;width: 100%; height: 100%;&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allowfullscreen&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;Thanks a bunch to Hyrum Anderson for the amazing introduction, and to Patrick McDaniel for the invitation to do the keynote.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

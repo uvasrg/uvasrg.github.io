@@ -1,62 +1,68 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>LLM on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/llm/</link>
-    <description>Recent content in LLM on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Mon, 11 May 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/llm/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Beyond Indistinguishability</title>
-      <link>//uvasrg.github.io/beyond-indistinguishability/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/beyond-indistinguishability/</guid>
-      <description>&lt;p&gt;Ruixuan Liu has made an &lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;interactive demo of our work on measuring extraction risk&lt;/a&gt; in LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/extractiondemo.png&#34; width=70%&gt;&lt;/img&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Ruixuan will present the paper at IEEE Security and Privacy:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ruixuan Liu, David Evans, Li Xiong. &lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;&lt;em&gt;Beyond Indistinguishability: Measuring Extraction Risk in LLM APIs&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://sp2026.ieee-security.org/&#34;&gt;47&lt;sup&gt;th&lt;/sup&gt; IEEE Symposium on Security and Privacy&lt;/a&gt; (Oakland). [&lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;arXiv&lt;/a&gt;] [&lt;a href=&#34;https://github.com/Emory-AIMS/Inextractability&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Visit to University of Tennessee</title>
-      <link>//uvasrg.github.io/visit-to-university-of-tennessee/</link>
-      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/visit-to-university-of-tennessee/</guid>
-      <description>&lt;p&gt;Had a great time visiting &lt;a href=&#34;https://fsuya.org/&#34;&gt;Professor Suya&lt;/a&gt; at the University of Tennessee, Knoxville.&lt;/p&gt;&#xA;&lt;p&gt;I gave a talk (mostly on Hannah&amp;rsquo;s work, but also including some new work by Nia) in the &lt;a href=&#34;https://trustai-seminar.github.io/&#34;&gt;Tennessee RobUst, Secure, and Trustworthy AI Seminar&lt;/a&gt; (TRUST-AI) organized by Suya:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;, &lt;a href=&#34;https://calendar.utk.edu/event/david-evans-uva-tilting-the-bobbytables-and-steering-the-censorship&#34;&gt;TRUST-AI Distinguished Seminar Seriesand Center for Social Theory&lt;/a&gt;. University of Tennessee, Knoxville. 27 March 2026.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;center&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/receivingaward.jpg&#34; width=&#34;85%&#34;&gt;&#xA;&lt;/center&gt;&#xA;&lt;table&gt;&#xA;&lt;tr&gt;&#xA;&lt;td width=&#34;42%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/knoxvilleslide.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;td width=&#34;50%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/aftertalk.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr&gt;&#xA;&lt;td colspan=2&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/outsidehall.jpg&#34;&gt;&lt;center&gt;&#xA;&lt;a href=&#34;https://github.com/OnyHoque&#34;&gt;Ony Hoque&lt;/a&gt;, &lt;a href=&#34;https://fsuya.org/&#34;&gt;Suya&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;, and &lt;a href=&#34;https://sanskaramgain.com.np/&#34;&gt;Sanskar Amgain&lt;/a&gt; &#xA;&lt;/center&gt;&lt;/td&gt;&#xA;&lt;/table&gt;</description>
-    </item>
-    <item>
-      <title>EMNLP: Unsupervised Concept Vector Extraction for Bias Control in LLMs</title>
-      <link>//uvasrg.github.io/emnlp-unsupervised-concept-vector-extraction-for-bias-control-in-llms/</link>
-      <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/emnlp-unsupervised-concept-vector-extraction-for-bias-control-in-llms/</guid>
-      <description>&lt;p&gt;Our paper on extracting concept vectors for LLMs was presented at the &lt;a href=&#34;https://2025.emnlp.org/&#34;&gt;2025 Conference on Empirical Methods in Natural Language Processing&lt;/a&gt; (EMNLP):&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt;, &lt;a href=&#34;https://yangfengji.net/&#34;&gt;Yangfeng Ji&lt;/a&gt;, and &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;. In &lt;em&gt;Conference on Empirical Methods in Natural Language Processing&lt;/em&gt; (EMNLP). Suzhou, China. November 2025. [&lt;a href=&#34;https://aclanthology.org/2025.emnlp-main.1439/&#34;&gt;ACL Anthology&lt;/a&gt; [&lt;a href=&#34;https://arxiv.org/abs/2502.19721&#34;&gt;arXiv&lt;/a&gt;] [&lt;a href=&#34;https://github.com/hannahxchen/gender-bias-steering&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/steering-example.pdf&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering-example.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;font size=&#34;-1&#34;&gt;Steering “gender” concept in QWEN-1.8B, evaluated on an example from Winogenerated fill-in- the-blank task. Baseline shows the original probabilities with no steering applied.&lt;/font&gt;&lt;/p&gt;&#xA;&lt;/center&gt;</description>
-    </item>
-    <item>
-      <title>TMLR: Inference-time Methods for LLM Reliability</title>
-      <link>//uvasrg.github.io/tmlr-inference-time-methods-for-llm-reliability/</link>
-      <pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/tmlr-inference-time-methods-for-llm-reliability/</guid>
-      <description>&lt;p&gt;Our paper on evaluating inference-time methods (like Chain of Thought) to improve LLM reliability has been published in &lt;em&gt;Transactions on Machine Learning Research&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Michael Jerge and David Evans. &lt;em&gt;Pitfalls in Evaluating Inference-time Methods&#xA;for Improving LLM Reliability&lt;/em&gt;. Transactions on Machine Learning Research, June 2025. [&lt;a href=&#34;https://openreview.net/pdf?id=xeGWsmqFS8&#34;&gt;PDF&lt;/a&gt;] [&lt;a href=&#34;https://openreview.net/forum?id=xeGWsmqFS8&#34;&gt;OpenReview&lt;/a&gt;] [&lt;a href=&#34;https://github.com/mmjerge/LLM-Evaluation-Framework&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The heatmap shows the deviation from baseline accuracy for Chain of Thought, Self-Consistency, ReAct, Tree of Thoughts, Graph of Thoughts, and LLM Multi-Agent Debate applied across different models and benchmarks. Positive deviations (in green) indicate improvements over the unaided model (baseline), while negative deviations (in red) indicate performance decline:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is Taiwan a Country?</title>
-      <link>//uvasrg.github.io/is-taiwan-a-country/</link>
-      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/is-taiwan-a-country/</guid>
-      <description>&lt;p&gt;I gave a short talk at an NSF workshop to spark research collaborations between researchers in Taiwan and the United States. My talk was about work &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; is leading on steering the internal representations of LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;dl=0&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;amp;dl=0&#34;&gt;&lt;strong&gt;Steering around Censorship&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;&#xA;Taiwan-US Cybersecurity Workshop&lt;br&gt;&#xA;Arlington, Virginia&lt;br&gt;&#xA;3 March 2025&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?</title>
-      <link>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</link>
-      <pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt; and &lt;a href=&#34;https://pratyushmaini.github.io/&#34;&gt;Pratyush Maini&lt;/a&gt; wrote a blog about the EMNLP 2024 best paper award winner: &lt;a href=&#34;https://www.anshumansuri.com/blog/2024/calibrated-mia/&#34;&gt;&lt;em&gt;Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;As we explored in &lt;a href=&#34;https://uvasrg.github.io/do-membership-inference-attacks-work-on-large-language-models/&#34;&gt;&lt;em&gt;Do Membership Inference Attacks Work on Large Language Models?&lt;/em&gt;&lt;/a&gt;, to test a membership inference attack it is essentail to have a candidate set where the members and non-members are from the same distribution. If the distributions are different, the ability of an attack to distinguish members and non-members is indicative of distribution inference, not necessarily membership inference.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Common Way To Test for Leaks in Large Language Models May Be Flawed</title>
-      <link>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</link>
-      <pubDate>Wed, 13 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</guid>
-      <description>&lt;p&gt;UVA News has an article on our LLM membership inference work:&#xA;&lt;a href=&#34;https://engineering.virginia.edu/news-events/news/common-way-test-leaks-large-language-models-may-be-flawed&#34;&gt;&lt;em&gt;Common Way To Test for Leaks in Large Language Models May Be Flawed: UVA Researchers Collaborated To Study the Effectiveness of Membership Inference Attacks&lt;/em&gt;&lt;/a&gt;, Eric Williamson, 13 November 2024.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>LLM on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/llm/</link>
+		<description>Recent content in LLM on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Mon, 11 May 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/llm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Beyond Indistinguishability</title>
+				<link>//uvasrg.github.io/beyond-indistinguishability/</link>
+				<pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/beyond-indistinguishability/</guid>
+				<description>&lt;p&gt;Ruixuan Liu has made an &lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;interactive demo of our work on measuring extraction risk&lt;/a&gt; in LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://rachelxuan11.github.io/Inextractability/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/extractiondemo.png&#34; width=70%&gt;&lt;/img&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Ruixuan will present the paper at IEEE Security and Privacy:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ruixuan Liu, David Evans, Li Xiong. &lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;&lt;em&gt;Beyond Indistinguishability: Measuring Extraction Risk in LLM APIs&lt;/em&gt;&lt;/a&gt;. In &lt;a href=&#34;https://sp2026.ieee-security.org/&#34;&gt;47&lt;sup&gt;th&lt;/sup&gt; IEEE Symposium on Security and Privacy&lt;/a&gt; (Oakland). [&lt;a href=&#34;https://arxiv.org/abs/2604.18697&#34;&gt;arXiv&lt;/a&gt;] [&lt;a href=&#34;https://github.com/Emory-AIMS/Inextractability&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Visit to University of Tennessee</title>
+				<link>//uvasrg.github.io/visit-to-university-of-tennessee/</link>
+				<pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/visit-to-university-of-tennessee/</guid>
+				<description>&lt;p&gt;Had a great time visiting &lt;a href=&#34;https://fsuya.org/&#34;&gt;Professor Suya&lt;/a&gt; at the University of Tennessee, Knoxville.&lt;/p&gt;&#xA;&lt;p&gt;I gave a talk (mostly on Hannah&amp;rsquo;s work, but also including some new work by Nia) in the &lt;a href=&#34;https://trustai-seminar.github.io/&#34;&gt;Tennessee RobUst, Secure, and Trustworthy AI Seminar&lt;/a&gt; (TRUST-AI) organized by Suya:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;, &lt;a href=&#34;https://calendar.utk.edu/event/david-evans-uva-tilting-the-bobbytables-and-steering-the-censorship&#34;&gt;TRUST-AI Distinguished Seminar Seriesand Center for Social Theory&lt;/a&gt;. University of Tennessee, Knoxville. 27 March 2026.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;center&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/receivingaward.jpg&#34; width=&#34;85%&#34;&gt;&#xA;&lt;/center&gt;&#xA;&lt;table&gt;&#xA;&lt;tr&gt;&#xA;&lt;td width=&#34;42%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/knoxvilleslide.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;td width=&#34;50%&#34;&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/aftertalk.jpg&#34;&gt;&#xA;&lt;/td&gt;&#xA;&lt;/tr&gt;&#xA;&lt;tr&gt;&#xA;&lt;td colspan=2&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/utk2026/outsidehall.jpg&#34;&gt;&lt;center&gt;&#xA;&lt;a href=&#34;https://github.com/OnyHoque&#34;&gt;Ony Hoque&lt;/a&gt;, &lt;a href=&#34;https://fsuya.org/&#34;&gt;Suya&lt;/a&gt;, &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;, and &lt;a href=&#34;https://sanskaramgain.com.np/&#34;&gt;Sanskar Amgain&lt;/a&gt; &#xA;&lt;/center&gt;&lt;/td&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>EMNLP: Unsupervised Concept Vector Extraction for Bias Control in LLMs</title>
+				<link>//uvasrg.github.io/emnlp-unsupervised-concept-vector-extraction-for-bias-control-in-llms/</link>
+				<pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/emnlp-unsupervised-concept-vector-extraction-for-bias-control-in-llms/</guid>
+				<description>&lt;p&gt;Our paper on extracting concept vectors for LLMs was presented at the &lt;a href=&#34;https://2025.emnlp.org/&#34;&gt;2025 Conference on Empirical Methods in Natural Language Processing&lt;/a&gt; (EMNLP):&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt;, &lt;a href=&#34;https://yangfengji.net/&#34;&gt;Yangfeng Ji&lt;/a&gt;, and &lt;a href=&#34;https://www.cs.virginia.edu/evans&#34;&gt;David Evans&lt;/a&gt;. In &lt;em&gt;Conference on Empirical Methods in Natural Language Processing&lt;/em&gt; (EMNLP). Suzhou, China. November 2025. [&lt;a href=&#34;https://aclanthology.org/2025.emnlp-main.1439/&#34;&gt;ACL Anthology&lt;/a&gt; [&lt;a href=&#34;https://arxiv.org/abs/2502.19721&#34;&gt;arXiv&lt;/a&gt;] [&lt;a href=&#34;https://github.com/hannahxchen/gender-bias-steering&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;//uvasrg.github.io/images/steering-example.pdf&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering-example.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;font size=&#34;-1&#34;&gt;Steering “gender” concept in QWEN-1.8B, evaluated on an example from Winogenerated fill-in- the-blank task. Baseline shows the original probabilities with no steering applied.&lt;/font&gt;&lt;/p&gt;&#xA;&lt;/center&gt;</description>
+			</item>
+			<item>
+				<title>TMLR: Inference-time Methods for LLM Reliability</title>
+				<link>//uvasrg.github.io/tmlr-inference-time-methods-for-llm-reliability/</link>
+				<pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/tmlr-inference-time-methods-for-llm-reliability/</guid>
+				<description>&lt;p&gt;Our paper on evaluating inference-time methods (like Chain of Thought) to improve LLM reliability has been published in &lt;em&gt;Transactions on Machine Learning Research&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Michael Jerge and David Evans. &lt;em&gt;Pitfalls in Evaluating Inference-time Methods&#xA;for Improving LLM Reliability&lt;/em&gt;. Transactions on Machine Learning Research, June 2025. [&lt;a href=&#34;https://openreview.net/pdf?id=xeGWsmqFS8&#34;&gt;PDF&lt;/a&gt;] [&lt;a href=&#34;https://openreview.net/forum?id=xeGWsmqFS8&#34;&gt;OpenReview&lt;/a&gt;] [&lt;a href=&#34;https://github.com/mmjerge/LLM-Evaluation-Framework&#34;&gt;Code&lt;/a&gt;]&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The heatmap shows the deviation from baseline accuracy for Chain of Thought, Self-Consistency, ReAct, Tree of Thoughts, Graph of Thoughts, and LLM Multi-Agent Debate applied across different models and benchmarks. Positive deviations (in green) indicate improvements over the unaided model (baseline), while negative deviations (in red) indicate performance decline:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Is Taiwan a Country?</title>
+				<link>//uvasrg.github.io/is-taiwan-a-country/</link>
+				<pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/is-taiwan-a-country/</guid>
+				<description>&lt;p&gt;I gave a short talk at an NSF workshop to spark research collaborations between researchers in Taiwan and the United States. My talk was about work &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; is leading on steering the internal representations of LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;dl=0&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;amp;dl=0&#34;&gt;&lt;strong&gt;Steering around Censorship&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;&#xA;Taiwan-US Cybersecurity Workshop&lt;br&gt;&#xA;Arlington, Virginia&lt;br&gt;&#xA;3 March 2025&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?</title>
+				<link>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</link>
+				<pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/reassessing-emnlp-2024s-best-paper-does-divergence-based-calibration-for-membership-inference-attacks-hold-up/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://www.anshumansuri.com/&#34;&gt;Anshuman Suri&lt;/a&gt; and &lt;a href=&#34;https://pratyushmaini.github.io/&#34;&gt;Pratyush Maini&lt;/a&gt; wrote a blog about the EMNLP 2024 best paper award winner: &lt;a href=&#34;https://www.anshumansuri.com/blog/2024/calibrated-mia/&#34;&gt;&lt;em&gt;Reassessing EMNLP 2024’s Best Paper: Does Divergence-Based Calibration for Membership Inference Attacks Hold Up?&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;As we explored in &lt;a href=&#34;https://uvasrg.github.io/do-membership-inference-attacks-work-on-large-language-models/&#34;&gt;&lt;em&gt;Do Membership Inference Attacks Work on Large Language Models?&lt;/em&gt;&lt;/a&gt;, to test a membership inference attack it is essentail to have a candidate set where the members and non-members are from the same distribution. If the distributions are different, the ability of an attack to distinguish members and non-members is indicative of distribution inference, not necessarily membership inference.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Common Way To Test for Leaks in Large Language Models May Be Flawed</title>
+				<link>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</link>
+				<pubDate>Wed, 13 Nov 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/</guid>
+				<description>&lt;p&gt;UVA News has an article on our LLM membership inference work:&#xA;&lt;a href=&#34;https://engineering.virginia.edu/news-events/news/common-way-test-leaks-large-language-models-may-be-flawed&#34;&gt;&lt;em&gt;Common Way To Test for Leaks in Large Language Models May Be Flawed: UVA Researchers Collaborated To Study the Effectiveness of Membership Inference Attacks&lt;/em&gt;&lt;/a&gt;, Eric Williamson, 13 November 2024.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

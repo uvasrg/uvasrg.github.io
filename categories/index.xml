@@ -1,111 +1,117 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Categories on Security Research Group</title>
-    <link>//uvasrg.github.io/categories/</link>
-    <description>Recent content in Categories on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Mon, 11 May 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Papers</title>
-      <link>//uvasrg.github.io/categories/papers/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/papers/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Talks</title>
-      <link>//uvasrg.github.io/categories/talks/</link>
-      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/talks/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Graduates</title>
-      <link>//uvasrg.github.io/categories/graduates/</link>
-      <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/graduates/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Students</title>
-      <link>//uvasrg.github.io/categories/students/</link>
-      <pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/students/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Research</title>
-      <link>//uvasrg.github.io/categories/research/</link>
-      <pubDate>Sun, 27 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/research/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Outreach</title>
-      <link>//uvasrg.github.io/categories/outreach/</link>
-      <pubDate>Sat, 26 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/outreach/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Teaching</title>
-      <link>//uvasrg.github.io/categories/teaching/</link>
-      <pubDate>Tue, 18 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/teaching/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Press</title>
-      <link>//uvasrg.github.io/categories/press/</link>
-      <pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/press/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Conferences</title>
-      <link>//uvasrg.github.io/categories/conferences/</link>
-      <pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/conferences/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Awards</title>
-      <link>//uvasrg.github.io/categories/awards/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/awards/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>History</title>
-      <link>//uvasrg.github.io/categories/history/</link>
-      <pubDate>Sun, 21 Jun 2020 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/history/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Courses</title>
-      <link>//uvasrg.github.io/categories/courses/</link>
-      <pubDate>Wed, 28 Aug 2019 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/courses/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Pictures</title>
-      <link>//uvasrg.github.io/categories/pictures/</link>
-      <pubDate>Wed, 05 Jun 2019 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/pictures/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Food</title>
-      <link>//uvasrg.github.io/categories/food/</link>
-      <pubDate>Fri, 03 May 2019 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/categories/food/</guid>
-      <description></description>
-    </item>
-  </channel>
+	<channel>
+		<title>Categories on Security Research Group</title>
+		<link>//uvasrg.github.io/categories/</link>
+		<description>Recent content in Categories on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Teaching</title>
+				<link>//uvasrg.github.io/categories/teaching/</link>
+				<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/teaching/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Talks</title>
+				<link>//uvasrg.github.io/categories/talks/</link>
+				<pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/talks/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Papers</title>
+				<link>//uvasrg.github.io/categories/papers/</link>
+				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/papers/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Graduates</title>
+				<link>//uvasrg.github.io/categories/graduates/</link>
+				<pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/graduates/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Students</title>
+				<link>//uvasrg.github.io/categories/students/</link>
+				<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/students/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Research</title>
+				<link>//uvasrg.github.io/categories/research/</link>
+				<pubDate>Sun, 27 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/research/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Outreach</title>
+				<link>//uvasrg.github.io/categories/outreach/</link>
+				<pubDate>Sat, 26 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/outreach/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Press</title>
+				<link>//uvasrg.github.io/categories/press/</link>
+				<pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/press/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Conferences</title>
+				<link>//uvasrg.github.io/categories/conferences/</link>
+				<pubDate>Fri, 16 Dec 2022 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/conferences/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Awards</title>
+				<link>//uvasrg.github.io/categories/awards/</link>
+				<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/awards/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>History</title>
+				<link>//uvasrg.github.io/categories/history/</link>
+				<pubDate>Sun, 21 Jun 2020 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/history/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Courses</title>
+				<link>//uvasrg.github.io/categories/courses/</link>
+				<pubDate>Wed, 28 Aug 2019 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/courses/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pictures</title>
+				<link>//uvasrg.github.io/categories/pictures/</link>
+				<pubDate>Wed, 05 Jun 2019 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/pictures/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Food</title>
+				<link>//uvasrg.github.io/categories/food/</link>
+				<pubDate>Fri, 03 May 2019 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/categories/food/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

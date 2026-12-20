@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,7 +55,7 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 <div style="margin-top:16px; margin-left: auto; margin-right: auto; max-width: 800px;">
 <div class="row">
@@ -152,6 +153,12 @@ attacks is described in more details here:</p>
 <li>
 <p>Bargav Jayaraman, Lingxiao Wang, Katherine Knipmeyer, Quanquan Gu, David Evans. <a href="https://arxiv.org/abs/2005.10881"><em>Revisiting Membership Inference Under Realistic Assumptions</em></a> (PETS 2021).<br>
 [<a href="/merlin-morgan-and-the-importance-of-thresholds-and-priors/">Blog</a>] [Code: <a href="https://github.com/bargavj/EvaluatingDPML"><em>https://github.com/bargavj/EvaluatingDPML</em></a>]</p>
+</li>
+<li>
+<p>Bargav Jayaraman, David Evans. <a href="https://arxiv.org/abs/1902.08874"><em>Evaluating Differentially Private Machine Learning in Practice</em></a> (USENIX Security 2019).<br>
+[<a href="/evaluating-differentially-private-machine-learning-in-practice/">Blog</a>] [<a href="https://uvasrg.github.io/usenix-security-symposium-2019/">Talk Video</a>] [<a href="https://github.com/bargavj/EvaluatingDPML">Code</a>]</p>
+</li>
+</ul>
 <p class="text-right"><a href="/microsoft-research-summit-surprising-and-unsurprising-inference-risks-in-machine-learning/">Read More…</a></p>
 	
 
@@ -203,7 +210,36 @@ learning</em></a>,
 8 September 2021.</p>
 <div class="articletext">
 <p>David Evans, professor of computer science in the University of Virginia School of Engineering and Applied Science, is leading research to understand how machine learning models can be compromised.</p>
-<p class="text-right"><a href="/uva-news-article/">Read More…</a></p>
+<p>Machine learning applies algorithms to train models from massive amounts of data that can make predictions—often better than humans can, at least at well-contained tasks. But the power of machine learning also comes with security threats.</p>
+<p>Attackers can glean information about the data that was used to train models, even when the training data itself is well protected. For example, in the case of models trained on medical records, it may be possible to learn sensitive information about records used to train the model merely by testing the model.</p>
+<p>Attackers can also craft inputs that confuse models, even tricking models into producing a preferred outcome for an input that looks normal to humans. Another kind of attack, known as a “poisoning attack” occurs when an adversary can control a small fraction of the training data used to train a model and can select data that will corrupt the model in a focused way. For example, a spam detection model might be poisoned to misclassify the adversary’s messages as non-spam.</p>
+<p>Adversarial machine learning researchers, like Evans’ team, are concerned with developing machine learning algorithms that are robust against these types of attacks. The key to doing this is first uncovering how models are vulnerable to adversaries—people who want to exploit computing systems to do things their designers did not intend.</p>
+<p>Although “adversary” might bring malintent to mind, the label is strictly a classification in the field of adversarial machine learning.</p>
+<p>“If the National Security Agency uses a threat model to uncover terrorists’ messages to protect the public, they are still the adversary in that they are breaking what the system was intended to do,” Evans said. “As researchers, we first try to design an attack and then test how successful that attack is in compromising a machine learning model, and use this to develop and evaluate defenses.”</p>
+<p>“One way to do experiments is to have a bunch of models trained on different data sets and see if you can design an attack that can distinguish them and predict with high accuracy which dataset which model was trained on,” he said. “We are trying to understand what an attacker can learn from a model.”</p>
+<p>Evans’ team is also concerned with assessing the damage that could result when adversaries exploit vulnerabilities.</p>
+<p>“We can strategically think about the things that an adversary might actually be able to do with the information they glean from the model,” Evans said.</p>
+<p>Discoveries made through the experiments answer open-ended questions in the field of adversarial machine learning about what defenses might actually be effective.</p>
+<p>This May, Evans and two computer science students, 2021 bachelor’s degree recipient Jack Prescott and Ph.D. student Xiao Zhang, broadened global understanding of that possibility in a paper they presented at The International Conference on Learning Representations, a leading worldwide conference on machine learning research.</p>
+<p>In <a href="https://uvasrg.github.io/improved-estimation-of-concentration-iclr-2021/">Improved Estimation of Concentration</a>, Evans, Prescott and Zhang showed that there are situations where you may be able to create an algorithm that is resistant to adversarial attacks. Specifically, they demonstrated that previous results showing it is impossible to build robust models against adversarial inputs may be overcome.</p>
+<p>“We focused on a commonly used attack scenario in the adversarial machine learning field right now and we were able to produce an algorithm that we believe could be used as a building block to build better defenses,” Zhang said.</p>
+<p>“There was previous research that pointed to the idea that developing a strong defense like this would not even be possible,” Prescott said. “Our research took a second look, and we applied our ideas to real-world data sets that showed promising results.”</p>
+<p>Their work builds on findings in a 2019 paper published in NeurIPS, a top machine learning conference, by Zhang and Evans and their UVA Engineering collaborators: Saeed Mahloujifar, who completed a computer science Ph.D. at UVA and is now at Princeton University, and Mohammad Mahmoody, associate professor of computer science.</p>
+<p><a href="https://papers.nips.cc/paper/2019/file/46f76a4bda9a9579eab38a8f6eabcda1-Paper.pdf" target="_blank">Empirically Measuring Concentration</a> examined a theoretical conclusion that it would be impossible to protect a model from being tricked into producing wrong results on crafted inputs close to normal inputs. The UVA researchers focused on the assumptions that had been applied to the data. They relaxed those assumptions to develop a general methodology that could potentially be applied to machine learning image datasets.</p>
+<p>Under the new assumptions for image data sets, the original theoretical conclusion of impossibility did not hold, indicating defenses might be possible. That breakthrough laid the foundation for further advances to see how low the limits could be, which is what Prescott, Zhang and Evans did.</p>
+<p>The trio’s improvement upon the previous results indicate that it is still a good idea to pursue stronger defenses. Their work also exemplifies how advances in theoretical fields, made one discovery at a time, create building blocks that are harbingers of practical defenses.</p>
+<p>Evans’ group is also focused on contributing to scientific understanding of privacy risks with machine learning. He recently shared <a href="https://uvasrg.github.io/iclr-dpml-2021-inference-risks-for-machine-learning/">insights</a> on behalf of his UVA research team that includes third-year computer science student Katherine Knipmeyer and computer science Ph.D. students Bargav Jayaraman and Anshuman Suri.</p>
+<p>Their work identifies ways that attackers might be able to uncover a particular record that is part of a data set used to train a model. Attackers can even find out statistical facts about the underlying distribution of data that is used to train a model – for example, the percentage of males and females in face recognition data.</p>
+<p>Knipmeyer became interested in the research as a first-year student when she attended professor Evans’ lecture for UVA undergraduates interested in science. “I just found his presentation so interesting, and I reached out to get involved,” she said.</p>
+<p>“It was definitely one of the driving forces, and an important factor, in deciding to become a computer science major,” Knipmeyer said. “Instead of learning things that are established and known about the field, we are on the edge of it and exploring questions that are not defined or known yet.”</p>
+<p>The research area was a new direction for Jayaraman and Suri as well.</p>
+<p>“My research prior to joining UVA was in secure computation and I intended to study security risks with machine learning. In working with professor Evans, I discovered how open-ended the questions are surrounding privacy risks,” Jayaraman said. “Even when computations themselves are secure, attackers are still able to glean sensitive data. I wanted to apply what can be learned about privacy risks to improve machine learning algorithms.”</p>
+<p>Suri was prompted to move into the new focus as a Ph.D. student by a first-hand encounter with the privacy risks he now researches.</p>
+<p>“I was working with machine learning models in a different area of research when our team started to realize there were some underlying properties we could infer from the models,” said Suri. He transitioned his research and joined Evans’ research group. The pivot led to additional benefits for Suri.</p>
+<p>“Professor Evans always helps you step back and look at the bigger picture. He asks the important questions about why you designed an experiment a certain way,” Suri said. “Observing his analytical process, through the questions he asks, has helped me think critically about the most effective ways to conduct my research.”</p>
+<p>“That has been the most valuable thing, and I feel like there is a lot that I can learn from him.”</p>
+</div>
+
 	
 
     
@@ -374,8 +410,9 @@ Thomas Claburn, <a href="https://www.theregister.com/AMP/2021/05/05/ai_backdoors
 <li><a href="/evaluating-differentially-private-machine-learning-in-practice/"><em>Evaluating Differentially Private Machine Learning in Practice</em></a></li>
 </ul>
 <center>
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">“When models learn too much. “ Dr. David Evans <a href="https://twitter.com/UdacityDave?ref_src=twsrc%5Etfw">@UdacityDave</a> of University of Virginia gave a keynote talk on different inference risks for machine learning models this morning at <a href="https://twitter.com/hashtag/codaspy21?src=hash&amp;ref_src=twsrc%5Etfw">#codaspy21</a> <a href="https://t.co/KVgFoUA6sa">pic.twitter.com/KVgFoUA6sa</a></p>
-<p class="text-right"><a href="/codaspy-2021-keynote-when-models-learn-too-much/">Read More…</a></p>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">“When models learn too much. “ Dr. David Evans <a href="https://twitter.com/UdacityDave?ref_src=twsrc%5Etfw">@UdacityDave</a> of University of Virginia gave a keynote talk on different inference risks for machine learning models this morning at <a href="https://twitter.com/hashtag/codaspy21?src=hash&amp;ref_src=twsrc%5Etfw">#codaspy21</a> <a href="https://t.co/KVgFoUA6sa">pic.twitter.com/KVgFoUA6sa</a></p>&mdash; acmcodaspy (@acmcodaspy) <a href="https://twitter.com/acmcodaspy/status/1386748565796507652?ref_src=twsrc%5Etfw">April 26, 2021</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</center>
+
 	
 
     
@@ -560,13 +597,12 @@ vulnerability of state-of-the-art classifiers.</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -583,7 +619,6 @@ vulnerability of state-of-the-art classifiers.</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

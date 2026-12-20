@@ -1,5 +1,5 @@
 <!doctype html>
-<html class="no-js" lang="{{ with .Site.LanguageCode }}{{ . }}{{ else }}en-US{{ end }}">
+<html class="no-js" lang="{{ with .Site.Language.Locale }}{{ . }}{{ else }}en-US{{ end }}">
   <head>
     <meta charset="utf-8">
     <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
@@ -32,12 +32,13 @@
     {{ end }}
   </head>
   <body>
+    <!-- <a class="skip-link" href="#main-content">Skip to main content</a>-->
       {{ block "header" . }}
     <header>
       <nav class="nav-bar">
 	<!-- The title bar is used for small sizes.  -->
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,7 +55,7 @@
       {{ end }}
     </header>
     {{ block "fullmain" . }}
-    <main>
+    <main id="main-content" tabindex="-1">
       {{ block "main" . }}
       (add a main block to your template)
       {{ end }}

@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>ICML on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/icml/</link>
-    <description>Recent content in ICML on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Fri, 14 Aug 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/icml/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Adversarially Robust Representations</title>
-      <link>//uvasrg.github.io/robustrepresentations/</link>
-      <pubDate>Fri, 14 Aug 2020 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/robustrepresentations/</guid>
-      <description>&lt;p&gt;&lt;em&gt;Post by Sicheng Zhu&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;With the rapid development of deep learning and the explosive growth&#xA;of unlabeled data, &lt;a href=&#34;https://arxiv.org/abs/1206.5538&#34;&gt;representation&#xA;learning&lt;/a&gt; is becoming increasingly&#xA;important. It has made impressive applications such as pre-trained&#xA;language models (e.g., &lt;a href=&#34;https://arxiv.org/abs/1810.04805&#34;&gt;BERT&lt;/a&gt; and&#xA;&lt;a href=&#34;https://github.com/openai/gpt-3&#34;&gt;GPT-3&lt;/a&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Popular as it is, representation learning raises concerns about the&#xA;robustness of learned representations under adversarial settings. For&#xA;example, &lt;em&gt;how can we compare the robustness to different&#xA;representations&lt;/em&gt;, and &lt;em&gt;how can we build representations that enable&#xA;robust downstream classifiers&lt;/em&gt;?&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>ICML on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/icml/</link>
+		<description>Recent content in ICML on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Fri, 14 Aug 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/icml/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Adversarially Robust Representations</title>
+				<link>//uvasrg.github.io/robustrepresentations/</link>
+				<pubDate>Fri, 14 Aug 2020 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/robustrepresentations/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Post by Sicheng Zhu&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;With the rapid development of deep learning and the explosive growth&#xA;of unlabeled data, &lt;a href=&#34;https://arxiv.org/abs/1206.5538&#34;&gt;representation&#xA;learning&lt;/a&gt; is becoming increasingly&#xA;important. It has made impressive applications such as pre-trained&#xA;language models (e.g., &lt;a href=&#34;https://arxiv.org/abs/1810.04805&#34;&gt;BERT&lt;/a&gt; and&#xA;&lt;a href=&#34;https://github.com/openai/gpt-3&#34;&gt;GPT-3&lt;/a&gt;).&lt;/p&gt;&#xA;&lt;p&gt;Popular as it is, representation learning raises concerns about the&#xA;robustness of learned representations under adversarial settings. For&#xA;example, &lt;em&gt;how can we compare the robustness to different&#xA;representations&lt;/em&gt;, and &lt;em&gt;how can we build representations that enable&#xA;robust downstream classifiers&lt;/em&gt;?&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

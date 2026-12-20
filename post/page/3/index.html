@@ -32,12 +32,13 @@
     
   </head>
   <body>
+    
       
     <header>
       <nav class="nav-bar">
 	
 	  <div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
-	    <button class="site-hamburger" type="button" data-toggle>
+	    <button class="site-hamburger" type="button" data-toggle="site-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-menu">
 	      <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
 	    </button>
 	    <div class="title-bar-title site-title">
@@ -54,13 +55,150 @@
       
     </header>
     
-    <main>
+    <main id="main-content" tabindex="-1">
       
 
 <div class="container">
 <div class="content">
 <div class="row">
     
+    
+    <h2><a href="/common-way-to-test-for-leaks-in-large-language-models-may-be-flawed/">Common Way To Test for Leaks in Large Language Models May Be Flawed</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2024-11-13 00:00:00 &#43;0000 UTC" itemprop="datePublished">13 November 2024</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/david-evans">David Evans</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/anshuman-suri">Anshuman Suri</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/privacy">privacy</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/membership-inference">membership inference</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/distribution-inference">distribution inference</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/llm">LLM</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>UVA News has an article on our LLM membership inference work:
+<a href="https://engineering.virginia.edu/news-events/news/common-way-test-leaks-large-language-models-may-be-flawed"><em>Common Way To Test for Leaks in Large Language Models May Be Flawed: UVA Researchers Collaborated To Study the Effectiveness of Membership Inference Attacks</em></a>, Eric Williamson, 13 November 2024.</p>
+
+	
+
+    
+    <h2><a href="/meet-professor-suya/">Meet Professor Suya!</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2024-10-10 00:00:00 &#43;0000 UTC" itemprop="datePublished">10 October 2024</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/fnu-suya">Fnu Suya</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<center>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Meet Assistant Professor Fnu Suya. His research interests include the application of machine learning techniques to security-critical applications and the vulnerabilities of machine learning models in the presence of adversaries, generally known as trustworthy machine learning. <a href="https://t.co/8R63QSN8aO">pic.twitter.com/8R63QSN8aO</a></p>&mdash; EECS (@EECS_UTK) <a href="https://twitter.com/EECS_UTK/status/1843293955158593547?ref_src=twsrc%5Etfw">October 7, 2024</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</center>
+	
+
+    
+    <h2><a href="/poisoning-llms/">Poisoning LLMs</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2024-08-21 00:00:00 &#43;0000 UTC" itemprop="datePublished">21 August 2024</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/large-language-models">large language models</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/copilot">copilot</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/poisoning">poisoning</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<p>I&rsquo;m quoted in this story by Rob Lemos about poisoning code models (the <a href="https://www.usenix.org/conference/usenixsecurity24/presentation/yan">CodeBreaker</a> paper in USENIX Security 2024 by Shenao Yan, Shen Wang, Yue Duan, Hanbin Hong, Kiho Lee, Doowon Kim, and Yuan Hong), that considers a similar threat to our <a href="https://uvasrg.github.io/trojan-puzzle-attack-trains-ai-assistants-into-suggesting-malicious-code/">TrojanPuzzle</a> work:</p>
+<p><a href="https://www.darkreading.com/application-security/researchers-turn-code-completion-llms-into-attack-tools"><em>Researchers Highlight How Poisoned LLMs Can Suggest Vulnerable Code</em></a><br>
+Dark Reading, 20 August 2024</p>
+<blockquote>
+CodeBreaker uses code transformations to create vulnerable code that continues to function as expected, but that will not be detected by major static analysis security testing. The work has improved how malicious code can be triggered, showing that more realistic attacks are possible, says David Evans, professor of computer science at the University of Virginia and one of the authors of the TrojanPuzzle paper.
+...
+Developers can take more care as well, viewing code suggestions — whether from an AI or from the Internet — with a critical eye. In addition, developers need to know how to construct prompts to produce more secure code.  
+<p>Yet, developers need their own tools to detect potentially malicious code, says the University of Virginia&rsquo;s Evans.</p>
+<p>&ldquo;At most mature software development companies — before code makes it into a production system there is a code review — involving both humans and analysis tools,&rdquo; he says. &ldquo;This is the best hope for catching vulnerabilities, whether they are introduced by humans making mistakes, deliberately inserted by malicious humans, or the result of code suggestions from poisoned AI assistants.&rdquo;</p>
+</blockquote>
+<p class="text-right"><a href="/poisoning-llms/">Read More…</a></p>
+	
+
+    
+    <h2><a href="/the-mismeasure-of-man-and-models/">The Mismeasure of Man and Models</a></h2>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2024-08-11 00:00:00 &#43;0000 UTC" itemprop="datePublished">11 August 2024</time>
+  </span>
+  
+  
+  
+  <span class="post-tags">
+    <span class="nowrap"><i class="fa fa-tags"></i>
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/hannah-chen">Hannah Chen</a>,</span> 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/yangfeng-ji">Yangfeng Ji</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/david-evans">David Evans</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/auditing">auditing</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/llms">LLMs</a>, 
+    
+    <a class="post-tag" href="//uvasrg.github.io/tags/bias">bias</a>
+    
+  </span>
+  
+  
+</div>
+
+
+<h1 id="evaluating-allocational-harms-in-large-language-models">Evaluating Allocational Harms in Large Language Models</h1>
+<p><strong>Blog post written by <a href="https://hannahxchen.github.io/">Hannah Chen</a></strong></p>
+<p>Our work considers <i>allocational harms</i> that arise when model predictions are used to distribute scarce resources or opportunities.</p>
+<h2 id="current-bias-metrics-do-not-reliably-reflect-allocation-disparities">Current Bias Metrics Do Not Reliably Reflect Allocation Disparities</h2>
+<p>Several methods have been proposed to audit large language models (LLMs) for bias when used in critical decision-making, such as resume screening for hiring. Yet, these methods focus on <i>predictions</i>, without considering how the predictions are used to make <i>decisions</i>. In many settings, making decisions involve prioritizing options due to limited resource constraints. We find that prediction-based evaluation methods, which measure bias as the <i>average performance gap</i> (δ) in prediction outcomes, do not reliably reflect disparities in allocation decision outcomes.</p>
+<p class="text-right"><a href="/the-mismeasure-of-man-and-models/">Read More…</a></p>
+	
+
     
     <h2><a href="/googles-trail-of-crumbs/">Google&#39;s Trail of Crumbs</a></h2>
 <div class="post-metadata">
@@ -130,6 +268,11 @@ Friday 2 August 2024</p>
 Antitrust authorities in the US are targeting the new frontier of artificial intelligence (AI) for potential enforcement action.
 <p>&hellip;</p>
 <p>Jonathan Kanter, Assistant Attorney General for the Antitrust Division of the DoJ, warns that the government sees ‘structures and trends in AI that should give us pause’. He says that AI relies on massive amounts of data and computing power, which can give already dominant companies a substantial advantage. ‘Powerful network and feedback effects’ may enable dominant companies to control these new markets, Kanter adds.</p>
+<p>&hellip;</p>
+<p>Part of the struggle for policymakers is that even defining AI is something of an unfathomable moving target, according to computer scientists. ‘What&rsquo;s different with AI is, this is making computers do things that no human understands how to do’, says David Evans, a professor of computer science at the University of Virginia who conducts research into machine learning. ‘Instead of humans working either individually or as a group to write a program, AI works by training an algorithm’, he explains.</p>
+<p>New foundational AI systems such as ChatGPT&rsquo;s large language model are based on hundreds of billions of parameters and trained with everything on the internet and terabytes of material from other sources. Newer models are being trained in ways that are ten or 100 times more efficient. ‘Once you scale it up to the size of models that you&rsquo;re training, and the amount of data that you&rsquo;re using to train them, it is very hard to predict, or understand, or have any constraints on what they might do’, Evans says.</p>
+<p>If anything, that opacity is encouraging the DoJ’s Antitrust Division to take a close look at the AI ecosystem. ‘Over and over again, we see that antitrust enforcement in moments of industrial evolution has the opportunity to spur innovation in its wake, opening the door to new competitors, allowing for the development of different business models and new economies’, Kanter says.</p>
+</blockquote>
 <p class="text-right"><a href="/technology-us-authorities-survey-ai-ecosystem-through-antitrust-lens/">Read More…</a></p>
 	
 
@@ -313,227 +456,13 @@ Inference Privacy in Machine Learning
 	
 
     
-    <h2><a href="/congratulations-dr.-lamp/">Congratulations, Dr. Lamp!</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2024-03-20 00:00:00 &#43;0000 UTC" itemprop="datePublished">20 March 2024</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/josephine-lamp">Josephine Lamp</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/privacy">privacy</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/phd-defense">PhD defense</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<center>
-<img src="/images/lamp-defense.png" width="70%"><br>
-Tianhao Wang (Committee Chair), Miaomiao Zhang, Lu Feng (Co-Advisor), Dr. Josie Lamp, David Evans<br>
-On screen: Sula Mazimba, Rich Nguyen, Tingting Zhu <br>
-</center>
-<h2></h2>
-<p>Congratulations to <a href="https://www.josephinelamp.com/">Josephine Lamp</a> for successfully defending her <a href="https://libraetd.lib.virginia.edu/public_view/pv63g149h">PhD thesis</a>!</p>
-<h2></h2>
-<center>
-<em>
-Trustworthy Clinical Decision Support Systems for Medical Trajectories
-</em>
-</center>
-<h2></h2>
-<p>The explosion of medical sensors and wearable devices has resulted in the collection of large amounts of medical trajectories. Medical trajectories are time series that provide a nuanced look into patient conditions and their changes over time, allowing for a more fine-grained understanding of patient health. It is difficult for clinicians and patients to effectively make use of such high dimensional data, especially given the fact that there may be years or even decades worth of data per patient. Clinical Decision Support Systems (CDSS) provide summarized, filtered, and timely information to patients or clinicians to help inform medical decision-making processes. Although CDSS have shown promise for data sources such as tabular and imaging data, e.g., in electronic health records, the opportunities of CDSS using medical trajectories have not yet been realized due to challenges surrounding data use, model trust and interpretability, and privacy and legal concerns.</p>
-<p class="text-right"><a href="/congratulations-dr.-lamp/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/do-membership-inference-attacks-work-on-large-language-models/">Do Membership Inference Attacks Work on Large Language Models?</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2024-03-05 00:00:00 &#43;0000 UTC" itemprop="datePublished">5 March 2024</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/anshuman-suri">Anshuman Suri</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/privacy-preserving-machine-learning">privacy-preserving machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/distribution-inference">distribution inference</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/inference-privacy">inference privacy</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/llms">LLMs</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/michael-duan">Michael Duan</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/niloofar-mireshghallah">Niloofar Mireshghallah</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/sewon-min">Sewon Min</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/weijia-shi">Weijia Shi</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/luke-zettlemoyer">Luke Zettlemoyer</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/yulia-tsvetkov">Yulia Tsvetkov</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/yejin-choi">Yejin Choi</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/hannaneh-hajishirzi">Hannaneh Hajishirzi</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<center>
-<img src="https://iamgroot42.github.io/mimir.github.io/static/images/logo.png" alt="" style="width:25%;height:25%;" class="center">
-<figcaption style="font-size: small;"><a href="http://github.com/iamgroot42/mimir">MIMIR</a> logo. Image credit: <a href="https://chat.openai.com/">GPT-4 + DALL-E</a>
-</figcaption>
-<p></p>
-<div class="column has-text-centered">
-  <div class="publication-links">
-  <span class="link-block">
-  <a href="https://arxiv.org/pdf/2402.07841.pdf" class="external-link button is-normal is-rounded is-dark">
-  <span class="icon">
-  <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Paper</span>
-                    </a>
-                  </span>
-  <span class="link-block">
-                <a href="http://github.com/iamgroot42/mimir" class="external-link button is-normal is-rounded is-dark">
-                  <span>Code</span>
-                </a>
-              </span>
- <span class="link-block">
-                  <a href="https://huggingface.co/datasets/iamgroot42/mimir"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="far fa-images"></i>
-                    </span>
-                    <span>Data</span>
-                  </a>
-                </span>
-              </div>
-            </div>
-  </center>
-<p>Membership inference attacks (MIAs) attempt to predict whether a particular datapoint is a member of a target model&rsquo;s training data. Despite extensive research on traditional machine learning models, there has been limited work studying MIA on the pre-training data of large language models (LLMs).</p>
-<p>We perform a large-scale evaluation of MIAs over a suite of language models (LMs) trained on the Pile, ranging from 160M to 12B parameters. We find that MIAs barely outperform random guessing for most settings across varying LLM sizes and domains. Our further analyses reveal that this poor performance can be attributed to (1) the combination of a large dataset and few training iterations, and (2) an inherently fuzzy boundary between members and non-members.</p>
-<p class="text-right"><a href="/do-membership-inference-attacks-work-on-large-language-models/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/sok-pitfalls-in-evaluating-black-box-attacks/">SoK: Pitfalls in Evaluating Black-Box Attacks</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2023-12-20 00:00:00 &#43;0000 UTC" itemprop="datePublished">20 December 2023</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/fnu-suya">Fnu Suya</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/anshuman-suri">Anshuman Suri</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/tingwei-zhang">Tingwei Zhang</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/jingtao-hong">Jingtao Hong</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/yuan-tian">Yuan Tian</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/david-evans">David Evans</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/satml">SaTML</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/black-box-adversarial-attacks">black-box adversarial attacks</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/systemization-of-knowledge">systemization of knowledge</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p>Post by <strong><a href="https://www.anshumansuri.com/">Anshuman Suri</a></strong> and <strong><a href="https://fsuya.org/">Fnu Suya</a></strong></p>
-<p>Much research has studied black-box attacks on image classifiers,
-where adversaries generate adversarial examples against unknown target
-models without having access to their internal information. Our
-analysis of over 164 attacks (published in 102 major security, machine
-learning and security conferences) shows how these works make
-different assumptions about the adversary’s knowledge.</p>
-<p>The current literature lacks cohesive organization centered around the
-threat model. Our <a href="https://arxiv.org/abs/2310.17534">SoK paper</a> (to
-appear at <a href="https://satml.org/">IEEE SaTML 2024</a>) introduces a taxonomy
-for systematizing these attacks and demonstrates the importance of
-careful evaluations that consider adversary resources and threat
-models.</p>
-<p class="text-right"><a href="/sok-pitfalls-in-evaluating-black-box-attacks/">Read More…</a></p>
-	
-
-    
-    <h2><a href="/neurips-2023-what-distributions-are-robust-to-poisoning-attacks/">NeurIPS 2023: What Distributions are Robust to Poisoning Attacks?</a></h2>
-<div class="post-metadata">
-  <span class="post-date">
-    <time datetime="2023-12-07 00:00:00 &#43;0000 UTC" itemprop="datePublished">7 December 2023</time>
-  </span>
-  
-  
-  
-  <span class="post-tags">
-    <span class="nowrap"><i class="fa fa-tags"></i>
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/xiao-zhang">Xiao Zhang</a>,</span> 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/fnu-suya">Fnu Suya</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/adversarial-machine-learning">adversarial machine learning</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/indiscriminate-poisoning-attacks">indiscriminate poisoning attacks</a>, 
-    
-    <a class="post-tag" href="//uvasrg.github.io/tags/susceptibility-variation">susceptibility variation</a>
-    
-  </span>
-  
-  
-</div>
-
-
-<p>Post by <strong><a href="https://fsuya.org/">Fnu Suya</a></strong></p>
-<p>Data poisoning attacks are recognized as a top concern in the industry <a href="https://arxiv.org/abs/2002.05646">[1]</a>. We focus on conventional indiscriminate data poisoning attacks, where an adversary injects a few crafted examples into the training data with the goal of increasing the test error of the induced model. Despite recent advances, indiscriminate poisoning attacks on large neural networks remain challenging <a href="https://arxiv.org/abs/2303.03592">[2]</a>. In this work (to be presented at NeurIPS 2023), we revisit the vulnerabilities of more extensively studied linear models under indiscriminate poisoning attacks.</p>
-<p class="text-right"><a href="/neurips-2023-what-distributions-are-robust-to-poisoning-attacks/">Read More…</a></p>
-	
-
-    
     <div class="row">
   <div class="column small-12">
     <ul class="pagination" role="navigation" aria-label="Pagination">
       
       <li class="arrow" aria-disabled="true"><a href="/post/page/4/">&laquo; <em>Older<span class="show-for-sr"> blog entries</span></em></a></li>
       
-      <li><span>Page 3 of 11</span></li>      
+      <li><span>Page 3 of 12</span></li>      
       
       <li class="arrow" aria-disabled="true"><a href="/post/page/2/"><em>Newer<span class="show-for-sr"> blog entries</span></em>:&nbsp;&raquo;</a></li>
       
@@ -553,13 +482,12 @@ models.</p>
     <footer class="whatisthis">
   <hr />
   <div class="row">
-    <div class="column small-8 medium-4">
+    <div class="column small-12 medium-4">
       
       <a href="/"><img src="/images/srg-logo-scaled.png" width=100 height=100 alt="SRG Logo" align="left"> <b>Security Research Group</b></a><br>
       <a href="//www.cs.virginia.edu/">University of Virginia</a><br>
     </div>
-    <div class="column small-6 medium-3">
-      <font size="-1">
+    <div class="column small-12 medium-5 footer-subscribe">
       Subscribe to
 	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
       <a id="searchsite">
@@ -576,7 +504,6 @@ models.</p>
 	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
 	</form>
       </a>
-</font>
     </div>
   </div>
 </footer>

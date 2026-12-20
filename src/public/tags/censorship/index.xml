@@ -1,48 +1,54 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Censorship on Security Research Group</title>
-    <link>//uvasrg.github.io/tags/censorship/</link>
-    <description>Recent content in Censorship on Security Research Group</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>Privacy and Security Research at the University of Virginia</copyright>
-    <lastBuildDate>Tue, 18 Nov 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//uvasrg.github.io/tags/censorship/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>University of Wisconsin Talk</title>
-      <link>//uvasrg.github.io/university-of-wisconsin-talk/</link>
-      <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/university-of-wisconsin-talk/</guid>
-      <description>&lt;p&gt;I visited the University of Wisconsin-Madison, and gave a talk mostly on &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt;&amp;rsquo;s work in their amazing new Morgridge Hall CS building:&lt;/p&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/uwisc.png&#34; alt=&#34;University of Wisconsin&#34; width=&#34;30%&#34; align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://today.wisc.edu/events/view/215156&#34;&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Abstract:  AI systems including Large Language Models (LLMs) increasingly influence human writing, thoughts, and actions, yet our ability to measure and control the behavior of these systems is inadequate. In this talk, I will describe some of the risks of uses of language models and ways to measure biases in LLMs. Then, I will advocate for measurement and control strategies that depend on analysis and manipulation of internal representations, and show how a simple inference-time intervention can be used to mitigate gender bias and control model censorship without degrading overall model utility.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Exchange Podcast</title>
-      <link>//uvasrg.github.io/ai-exchange-podcast/</link>
-      <pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/ai-exchange-podcast/</guid>
-      <description>&lt;img src=&#34;//uvasrg.github.io/images/ai-exchange-logo.webp&#34; width=150 align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;I was a guest, together with &lt;a href=&#34;https://datascience.virginia.edu/people/chirag-agarwal&#34;&gt;Chirag Agarwal&lt;/a&gt; on the AI Exchange podcast hosted by Ryan Wright and Varun Korisapati:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://aiatuva.substack.com/p/ai-exchange-uva-podcast-episode-4&#34;&gt;&lt;strong&gt;AI Exchange @ UVA Podcast, Episode 4&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Topic: &lt;em&gt;Trustworthy AI depends on ensuring security, privacy, fairness, and explainability&lt;/em&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Congratulations, Dr. Cyberey!</title>
-      <link>//uvasrg.github.io/congratulations-dr.-cyberey/</link>
-      <pubDate>Thu, 10 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/congratulations-dr.-cyberey/</guid>
-      <description>&lt;p&gt;Congratulations to &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; for successfully defending her &lt;a href=&#34;https://libraetd.lib.virginia.edu/public_view/qz20sv328&#34;&gt;PhD thesis&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;center&gt;&#xA;&lt;em&gt;&#xA;Sensitivity Auditing for Trustworthy Language Models&#xA;&lt;/em&gt;&#xA;&lt;/center&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Large language models (LLMs) have demonstrated impressive capabilities across a wide range of tasks. Yet, they remain unreliable and pose serious social and ethical risks, including reinforcing social stereotypes, spreading misinformation, and facilitating malicious uses. Despite their growing presence in high-stakes settings, current evaluation practices often fail to address these risks.&lt;/p&gt;&#xA;&lt;p&gt;This dissertation aims to advance the reliability of LLMs by developing rigorous, context-aware evaluation methodologies. We argue that model reliability should be assessed with respect to its intended uses (i.e., how it should operate and under what context) through fine-grained measurements beyond binary judgments. We propose to (1) improve evaluation reliability, (2) design mitigation strategies to control model behavior, and (3) develop auditing techniques for accountability.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Steering the CensorShip</title>
-      <link>//uvasrg.github.io/steering-the-censorship/</link>
-      <pubDate>Sun, 27 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/steering-the-censorship/</guid>
-      <description>&lt;center&gt;&#xA;&lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steeringexamples.png&#34; width=&#34;80%&#34; alt=&#34;Steering Censorship Examples&#34;&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;em&gt;Orthodoxy means not thinking—not needing to think.&lt;/em&gt;&lt;br&gt;&#xA;(George Orwell, 1984)&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;h3&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Uncovering Representation Vectors for LLM &amp;lsquo;Thought&amp;rsquo; Control&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hannah Cyberey&amp;rsquo;s &lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;strong&gt;blog post&lt;/strong&gt;&lt;/a&gt; summarizes our work on controlling the censorship imposed through refusal and thought suppression in model outputs.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Paper:&lt;/strong&gt; Hannah Cyberey and David Evans. &lt;a href=&#34;https://arxiv.org/abs/2504.17130&#34;&gt;&lt;em&gt;Steering the CensorShip: Uncovering Representation Vectors for LLM “Thought” Control&lt;/em&gt;&lt;/a&gt;. 23 April 2025.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Demos:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🐳 &lt;a href=&#34;https://mightbeevil.com/censorship&#34;&gt;Steeing Thought Suppression&lt;/a&gt;  with DeepSeek-R1-Distill-Qwen-7B (this demo should work for everyone!)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🦙 &lt;a href=&#34;https://hannahcyberey-refusal-censorship-steering.hf.space/&#34;&gt;Steering Refusal–Compliance&lt;/a&gt; with Llama-3.1-8B-Instruct (this demo requires a Huggingface account, which is free to all users with limited daily usage quota).&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is Taiwan a Country?</title>
-      <link>//uvasrg.github.io/is-taiwan-a-country/</link>
-      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>//uvasrg.github.io/is-taiwan-a-country/</guid>
-      <description>&lt;p&gt;I gave a short talk at an NSF workshop to spark research collaborations between researchers in Taiwan and the United States. My talk was about work &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; is leading on steering the internal representations of LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;dl=0&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;amp;dl=0&#34;&gt;&lt;strong&gt;Steering around Censorship&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;&#xA;Taiwan-US Cybersecurity Workshop&lt;br&gt;&#xA;Arlington, Virginia&lt;br&gt;&#xA;3 March 2025&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Censorship on Security Research Group</title>
+		<link>//uvasrg.github.io/tags/censorship/</link>
+		<description>Recent content in Censorship on Security Research Group</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>Privacy and Security Research at the University of Virginia</copyright>
+		
+		
+			<lastBuildDate>Tue, 18 Nov 2025 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//uvasrg.github.io/tags/censorship/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>University of Wisconsin Talk</title>
+				<link>//uvasrg.github.io/university-of-wisconsin-talk/</link>
+				<pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/university-of-wisconsin-talk/</guid>
+				<description>&lt;p&gt;I visited the University of Wisconsin-Madison, and gave a talk mostly on &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt;&amp;rsquo;s work in their amazing new Morgridge Hall CS building:&lt;/p&gt;&#xA;&lt;img src=&#34;//uvasrg.github.io/images/uwisc.png&#34; alt=&#34;University of Wisconsin&#34; width=&#34;30%&#34; align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://today.wisc.edu/events/view/215156&#34;&gt;&lt;em&gt;Tilting the BobbyTables and Steering the CensorShip&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Abstract:  AI systems including Large Language Models (LLMs) increasingly influence human writing, thoughts, and actions, yet our ability to measure and control the behavior of these systems is inadequate. In this talk, I will describe some of the risks of uses of language models and ways to measure biases in LLMs. Then, I will advocate for measurement and control strategies that depend on analysis and manipulation of internal representations, and show how a simple inference-time intervention can be used to mitigate gender bias and control model censorship without degrading overall model utility.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>AI Exchange Podcast</title>
+				<link>//uvasrg.github.io/ai-exchange-podcast/</link>
+				<pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/ai-exchange-podcast/</guid>
+				<description>&lt;img src=&#34;//uvasrg.github.io/images/ai-exchange-logo.webp&#34; width=150 align=&#34;left&#34; style=&#34;margin: 20px;&#34;&gt;&#xA;&lt;p&gt;I was a guest, together with &lt;a href=&#34;https://datascience.virginia.edu/people/chirag-agarwal&#34;&gt;Chirag Agarwal&lt;/a&gt; on the AI Exchange podcast hosted by Ryan Wright and Varun Korisapati:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://aiatuva.substack.com/p/ai-exchange-uva-podcast-episode-4&#34;&gt;&lt;strong&gt;AI Exchange @ UVA Podcast, Episode 4&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;Topic: &lt;em&gt;Trustworthy AI depends on ensuring security, privacy, fairness, and explainability&lt;/em&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Congratulations, Dr. Cyberey!</title>
+				<link>//uvasrg.github.io/congratulations-dr.-cyberey/</link>
+				<pubDate>Thu, 10 Jul 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/congratulations-dr.-cyberey/</guid>
+				<description>&lt;p&gt;Congratulations to &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; for successfully defending her &lt;a href=&#34;https://libraetd.lib.virginia.edu/public_view/qz20sv328&#34;&gt;PhD thesis&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;center&gt;&#xA;&lt;em&gt;&#xA;Sensitivity Auditing for Trustworthy Language Models&#xA;&lt;/em&gt;&#xA;&lt;/center&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Large language models (LLMs) have demonstrated impressive capabilities across a wide range of tasks. Yet, they remain unreliable and pose serious social and ethical risks, including reinforcing social stereotypes, spreading misinformation, and facilitating malicious uses. Despite their growing presence in high-stakes settings, current evaluation practices often fail to address these risks.&lt;/p&gt;&#xA;&lt;p&gt;This dissertation aims to advance the reliability of LLMs by developing rigorous, context-aware evaluation methodologies. We argue that model reliability should be assessed with respect to its intended uses (i.e., how it should operate and under what context) through fine-grained measurements beyond binary judgments. We propose to (1) improve evaluation reliability, (2) design mitigation strategies to control model behavior, and (3) develop auditing techniques for accountability.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Steering the CensorShip</title>
+				<link>//uvasrg.github.io/steering-the-censorship/</link>
+				<pubDate>Sun, 27 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/steering-the-censorship/</guid>
+				<description>&lt;center&gt;&#xA;&lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steeringexamples.png&#34; width=&#34;80%&#34; alt=&#34;Steering Censorship Examples&#34;&gt;&lt;/a&gt;&#xA;&lt;p&gt;&lt;em&gt;Orthodoxy means not thinking—not needing to think.&lt;/em&gt;&lt;br&gt;&#xA;(George Orwell, 1984)&lt;/p&gt;&#xA;&lt;/center&gt;&#xA;&lt;h3&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;Uncovering Representation Vectors for LLM &amp;lsquo;Thought&amp;rsquo; Control&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Hannah Cyberey&amp;rsquo;s &lt;a href=&#34;https://hannahxchen.github.io/blog/2025/censorship-steering/&#34;&gt;&lt;strong&gt;blog post&lt;/strong&gt;&lt;/a&gt; summarizes our work on controlling the censorship imposed through refusal and thought suppression in model outputs.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Paper:&lt;/strong&gt; Hannah Cyberey and David Evans. &lt;a href=&#34;https://arxiv.org/abs/2504.17130&#34;&gt;&lt;em&gt;Steering the CensorShip: Uncovering Representation Vectors for LLM “Thought” Control&lt;/em&gt;&lt;/a&gt;. 23 April 2025.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Demos:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🐳 &lt;a href=&#34;https://mightbeevil.com/censorship&#34;&gt;Steeing Thought Suppression&lt;/a&gt;  with DeepSeek-R1-Distill-Qwen-7B (this demo should work for everyone!)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;🦙 &lt;a href=&#34;https://hannahcyberey-refusal-censorship-steering.hf.space/&#34;&gt;Steering Refusal–Compliance&lt;/a&gt; with Llama-3.1-8B-Instruct (this demo requires a Huggingface account, which is free to all users with limited daily usage quota).&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Is Taiwan a Country?</title>
+				<link>//uvasrg.github.io/is-taiwan-a-country/</link>
+				<pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>//uvasrg.github.io/is-taiwan-a-country/</guid>
+				<description>&lt;p&gt;I gave a short talk at an NSF workshop to spark research collaborations between researchers in Taiwan and the United States. My talk was about work &lt;a href=&#34;https://hannahxchen.github.io/&#34;&gt;Hannah Cyberey&lt;/a&gt; is leading on steering the internal representations of LLMs:&lt;/p&gt;&#xA;&lt;center&gt;&#xA;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;dl=0&#34;&gt;&lt;img src=&#34;//uvasrg.github.io/images/steering.png&#34; width=&#34;70%&#34;&gt;&lt;/a&gt;&#xA;&lt;/center&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.dropbox.com/scl/fi/w0h62l88sti26mt43l60t/steering.pdf?rlkey=h8935na1xjt84wxdumifeclyz&amp;amp;dl=0&#34;&gt;&lt;strong&gt;Steering around Censorship&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;&#xA;Taiwan-US Cybersecurity Workshop&lt;br&gt;&#xA;Arlington, Virginia&lt;br&gt;&#xA;3 March 2025&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
